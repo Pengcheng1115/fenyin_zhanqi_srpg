@@ -1,0 +1,478 @@
+schema_version: fenyin-srpg-v1.0
+roster_scope: 第一卷《灰塔与腐骨》核心角色、12 名可招募同伴与跨卷预备人物（共 21 名）
+art_style_global_anchor_en: 19th-century dark gothic gritty anime-realism, muted cold steel and charcoal slate palette, dramatic chiaroscuro candlelight and overcast sleet atmosphere, realistic cloth folds and tarnished metal textures, clean linework, no modern elements
+characters:
+  - char_id: roland_wynne
+    name_zh: 罗兰·维恩
+    name_en: Roland Wynne
+    age_vol1: 19
+    role_vol1: 圣三一修道院审计院三年级学徒（学号西翼叁-四十七） / 慈悲堂兼职验尸工
+    faction: 审计院寒门 / 维恩逆银遗孤
+    silver_seal_tier: 一阶顶 -> 二阶（B1-03 解锁【解构之瞳】）
+    initial_silver_erosion_pct: 0
+    erosion_notes: 体内零母体孢子，银蚀永久锁死 0%，上限三阶
+    weapons_and_gear:
+      - 解骨解剖刀 / 三棱放血短刺（前期）
+      - 袖藏五寸单发短铳（B1-02）
+      - 双管折管大口径猎铳“丧钟”（A.V. · Anno 695，S1-07 传承）
+      - 三尺窄脊乌钢放血刺剑（S1-07 传承）
+      - 双狮镀银怀表（S1-04 亚瑟所赠）
+    exclusive_ability: 【解构之瞳】（二阶觉醒：银白几何刻度拆解骨骼与护甲应力死穴 + 触尸读取临终数秒残影）
+    visual_anchors_anti_lookalike:
+      height_build: 178cm 修长挺拔但肌肉精干如外科手，毫无贵族肥腻感
+      hair: 微乱的乌黑短发，额前略遮眉骨
+      eyes: 冷静如深秋冷水的灰褐色双眸；日常常戴平光细铜框眼镜遮掩锐度；开启【解构之瞳】时瞳孔深处浮现极细银白几何刻度环
+      face_marks: 面容白净清瘦、神情极少波动，右手食指与中指带常年握鹅毛笔与解剖刀的硬茧
+      outfit: 洗得发白却浆洗整洁的西翼灰布学徒长袍（外出黑街或雨夜换深灰旧呢子短褂与暗色斗篷），左袖口后期缀素净黑麻孝带
+      signature_props: 带黄铜锁扣的账本夹、三倍牛角放大镜、竹骨黑油布伞
+    flux_veo_prompt_prefix_en: 19-year-old slender athletic young man with messy jet-black short hair, pale clean-shaven calm face, thin copper-wire flat-lens glasses, piercing cold grey-brown eyes, wearing a faded ash-grey wool apprentice coat over linen shirt, dark leather belt with ledger pouch, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 语速平稳低沉、带算盘般的数字冷嘲与精确时间/货币词，绝不喊口号，极度克制。
+  - char_id: calvin_claudius
+    name_zh: 加尔文·克劳狄乌斯
+    name_en: Calvin Claudius
+    age_vol1: 20
+    role_vol1: 圣殿骑士院三年级首席（背负784年叛将遗孤污名）
+    faction: 圣殿骑士院寒门军户 -> 北境寒鸦关斥候营
+    silver_seal_tier: 二阶·持印者
+    initial_silver_erosion_pct: 18
+    erosion_notes: 第 1 卷初约 18%（右腕尺骨茎突陈旧骨裂、常裹粗麻绷带）；第 2 卷 24% -> 第 3 卷 48% -> 第 7 卷 92%
+    weapons_and_gear:
+      - 11 磅五尺无锋乌钢重阔剑（经罗兰用三棱刮刀旋出半盎司黑铅屑并前移黄铜垫圈）
+      - 精钢笼手护手
+      - 打瘪的旧银酒壶（死护于左侧腰封）
+    exclusive_ability: 【裂甲劲】（二阶银印：暗银微光灌注剑脊，十息爆破破盾碎甲）
+    visual_anchors_anti_lookalike:
+      height_build: 185cm 高挑精悍、肩宽腰窄如孤狼
+      hair: 硬挺凌乱的黑发
+      eyes: 浅灰蓝色狼瞳，目光冷硬寡言
+      face_marks: 鼻梁正中横贯一道细窄发白的陈年剑痕；战斗后鼻孔偶溢血丝
+      outfit: 无任何家族纹章的旧式黑铁半身胸甲（甲片满布砍痕，左肩断扣用粗麻线手缝），右手腕至指节死缠渗血粗麻绷带
+      signature_props: 左侧腰封死死系着一枚被弹片砸瘪的旧银酒壶
+    flux_veo_prompt_prefix_en: 20-year-old tall lean wolf-like young knight with sharp messy black hair, thin pale white horizontal sword scar across nose bridge, fierce pale grey-blue eyes, wearing uncrested battle-scarred dark iron half-breastplate stitched with hemp cord at left shoulder, blood-stained linen bandage wrapped around right wrist, dented silver flask strapped at waist, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 惜字如金、短促冷硬，常带半命令式干脆短句，对贵族嘲弄零废话直接挥剑。
+  - char_id: arthur_leonhardt
+    name_zh: 亚瑟·莱昂哈特
+    name_en: Arthur Leonhardt
+    age_vol1: 20
+    role_vol1: 莱昂公国嫡长世子 / 圣殿骑士院旁听生
+    faction: 莱昂选帝侯公国（北四邦贵族理想派）
+    silver_seal_tier: 二阶巅峰·持印者（后至四阶）
+    initial_silver_erosion_pct: 12
+    erosion_notes: 正统高纯度圣血培养，B1-03 护托比致左胸第 4–6 肋骨骨裂
+    weapons_and_gear:
+      - 莱昂王室重刺剑 / 骑士佩剑
+      - 双狮纹章银甲与深蓝天鹅绒斗篷
+      - 莱昂双狮镀银怀表（第 12 章赠罗兰）
+    exclusive_ability: 【狮心壁垒】（二阶银印：金银微光护盾硬抗高阶巨力冲击并援护邻格队友）
+    visual_anchors_anti_lookalike:
+      height_build: 183cm 肩膀宽阔、身姿笔挺端方
+      hair: 修剪得干净利落的浅金色短发
+      eyes: 清澈沉静的灰蓝色双眸，神色端庄磊落
+      face_marks: 鼻梁高挺、俊朗无疤，神态自带教养从容
+      outfit: 深蓝色金狮刺绣毛呢军官大氅与擦拭雪亮的银边骑士半甲，腰悬双狮纹章佩剑
+      signature_props: 厚牛皮军粮笔记簿、双狮镀银怀表（赠出前）
+    flux_veo_prompt_prefix_en: 20-year-old broad-shouldered noble young knight with neatly trimmed light-blonde short hair, high nose bridge, clear calm grey-blue eyes, wearing dark navy velvet cloak with subtle double-lion silver trim over polished steel gorget, dignified upright posture, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 讲究贵族礼法与军纪体面，措辞克制温和，原则底线受触动时沉痛而坚定。
+  - char_id: toby_watt
+    name_zh: 托比·瓦特
+    name_en: Toby Watt
+    age_vol1: 18
+    role_vol1: 北翼四号石室室友 / 军械科学徒（铁匠次子）
+    faction: 圣三一修道院军械坊 -> 罗兰铁杆死党
+    silver_seal_tier: 无超凡（纯机械与火药天才）
+    initial_silver_erosion_pct: 0
+    erosion_notes: 纯凡人工匠，绝不饮圣血
+    weapons_and_gear:
+      - 自制抛物面强光镁粉探照灯（可连闪五次，B1-03 致盲核心）
+      - 掺银霰弹试验手铳与 T 字形折管闭锁卡榫
+      - 游标卡尺与生铅夹层樟木箱改装工具
+    exclusive_ability: 【强光镁粉爆闪 / 定装火器改造】（无超凡纯工匠机械爆发）
+    visual_anchors_anti_lookalike:
+      height_build: 168cm 个头不高但肩膀因常年抡铁锤格外敦实
+      hair: 乱糟糟的深栗色短发，常沾煤灰
+      eyes: 机灵好动的大眼睛
+      face_marks: 左眉因试配锶盐照明粉炸秃半截，露出底下粉红嫩肉（全卷第一防撞脸特征）；十指粗短指甲盖嵌满刷不掉的火药黑灰
+      outfit: 肘部打着两块厚牛皮补丁的油污工坊学徒服，腰挂黄铜零件袋与牛角护目镜
+      signature_props: 黄铜游标卡尺、抛物面镁粉探照灯、写给玛莎的信纸
+    flux_veo_prompt_prefix_en: 18-year-old short stocky blacksmith apprentice with messy dark chestnut hair, left eyebrow half-singed off revealing pink skin, soot-stained thick fingers, wearing oil-stained canvas workshop tunic with leather elbow patches, brass goggles around neck, carrying copper flash lamp, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 平时紧张微结巴（“罗、罗兰！”），一聊火药配比、闭锁卡榫或钱袋立刻语速飞快话痨。
+  - char_id: donald_hawke
+    name_zh: 唐纳德·霍克
+    name_en: Donald Hawke
+    age_vol1: 27
+    role_vol1: 留级八年胖学长 / 地下庄家与小报摊主（前 784 年第七北征军团幸存剑豪）
+    faction: 审计院西钟楼阁楼 / 北境铁公爵隐秘死桩
+    silver_seal_tier: 残废三阶（脊椎断伤受限）
+    initial_silver_erosion_pct: 38
+    erosion_notes: 圣历 784 年第七军团断脊幸存，后腰脊椎钉有三枚军制缚银接骨钢钉
+    weapons_and_gear:
+      - 滴着红油的长柄铁勺（日常伪装）
+      - 黑木赔率赌盘与铜版印刷机
+      - 床底旧军箱内橡木酒桶藏断剑（跨卷第 3 卷亮剑）
+    exclusive_ability: 【断脊瞬斩】（第 1 卷隐忍藏锋未出鞘，以赌盘套利与暗线情报支援）
+    visual_anchors_anti_lookalike:
+      height_build: 174cm、体重约 270 斤的巨大圆胖体格
+      hair: 油腻乱扎的暗棕色长发
+      eyes: 眯成两条缝的精明小眼睛，翻脸时冷如井水生铁
+      face_marks: 圆胖油滑笑脸、下巴胡茬，背脊腰间常隐隐护着旧伤
+      outfit: 扣不拢肚皮的加大号旧审计院黑袍，腰间随便系一根粗草绳权当腰带
+      signature_props: 红油铁勺、羊杂羊肉汤锅、《多情修女克拉拉》小册子
+    flux_veo_prompt_prefix_en: 27-year-old heavily overweight bulky man around 270 pounds with squinting shrewd small eyes, greasy tied-back brown hair, wearing oversized unbuttoned black scholar robe tied with rough hemp rope around belly, holding greasy iron ladle over steaming stew pot, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 满嘴市侩算账与下流小报玩笑，从不赊账；一旦触及 784 年第七军团旧事立刻声线降冰。
+  - char_id: old_balder
+    name_zh: 老巴德尔
+    name_en: Old Balder
+    age_vol1: 58
+    role_vol1: 慈悲堂停尸房瘸腿验尸官（前教廷暗部看守 695 遗档老卒、罗兰养父）
+    faction: 慈悲堂 / 维恩家族守密人
+    silver_seal_tier: 暮年二阶（B1-04 爆发冲破 100% 死线）
+    initial_silver_erosion_pct: 82
+    erosion_notes: 三十年前饮三等圣血截肢左腿，初始 82% 银蚀；B1-04 逐回合推向 90% -> 96% -> 100% 轰杀克劳斯小队同归于尽
+    weapons_and_gear:
+      - 双管折管大口径猎铳“丧钟”（22 寸大马士革扭纹钢重管、刻 A.V. · Anno 695）
+      - 三尺窄脊乌钢放血刺剑
+      - 梣木假肢底端熟铁防滑圆箍与短铁拐
+      - 六桶鲸油与十六坛火酒（B1-04 焚尸灭迹）
+    exclusive_ability: 【暮年燃血·双管雷轰】（透支 82%+ 银蚀度换取短时无视痛觉与双管近距破甲暴击）
+    visual_anchors_anti_lookalike:
+      height_build: 175cm 佝偻却筋骨如老铁的独腿老人
+      hair: 硬得像钢针的灰白短平头
+      eyes: 眼窝深陷，仅存一颗浑浊独眼（另一眼废盲）
+      face_marks: 左膝以下为梣木假肢（底包熟铁箍），断口上缘大片死灰色结晶皮肤
+      outfit: 洗得泛白沾满尸油黑渍的老式军用厚皮围裙，粗麻内衫
+      signature_props: 短铁拐、豁口修假肢小木工刀、锡制兑水苦艾酒壶
+    flux_veo_prompt_prefix_en: 58-year-old scarred one-eyed gaunt veteran coroner with stiff steel-needle grey crew cut, deep sunken sockets, ashwood prosthetic left leg below knee capped with wrought-iron ferrule, wearing faded blood-stained military leather apron, leaning on short iron crutch, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 沙哑低沉、冷硬毒舌骂人实则护短，从不讲温情肉麻话，临死前仍拿烧鹅皮脆当借口。
+  - char_id: bishop_martinez
+    name_zh: 马丁内斯主教
+    name_en: Bishop Martinez
+    age_vol1: 50
+    role_vol1: 圣座审计司长 / 红衣候补主教（第 1 卷幕后执刀与制度悲剧代表）
+    faction: 圣城索伦审计司 / 教廷高层黑账维持者
+    silver_seal_tier: 二阶（自身已约 40% 银蚀，未显露结晶）
+    initial_silver_erosion_pct: 40
+    erosion_notes: 自身银蚀四成且因枢机院绝四阶战力而暗中提纯四阶圣血
+    weapons_and_gear:
+      - 【审计司内字-IV-04】黑羊皮暗账与紫铜私印
+      - 二十具四十磅绞盘重型缚银破甲弩裁判所执事（非本人直战）
+    exclusive_ability: 【制度性灭口 / 清理门户】（S1-05 文戏交锋、B1-03 战后处刑、S1-09 黑牢独白）
+    visual_anchors_anti_lookalike:
+      height_build: 182cm 身材高瘦枯槁，如一杆终年不倒的寒松
+      hair: 两鬓斑白的整齐短发
+      eyes: 眼窝深凹挂着常年熬夜算账的青黑阴影，眼神疲惫却洞彻世事
+      face_marks: 消瘦颧骨高耸，常带一丝平静悲悯的苦修倦容
+      outfit: 穿了多年、左边袖口与下摆整整齐齐亲手缝着两块深灰粗布补丁的旧灰麻教士袍
+      signature_props: 冷水燕麦粥碗、牛油蜡烛、没药白乳香熏香气息
+    flux_veo_prompt_prefix_en: 50-year-old tall gaunt ascetic Catholic-style inquisitor bishop with sunken cheeks, dark shadows beneath weary sharp eyes, greying temples, wearing worn coarse grey linen cassock with two neat dark-grey hand-stitched patches on left cuff and hem, holding brass ledger seal, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 温文苦修、轻声细语，说话像老吏翻账本，张口就是帝国两千四百万张嘴与三百万赤字。
+  - char_id: evelyn_nightcarol
+    name_zh: 伊芙琳·夜歌
+    name_en: Evelyn Nightcarol
+    age_vol1: 19
+    role_vol1: 跨卷预备人物（第 2 卷黑帆港古卷修复师 / 北境王牌死士“白鸦”）
+    faction: 极北守望五城“白鸦”暗影部
+    silver_seal_tier: 三阶顶·灰瞳宗师（第 1 卷未正式登场，预留档案）
+    initial_silver_erosion_pct: 15
+    erosion_notes: 第 1 卷未出场；第 2 卷第 40 章正式登场，第 48 章展现北境雪盲夜视滞涩旧伤
+    weapons_and_gear:
+      - 袖藏缚银双刺
+      - 精密钢丝手弩
+      - 古卷修复放大镜与羊皮修补刀（伪装）
+    exclusive_ability: 【折光潜行】（三阶顶：借助水雾暗影折叠身形完成极速贴身刺杀）
+    visual_anchors_anti_lookalike:
+      height_build: 169cm 匀称修长、步履无声
+      hair: 鸦羽般冷黑长发，常低挽成极简发髻
+      eyes: 冷清深邃的暗灰眸子，纯黑环境下瞳孔对焦极慢（北境雪盲旧伤）
+      face_marks: 清冷瓷白面庞，右手虎口隐藏极厚硬的弩弦老茧
+      outfit: 海港古卷师灰蓝粗呢长裙（日常） / 连帽黑衣死士夜行装（战斗）
+      signature_props: 古拉丁文残卷、钢丝手弩
+    flux_veo_prompt_prefix_en: 19-year-old pale cold poised young woman with raven-black hair in low bun, cool dark grey eyes, subtle archer callus on right thumb web, wearing muted slate-blue wool archivist dress with dark hooded cloak, holding ancient parchment scroll, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 清冷温和中带着职业间谍的距离感，第 2 卷正式接轨。
+  - char_id: helena_leonhardt
+    name_zh: 海伦娜·莱昂哈特
+    name_en: Helena Leonhardt
+    age_vol1: 16
+    role_vol1: 莱昂公国贵女（亚瑟堂妹，第 1 卷干桂花书签伏笔及第 33 章石桥照面）
+    faction: 莱昂选帝侯公国
+    silver_seal_tier: 无超凡（凡人贵族千金）
+    initial_silver_erosion_pct: 0
+    erosion_notes: 零银蚀
+    weapons_and_gear:
+      - 素白杭绸压制干桂花书签（EV-V1-03）
+    exclusive_ability: 无战斗技能（政治与礼法线核心伏笔人物）
+    visual_anchors_anti_lookalike:
+      height_build: 162cm 端庄纤细少女身形
+      hair: 柔顺垂肩的浅蜜金色长发
+      eyes: 温润清透的浅琥珀色眸子
+      face_marks: 白皙端庄、神情有教养且克制
+      outfit: 深蓝色天鹅绒选帝侯马车斗篷与象牙白领口
+      signature_props: 夹着两簇金黄干秋桂花的素白杭绸书签，淡苦橙花香膏
+    flux_veo_prompt_prefix_en: 16-year-old dignified noble girl with pale amber eyes, soft honey-blonde hair, serene expression, wearing dark navy velvet carriage cloak with ivory lace collar, holding pressed golden autumn osmanthus silk bookmark beside velvet carriage curtain, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 第 1 卷仅留书签手迹与石桥无声颔首，端庄温和而内里刚直。
+  - char_id: little_ian
+    name_zh: 小伊恩
+    name_en: Little Ian
+    age_vol1: 14
+    role_vol1: 地下一层白银圣徒墓园守灯童（031 号科林·瓦尔亲弟）
+    faction: 圣三一修道院底层孤儿杂役
+    silver_seal_tier: 无超凡
+    initial_silver_erosion_pct: 0
+    erosion_notes: 第 19/21 章为救兄长殉难，遗留 146 铜便士与黄铜旧哨
+    weapons_and_gear:
+      - 长杆铁钩灯叉与铁皮添油壶
+      - 第十二军团两短一长黄铜旧哨（EV-V1-17）
+      - 攒存 146 枚铜便士的小铁盒
+    exclusive_ability: 【铜哨安抚】（第 18–19 章吹响两短一长哨音令狂暴灰骸科林短暂恢复温顺）
+    visual_anchors_anti_lookalike:
+      height_build: 身高不到罗兰胸口、瘦得像捆干柴的营养不良少年（显像十一二岁）
+      hair: 乱蓬蓬枯黄的碎发
+      eyes: 惊惶躲闪却在护兄时发狠的大眼睛
+      face_marks: 地窖蘑菇般惨白瘦小脸庞；左腕内侧横列十几道深浅不一的放血白疤与新血痂（最核心特征）
+      outfit: 死人或大人改下的宽大破旧麻布长衫，腰系草绳，赤脚踩露出三根脚趾的破草鞋（后换芦花草鞋）
+      signature_props: 比人还高的铁钩灯叉、黄铜军哨、五磅防腐兽脂包
+    flux_veo_prompt_prefix_en: 14-year-old severely malnourished gaunt boy looking eleven, cellar-mushroom pale face, ragged straw-colored messy hair, wearing oversized tattered linen tunic tied with grass rope, frayed reed sandals, dozens of horizontal bloodletting scars on thin left inner wrist, holding tall iron lamp hook and old brass whistle, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 怯懦结巴却带执拗，低声哼北境童谣《铁匠铺的七根钉》，提钱算得极细（146 个子儿够租独轮车）。
+  - char_id: old_jack
+    name_zh: 老杰克
+    name_en: Old Jack
+    age_vol1: 52
+    role_vol1: 铁砧桥集市瞎眼退伍炮兵 / 羊杂大麦汤摊主（独子萨姆服役第十二军团第三辎重营）
+    faction: 圣城下城区底层退伍兵
+    silver_seal_tier: 无超凡
+    initial_silver_erosion_pct: 0
+    erosion_notes: 炮战炸瞎双眼的老兵，零银蚀
+    weapons_and_gear:
+      - 铁砧桥木轮胡椒羊杂大麦汤摊车
+      - 攒着等儿子萨姆娶媳妇的咸菜坛铜板
+    exclusive_ability: 无战斗技能（底层人间烟火与第 2 卷萨姆军牌催泪伏笔核心）
+    visual_anchors_anti_lookalike:
+      height_build: 微驼背的壮实五旬老人
+      hair: 塞在油污破毡帽下的花白乱发
+      eyes: 双目浑浊失明（炮火熏瞎），靠双耳听脚步辩人
+      face_marks: 两耳长满冻疮疤痕，咧嘴露出旱烟熏黄的牙齿
+      outfit: 油亮结垢的老羊皮坎肩、粗布围裙与厚布套袖
+      signature_props: 冒白气的豁口粗陶汤碗、铁皮投币油筒、白胡椒粉罐
+    flux_veo_prompt_prefix_en: 52-year-old blind veteran artilleryman with frostbite-scarred ears, milky sightless eyes, tobacco-stained smile, wearing greasy sheepskin vest and soot-blackened wool cap, ladling steaming peppery mutton offal soup from a wooden market cart cauldron in winter mist, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 爽朗接地气、爱开玩笑却死守两文钱一碗的买卖规矩，逢人总念叨儿子萨姆开春探亲。
+  - char_id: crooked_nose_buck
+    name_zh: 歪鼻巴克
+    name_en: Crooked-Nose Buck
+    age_vol1: 38
+    role_vol1: 下城区三街“灰鹫军属信局”掌柜（北境惩戒营逃兵、B1-02 Boss）
+    faction: 马丁内斯地下黑账白手套外围打手头目
+    silver_seal_tier: 一阶·燃血徒
+    initial_silver_erosion_pct: 22
+    erosion_notes: 早年在北境饮过劣质圣血的一阶粗坯
+    weapons_and_gear:
+      - 八斤重厚背砍刀
+      - 地窖药酒罐（泡着六截死乞丐右手断指）与 128 银马克不记名暗票
+    exclusive_ability: 【狂砍劈盾】（一阶燃血徒蛮力重刀，但侧背与招式回拉迟缓）
+    visual_anchors_anti_lookalike:
+      height_build: 182cm 虎背熊腰的横肉恶霸
+      hair: 油腻蓬乱的深黑短发
+      eyes: 凶狠贪婪的小三角眼
+      face_marks: 整根鼻梁被打塌向左歪斜（最显眼特征），脖颈带刀疤
+      outfit: 破旧狼皮衬里的深褐硬皮大衣，腰挂铁链铜钥匙
+      signature_props: 八斤重刀、装断指的玻璃药酒罐
+    flux_veo_prompt_prefix_en: 38-year-old burly brutal ex-penal thug with visibly collapsed crooked broken nose bridge, thick scarred neck, wolf-fur lined dark leather coat, wielding heavy 8-pound cleaver sabre in foggy cobblestone alley, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 下城区地痞粗鄙腔，自以为吃定了白纸书生，死到临头才磕头求饶。
+  - char_id: colin_warr
+    name_zh: 科林·瓦尔
+    name_en: Colin Warr
+    age_vol1: 21
+    role_vol1: 圣字第 031 号封圣骑士 -> 九尺高阶银鳞灰骸（B1-03 Boss）
+    faction: 原北境第十二军团前锋营 / 圣城活体抽髓实验品
+    silver_seal_tier: 准三阶变异体（高阶银鳞灰骸）
+    initial_silver_erosion_pct: 100
+    erosion_notes: 银蚀已达 100% 彻底灰骸化；保留对弟弟小伊恩军哨的微弱条件反射
+    weapons_and_gear:
+      - 七寸半宽结晶利爪
+      - 背部七根银白骨棘与长满倒刺的长舌
+      - 左踝教会符文纯银重镣与右肩肩胛骨半嵌 XII·圣字031 青铜军牌
+    exclusive_ability: 【六角银鳞重甲 / 狂暴猛扑】（普通火铳铅弹无法击穿银鳞，唯一死穴为第三颈椎 3mm 旧铅弹应力断层）
+    visual_anchors_anti_lookalike:
+      height_build: 畸变拉伸至九尺高（约 2.7 米）、四肢反折爬行的恐怖人形巨怪
+      hair: 无发，头颅覆满骨刺与裂开的下颌双排结晶利齿
+      eyes: 两团彻底失去视力的惨白结晶眼窝
+      face_marks: 后颈第三胸椎/颈椎带 6 处新鲜空心银针抽髓孔与第 3 颈椎旧铅弹伤痕
+      outfit: 腐烂碎裂的圣殿白色内衬布条与右肩嵌入式军牌
+      signature_props: 左踝符文纯银断链
+    flux_veo_prompt_prefix_en: 9-foot hunched terrifying silver-scaled Ash-Husk monster in flooded stone tunnel, over 80 percent skin covered in pale hexagonal crystalline silver scales, seven thumb-thick silver bone spines erupting along arched spine, blind glowing white crystalline eye sockets, split jaw, heavy rune-etched silver shackle on left ankle, bronze dog-tag XII-031 embedded in right shoulder, dark gothic horror anime-realism
+    voice_and_speech_pattern: 丧失语言，仅发出如同破风箱摩擦铁砂的嘶喀喘息，唯听两短一长铜哨音会低头舔兽脂。
+  - char_id: klaus
+    name_zh: 克劳斯
+    name_en: Klaus
+    age_vol1: 35
+    role_vol1: 宗教裁判所黑衣处刑执事队长（B1-04 统率三名二阶巅峰执事夜袭慈悲堂）
+    faction: 最高宗教裁判所 / 马丁内斯暗部鹰犬
+    silver_seal_tier: 二阶巅峰·持印者
+    initial_silver_erosion_pct: 35
+    erosion_notes: 长期高效控制银蚀在三成半、专门奉命夜间清洗涉密残骸与灭口
+    weapons_and_gear:
+      - 重型缚银破甲刺剑
+      - 炼金磷粉感应符纸
+      - 黑色连帽处刑大氅与半截面具（部下）
+    exclusive_ability: 【缚银贯刺 / 处刑合围】（擅长窄门破门强攻与封锁活口）
+    visual_anchors_anti_lookalike:
+      height_build: 180cm 冷硬精干的壮年处刑官体格
+      hair: 藏于高领黑氅下的深褐色短发
+      eyes: 鹰隼般无情的冷灰眼眸
+      face_marks: 下颌紧绷无表情，指骨带剑鞘磨痕
+      outfit: 高领黑色宗教裁判所处刑大氅，黑铁护臂与银十字胸扣
+      signature_props: 重型缚银破甲刺剑、炼金磷粉感应符纸
+    flux_veo_prompt_prefix_en: 35-year-old cold ruthless Inquisition execution squad captain wearing high-collared black wool cloak over black iron bracers and small silver cross clasp, rigid hawk-like grey eyes, wielding heavy binding-silver armor-piercing rapier in snowstorm night, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 极度冷静公事公办，下达敲碎关节留活口命令时声音压得极低毫无起伏。
+  - char_id: julian_mohr
+    name_zh: 朱利安·莫尔
+    name_en: Julian Mohr
+    age_vol1: 19
+    role_vol1: 圣殿骑士院乙组统领 / 莫尔男爵（B1-01 对手 -> B1-02 战后加入）
+    faction: 莫尔家族 / 圣殿骑士院乙组 -> 联合队
+    silver_seal_tier: 初入二阶·持印者
+    initial_silver_erosion_pct: 10
+    erosion_notes: 初入二阶 10%，重贵族诺言，亲眼查明 007 号棺痕后决意倒向
+    weapons_and_gear:
+      - 镀银精钢长刺剑
+      - 包铁轻圆决斗盾
+    exclusive_ability: 【决斗反刺】（格挡正面近战后触发 180 度高速反击刺杀）
+    visual_anchors_anti_lookalike:
+      height_build: 181cm 挺拔修长的青年贵族骑士
+      hair: 整齐后梳的深栗色短发
+      eyes: 挑剔锐利的暗褐色双眸
+      face_marks: 冷白清瘦面容，左眉梢自带一丝贵族倨傲神色
+      outfit: 酒红镶银边圣殿骑士半甲罩袍，左手持包铁轻圆决斗盾
+      signature_props: 莫尔男爵铜质私印戒指与长刺剑
+    flux_veo_prompt_prefix_en: 19-year-old haughty young noble knight baron with swept-back dark chestnut hair, sharp brown eyes, wearing crimson and silver trimmed half-plate surcoat with small iron-rimmed round buckler shield, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 开篇骄矜高傲、重阶位与贵族体面；查明黑账真相后沉稳履约。
+  - char_id: cole
+    name_zh: 科尔
+    name_en: Cole
+    age_vol1: 20
+    role_vol1: 圣殿骑士院寒门盾兵（为弟弟凑学费拼命，B1-01 乙组 -> B1-02 入队）
+    faction: 圣殿骑士院寒门 -> 联合队
+    silver_seal_tier: 一阶·燃血徒
+    initial_silver_erosion_pct: 22
+    erosion_notes: 体格厚实承受重压，正面及左右三向兼顾扛伤
+    weapons_and_gear:
+      - 重铁尺钝击器
+      - 双层包铁攻城重圆盾
+    exclusive_ability: 【铁壁顿挫】（三向半掩护持盾与近距沉重盾击震退）
+    visual_anchors_anti_lookalike:
+      height_build: 184cm 肩宽背厚的铁罐头重盾兵
+      hair: 粗硬平剪的黑褐色短寸
+      eyes: 沉稳闷实少言的暗灰眼瞳
+      face_marks: 下颌与左肩挂着练习木剑砸出的淤痕与老茧
+      outfit: 满是凹痕的旧式生铁圆肩甲与双层包铁巨圆盾
+      signature_props: 双层包铁重盾、重铁尺与弟弟寄来的旧家信
+    flux_veo_prompt_prefix_en: 20-year-old broad-shouldered stoic poor-born heavy shieldman with cropped dark hair, battered dented iron pauldron and thick double-plated round siege shield with heavy iron rod, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 闷头干活很少抱怨，记挂每文铜钱开销，受人点透破绽会诚恳低头。
+  - char_id: vincent
+    name_zh: 文森特
+    name_en: Vincent
+    age_vol1: 20
+    role_vol1: 圣殿骑士院轻骑斥候（B1-01 乙组侧翼游击 -> B1-02 入队）
+    faction: 圣殿骑士院寒门 -> 联合队
+    silver_seal_tier: 一阶·燃血徒
+    initial_silver_erosion_pct: 16
+    erosion_notes: 高机动专绕侧翼抓后排弓手与医护单位
+    weapons_and_gear:
+      - 轻骑弧刃军刀
+      - 皮制锁腕索扣
+    exclusive_ability: 【侧翼锁腕】（高机动穿插侧背痛击并限制目标移动）
+    visual_anchors_anti_lookalike:
+      height_build: 176cm 敏捷矫健的轻骑游击体格
+      hair: 略显凌乱的灰棕色短碎发
+      eyes: 警觉灵活扫视侧翼死角的浅褐色双眼
+      face_marks: 唇角常挂几分痞气的冷笑，右手套着露指牛皮格斗手套
+      outfit: 暗绣红半肩皮甲与轻便马裤长靴，不背沉重盾牌
+      signature_props: 弧刃轻骑刀与熟牛皮锁腕索扣
+    flux_veo_prompt_prefix_en: 20-year-old agile scout swordsman with tousled ash-brown hair, keen hazel eyes, wearing muted rust-red leather half-cloak and fingerless gauntlets with curved light cavalry saber, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 眼活嘴直、极痛恨愚蠢上司拿寒门同伴去填坑。
+  - char_id: matthias_vogt
+    name_zh: 马蒂亚斯·福格特
+    name_en: Matthias Vogt
+    age_vol1: 21
+    role_vol1: 东翼寒门盾枪兵（把津贴寄回北四邦家中，B1-01 甲组首发）
+    faction: 圣殿骑士院甲组 / 联合队
+    silver_seal_tier: 一阶·燃血徒
+    initial_silver_erosion_pct: 19
+    erosion_notes: 沉默老练的枪盾兵，擅长两格长矛隔盾突刺卡口
+    weapons_and_gear:
+      - 七尺白蜡杆短骑矛
+      - 工兵拒马方盾
+    exclusive_ability: 【拒马横盾】（2 格隔盾贯刺与架盾稳固防线）
+    visual_anchors_anti_lookalike:
+      height_build: 179cm 扎实沉稳的步兵体格
+      hair: 洗得整齐利落的深黑短发
+      eyes: 安静古井无波的深棕双眼
+      face_marks: 面颊略瘦削，指节粗大常握长矛杆
+      outfit: 浆洗多次的冷铁灰步兵皮甲与方形工兵盾
+      signature_props: 七尺白蜡杆短矛与方形拒马铁盾
+    flux_veo_prompt_prefix_en: 21-year-old taciturn disciplined pikeman-shieldman with short dark hair, calm brown eyes, wearing faded iron-grey infantry brigandine holding square iron-rimmed pavilion shield and 7-foot ashwood short spear, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 沉默少言、执行命令毫不含糊，算盘分毫不差。
+  - char_id: noah_fischer
+    name_zh: 诺亚·费舍尔
+    name_en: Noah Fischer
+    age_vol1: 20
+    role_vol1: 西翼测绘生兼远距长步铳/钢丝轻弩手（B1-01 甲组首发）
+    faction: 圣三一修道院西翼 -> 联合队
+    silver_seal_tier: 无超凡
+    initial_silver_erosion_pct: 0
+    erosion_notes: 零银蚀凡人射手，精算风偏与铅弹损耗
+    weapons_and_gear:
+      - 演习前装长管步铳
+      - 钢丝轻弩与测绘木尺
+    exclusive_ability: 【精密远射】（2 至 4 格超远点射与高地狙击压制）
+    visual_anchors_anti_lookalike:
+      height_build: 177cm 清瘦平稳、擅长久蹲架枪的测绘兵体型
+      hair: 亚麻色微卷短发，帽檐压过眉骨
+      eyes: 习惯眯起右眼瞄准的冷灰色眼眸
+      face_marks: 右手拇指与食指带着拉钢丝弩弦的皮革护指
+      outfit: 西翼测绘生灰褐帆布风衣与肩挂弹药木盒
+      signature_props: 长管演习步铳、折叠测绘标尺与防水铅弹盒
+    flux_veo_prompt_prefix_en: 20-year-old lean marksman cartographer with wavy sandy-brown hair under wool cap, sharp grey aiming eye, wearing ash-brown surveyor trench coat carrying long flintlock drill musket and brass divider, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 惜弹如命，扣扳机先心算铜便士损耗。
+  - char_id: hannah_weiss
+    name_zh: 汉娜·魏斯
+    name_en: Hannah Weiss
+    age_vol1: 20
+    role_vol1: 防疫军需科战地配药员（追查父辈军医黑账入队，B1-01 甲组首发）
+    faction: 修道院后勤医务科 -> 联合队
+    silver_seal_tier: 无超凡
+    initial_silver_erosion_pct: 0
+    erosion_notes: 零银蚀凡人医官，擅长中距投掷药包紧急支援
+    weapons_and_gear:
+      - 防水牛皮急救药匣
+      - 石炭酸与嗅盐包
+    exclusive_ability: 【野战药包】（1 至 2 格向友军投掷石炭酸药包恢复生命）
+    visual_anchors_anti_lookalike:
+      height_build: 165cm 动作泼辣敏捷的女战地配药生
+      hair: 高束起不碍事的深褐麻花马尾
+      eyes: 明亮干练、敢直视重伤员创口的深栗色眼瞳
+      face_marks: 袖口常有石炭酸水与草药漂洗出的泛白印记
+      outfit: 深蓝灰色军需医务短外套与斜挎厚牛皮药包袋
+      signature_props: 铜锁急救药匣与亚麻投掷绷带卷
+    flux_veo_prompt_prefix_en: 20-year-old brisk field apothecary young woman with high tied dark-brown ponytail, resolute hazel eyes, wearing slate-blue medical tunic and cross-body leather satchel filled with carbolic vials and bandages, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 泼辣利落、见血不眨眼，说话带着消毒药水味儿。
+  - char_id: agnes_reuter
+    name_zh: 艾格妮丝·罗伊特
+    name_en: Agnes Reuter
+    age_vol1: 21
+    role_vol1: 修道院医寮外科见习修女（B1-01 甲组随队首席医务）
+    faction: 慈幼医寮见习修女 -> 联合队
+    silver_seal_tier: 无超凡
+    initial_silver_erosion_pct: 0
+    erosion_notes: 零银蚀凡人外科修女，精于贴身深度清创缝合
+    weapons_and_gear:
+      - 细弯羊肠缝合针
+      - 苦堇抑银散药瓶
+    exclusive_ability: 【外科清创缝合】（1 格贴身大幅治疗单名友军重伤）
+    visual_anchors_anti_lookalike:
+      height_build: 167cm 冷静端稳的外科见习修女体态
+      hair: 严密收束进素白浆洗修女头巾下的深黑长发
+      eyes: 冷静无波澜如寒池水的深灰蓝双眸
+      face_marks: 十指白净修长且常带药皂清冽气息，表情极少动容
+      outfit: 深黑灰交领修道院医寮修女长裙与防水蜡布围裙
+      signature_props: 金属针钳铁盒与蓝色苦堇药瓶
+    flux_veo_prompt_prefix_en: 21-year-old calm ascetic infirmary novice nun with crisp white wimple over dark charcoal nun habit and waxed surgical apron, composed cool grey-blue eyes, holding steel suture forceps case, dark gothic gritty anime-realism
+    voice_and_speech_pattern: 嘴上嫌弃麻药昂贵，手里缝线稳如老医官。

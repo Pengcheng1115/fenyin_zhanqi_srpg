@@ -1,0 +1,406 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S1-03",
+  "node_type": "story_node",
+  "title": "三百尺银像与 888 张假领条",
+  "source_chapters": [7, 8, 9],
+  "timeline": "圣历792年10月19日 15:30 - 10月22日 23:55",
+  "location": "外柜抚恤厅 / 索伦大圣堂主殿 / 西门茶棚 / 北四室",
+  "est_play_minutes": 4.5,
+  "next_node_id": "S1-04",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_PENSION_OUTER_COUNTER",
+      "BG_CATHEDRAL_SILVER_STATUE",
+      "BG_WEST_GATE_TEA_SHED",
+      "BG_NORTH_WING_ROOM_4"
+    ],
+    "bgm_id": "BGM_CATHEDRAL_PULSE_BASS",
+    "ambient_sfx": [
+      "SFX_BROOM_MARBLE_ECHO",
+      "SFX_DEEP_SUBTERRANEAN_THUMP",
+      "SFX_PARCHMENT_MAGNIFIER_SCRATCH"
+    ]
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S1-03-A",
+      "trigger_at_line": 10,
+      "duration_sec": 12,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Cavernous midnight interior of 420-foot gothic Soren Cathedral; a towering 300-foot solid matte-silver statue of Our Lady rises from an octagonal silver base sunk into dark bedrock near carved Pillar Six showing a 695 burning stake relief; a tiny ash-grey student scribe rests his ear beside a broom as thin frost around his cheek quietly recedes.",
+      "sfx_notes": "Hollow cathedral wind draft, single colossal deep heartbeat every twelve breaths vibrating through stone floor."
+    },
+    {
+      "slot_id": "VEO-S1-03-B",
+      "trigger_at_line": 39,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Overhead close-up on worn stone desk under kerosene lamp; a brass ox-horn magnifying lens passes across aligned stacks of grey pension receipts, locking onto identical crescent-scarred cinnabar thumbprints ringed in yellow castor oil beside thin goose-skin slips inked in crisp left-handed mirror script.",
+      "sfx_notes": "Crisp dry paper rustle, soft scrape of bone knife splitting hollow leather book spine."
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V1-05",
+    "EV-V1-06"
+  ],
+  "state_mutations": {
+    "purse_note": "斗技赢利后积蓄 38 铜便士；买走玛尔塔假驳回单与信件抄本付 24 文（2 银马克），加 1 文茶钱剩 13 铜便士",
+    "flags_planted": [
+      "flag_silver_statue_12breath_pulse",
+      "flag_lawrence_790_11_03_letter",
+      "flag_888_receipts_6_thumbs_4292",
+      "flag_martinez_inner_account_IV04"
+    ],
+    "flags_resolved": [
+      "flag_matthew_wax_北XII790"
+    ]
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "lucas_clerk",
+      "speaker_name": "卢卡斯",
+      "portrait_variant": "smug_clerk",
+      "stage_cue": "周六下午外柜厅，卢卡斯推过十月汇总签押单",
+      "text": "学号写错了不过是笔误。这十四笔外柜驳回单里有三笔北XII-790，按手印协核我就替你改档。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "余光听见门外戒律执事草鞋声逼近，手肘轻撞",
+      "text": "这几张原件都没附正印，我怎么签？哎呀，手滑打翻了半斤铁胆墨罐。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "lucas_clerk",
+      "speaker_name": "卢卡斯",
+      "portrait_variant": "furious_stained",
+      "stage_cue": "两银马克的墨绿毛呢马甲浇满黑墨",
+      "text": "小混账！你敢毁坏十月协核汇总表，给我滚出去等着评丁等斥退！"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "father_morris",
+      "speaker_name": "莫里斯神父",
+      "portrait_variant": "stern_deacon",
+      "stage_cue": "戒律执事推门停步，盯着桌上墨水",
+      "text": "罗兰·维恩故意污损公文，罚扫大圣堂圣母像底座三晚，每晚八点至午夜，记入戒律簿。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "低头行礼，把卢卡斯慌乱扔进篓的碎纸记在眼里",
+      "text": "是，神父。三晚八点到午夜，我绝不缺席一分钟。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "cathedral_attendant",
+      "speaker_name": "驼背堂役",
+      "portrait_variant": "hunched_old",
+      "stage_cue": "当夜八点半，大圣堂主殿冷风贯耳",
+      "text": "小书吏，扫完第六号柱下的火刑浮雕，喝碗大圣堂煮沸的甜井水暖暖身子吧。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "flat_glasses",
+      "stage_cue": "掠过圣历六九五年第六次最高异端火刑浮雕",
+      "text": "不用，自带的凉水够喝。那位被凿去面容的六九五年学者，在火刑柱上还抱着半张羊皮账？"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "cathedral_attendant",
+      "speaker_name": "驼背堂役",
+      "portrait_variant": "evasive_hunch",
+      "text": "少看柱子多扫地！上面那尊三百尺纯银圣母像重五百吨，别碰底座银阶，小心挨神罚。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "stage_cue": "十一点半独守北侧阴影，屈膝贴向八角银座",
+      "text": "五百吨纯银……整整两千五百万银马克，底座深扎地底岩层。等一下，脚底石砖为什么在微震？"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "shocked_still",
+      "stage_cue": "右耳紧贴银座，颊边白霜竟悄然退开一寸",
+      "text": "地底有东西在呼吸！每十二次呼吸搏动一下，像一颗埋在地心深处的沉重心脏。",
+      "ui_event": "show_card:EV-V1-05"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "furious_pale",
+      "stage_cue": "巴德尔跌撞冲进殿，拖走罗兰二十丈，假肢剧颤",
+      "text": "找死吗！我隔二十丈外这截八成银蚀断腿都要抽筋炸骨了，你还敢把耳朵往纯银底座上贴！"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "flat_glasses",
+      "stage_cue": "坐回六号柱暗影，接过咸肉白豆浓汤与烤土豆",
+      "text": "巴德尔叔，它每十二息跳一次。大圣堂下面的井水喝多了，是不是也会变成那种冰碴？"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "warning_grim",
+      "text": "趁热喝汤，不许再问。三晚扫完立刻滚回学院，别把命搭在这座大银坟里。"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "winters_clerk",
+      "speaker_name": "温特斯主事",
+      "portrait_variant": "smug_rigged",
+      "stage_cue": "周一上午九点，礼堂木箱抽签底板微响",
+      "text": "西翼罗兰·维恩组，抽中封存旧档《北XII-790》。共三百一十二人卷宗，十一月二十日交差！"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "领过封条已重新补好的《北XII-790》厚册",
+      "text": "真是巧合。两百七十五名凡人辅兵，每人十五银马克；三十七名白银圣徒，另算一百一十六银马克。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "stage_cue": "翻过扉页，目光停在老巴德尔的验棺签注上",
+      "text": "007马库斯·霍恩，023劳伦斯·韦伯，031科林·瓦尔。死因全是七九零年十月十四日殉教，严禁开棺。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "text": "可巴德尔叔签着‘每箱毛重五百一十至五百四十斤，未开棺未见尸’。真要是战死尸首，哪来这么重？"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "fearful_hopeful",
+      "stage_cue": "正午西门老榆树茶棚，玛尔塔割开草鞋夹层",
+      "text": "罗兰小先生，这是劳伦斯寄回的最后一封炭条。可上面的日期……比公文上写的阵亡日还晚了十九天！"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "examining_clue",
+      "stage_cue": "按平带着汗味的毛边纸片，辨认左手反斜字迹",
+      "text": "七九零年十一月三日，寒鸦关。‘三十七个重伤老弟兄……随军主教说回圣城闭门疗养除银’。"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "anxious_widow",
+      "text": "他明明十一月初还活着！是不是我拿这封信去大圣堂告状，就能领回那九十六银马克？"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "压住手心，眼神冷硬地截断她的话",
+      "text": "想活命就闭嘴。主事为了帮阵亡骑士凑够足额恤金，才故意把阵亡日期倒填了十九天。捅出去，一分都拿不到！"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "confused_sad",
+      "text": "倒填日期……那灰鹫吞掉的银子呢？我家里老小全指着这笔钱过冬啊。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "stage_cue": "掏出仅剩的银币与铜板，重重数出二十四文",
+      "text": "这二十四铜便士，算我买你那张假驳回单和原信抄本。"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "text": "六文搭一点半盐税司官船回家，剩下十八文在码头买两石半黑麦过冬。"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "grateful_tremble",
+      "text": "整整两银马克？小先生……可您自己棉袄里连件里衣都没衬……"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "text": "别磨蹭，官船一响哨立刻登舱，半个月内不准出铁林镇！船开了，我剩下的账才好算。"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "examining_clue",
+      "stage_cue": "下午两点一刻北四室，三倍放大镜扫过领条匣",
+      "text": "三十七名圣徒配二十四个月抚恤，一共八百八十八张领条。"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "text": "先查墨迹，北四邦寄来的纸条怎么全变成了索伦苦槠果铁胆墨？"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "examining_clue",
+      "text": "再看手印。六百九十六个红指印全渗出淡黄蓖麻油晕！"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "text": "北方过冬全使蜂蜡牛油印泥，只有圣城三区使这种贱价蓖麻朱砂。"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "把007、023与031三家领条叠压对光",
+      "text": "二十九户文盲遗属，全部只有六枚假指印轮流盖章！八户识字的也只出自两个书吏。",
+      "ui_event": "show_card:EV-V1-06"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "text": "通源钱庄兑出四千两百九十二银马克，二成八百五十八银马克留给外柜分润。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "text": "大头八成三千四百三十四银马克，全转进了审计司四号专户，内字-IV-04！"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "text": "内字专户归马丁内斯直管。十一月二十日我一签字，原卷立刻进西翼造纸坊石灰池打浆！"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "proud_soot",
+      "stage_cue": "傍晚托比端着涂蜂蜡的纸包弹壳进屋",
+      "text": "罗兰你看！我用蜂蜡封了二十发定装纸包弹，可刚揣怀里没半刻钟全化得粘成一团了。"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "flat_glasses",
+      "stage_cue": "头也不抬用骨刀剖开亚瑟借书的空心硬书脊",
+      "text": "蜂蜡熔点低。去东门药铺买廉价石蜡掺两成松香，两文一斤，凉透后硬得能防水抗挤压。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "curious_squint",
+      "text": "石蜡掺松香……高！等等，你拿左手反着往鹅皮纸上写什么呢，还要塞进人家公爵世子的书脊里？"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "十张左手反书缩略账与鱼胶一起封入硬书脊",
+      "text": "买命钱。原卷一进石灰池我就没了筹码。把八百八十八张假条细账藏进世子的书里，比锁进自己柜子保险十倍。"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "text": "明晚最后一次罚扫大圣堂。托比，若周三早上没看见我，你就把亚瑟那本书和桌底账条直接丢进炉灶。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "inquisition_agent",
+      "speaker_name": "裁判所暗探",
+      "portrait_variant": "cold_hooded",
+      "stage_cue": "周二深夜十一点四十五分，大圣堂六号柱后",
+      "text": "司长，第十二军团冬饷催款文书又到了，张口就要八万银马克现银。内字四号账上的银子怕是顶不住月底。"
+    },
+    {
+      "line_no": 41,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "gentle_prayer",
+      "stage_cue": "五十岁红衣大主教起身，灰麻袍肘部两块补丁",
+      "text": "告诉军部先拨三分之一黑麦折抵。夜深了，去前厅取两盏风灯，顺便请那位小书吏出来说话。"
+    },
+    {
+      "line_no": 42,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "flat_glasses",
+      "stage_cue": "握紧竹扫帚柄从六号柱阴影走入银白月光",
+      "text": "晚安，马丁内斯司长。学生罗兰·维恩，今日是罚扫圣座的最后一夜。"
+    },
+    {
+      "line_no": 43,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "mild_warning",
+      "stage_cue": "司长目光掠过罗兰洗得发白的灰袍袖口",
+      "text": "罗兰，铁梨木老算盘珠子棱角锋利，拨太快容易割破指腹。"
+    },
+    {
+      "line_no": 44,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "mild_warning",
+      "text": "冬天快到了，老老实实毕业，别让巴德尔在停尸房替你操心。"
+    },
+    {
+      "line_no": 45,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "微躬身送走灰麻袍背影，指节悄悄松开扫帚",
+      "text": "遵命，司长……肘部打补丁的主教，和半夜往地下运五百斤铅棺的是同一人。不能等到十一月二十日。"
+    }
+  ]
+}

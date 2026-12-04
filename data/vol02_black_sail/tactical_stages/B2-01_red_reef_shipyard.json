@@ -1,0 +1,678 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "stage_id": "B2-01",
+  "node_type": "tactical_stage",
+  "title": "B2-01 红礁黑吃黑：船舱夺银与灰脂暗线",
+  "source_chapters": [
+    44
+  ],
+  "timeline": "圣历793年6月25日 23:30 - 00:30（铁锚岛红礁走私海蚀洞）",
+  "location": "铁锚岛北端红礁走私海蚀洞 · 搁浅铁壳驳船“老海狗号”",
+  "est_play_minutes": 10,
+  "next_node_id": "S2-03",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "bg_b2_01_red_reef_cavern_4k",
+      "bg_b2_01_seadog_hold_4k"
+    ],
+    "bgm_id": "bgm_b2_smuggler_reef_raid",
+    "ambient_sfx": [
+      "sea_cave_tide_surge",
+      "iron_hull_creak",
+      "bolt_cutter_snap_underwater"
+    ]
+  },
+  "map_spec": {
+    "width": 15,
+    "height": 12,
+    "biome": "black_sail_smuggler_cavern",
+    "ascii_rows": [
+      "###############",
+      "#~~~WWWWWWWWWW#",
+      "#~~WWW========#",
+      "#BB~WW=..C..V=#",
+      "#BBNNNN....PV=#",
+      "#BBWWWN.P....=#",
+      "#~~WW~=..O.CV=#",
+      "#~~~~~========#",
+      "#~~~WW~~~~~~~~#",
+      "#~~~WW~~~~~~~~#",
+      "#~~~~~~~~~~~~~#",
+      "###############"
+    ],
+    "legend": {
+      "#": {
+        "name": "潮湿赤铁矿岩壁",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      "~": {
+        "name": "齐腰涌潮礁滩",
+        "passable": true,
+        "cover_def": 0,
+        "move_cost": 2,
+        "destructible": false
+      },
+      "W": {
+        "name": "落海深槽急流（失足即溺毙）",
+        "passable": false,
+        "cover_def": 0,
+        "move_cost": 99,
+        "destructible": false
+      },
+      "B": {
+        "name": "美第奇铅衬接应小艇",
+        "passable": true,
+        "cover_def": 1,
+        "move_cost": 1,
+        "elevation": 1,
+        "destructible": false
+      },
+      "N": {
+        "name": "防滑木质跳板栈桥",
+        "passable": true,
+        "cover_def": 0,
+        "move_cost": 1,
+        "elevation": 1,
+        "destructible": false
+      },
+      "=": {
+        "name": "老海狗号铆接铁舷",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      ".": {
+        "name": "四尺窄舱浸油木板",
+        "passable": true,
+        "cover_def": 0,
+        "move_cost": 1,
+        "destructible": false
+      },
+      "P": {
+        "name": "包铁橡木船肋柱",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      "C": {
+        "name": "鲸油密封货箱",
+        "passable": false,
+        "cover_def": 2,
+        "move_cost": 99,
+        "destructible": true,
+        "hp": 15
+      },
+      "O": {
+        "name": "渗油硫磺灯油桶",
+        "passable": false,
+        "cover_def": 1,
+        "move_cost": 99,
+        "destructible": true,
+        "hp": 10
+      },
+      "V": {
+        "name": "五百斤封铅银锭箱堆",
+        "passable": true,
+        "cover_def": 2,
+        "move_cost": 1,
+        "destructible": false
+      }
+    },
+    "special_zones": [
+      {
+        "zone_id": "wooden_gangplank_chokepoint",
+        "name": "水下铁丝网割断跳板",
+        "coords": [
+          [3, 4],
+          [4, 4],
+          [5, 4],
+          [6, 4],
+          [6, 5]
+        ],
+        "effect": "两侧即为落海深槽（W），近战仅容双人并进；火铳受潮湿海雾制约，每格受迫击退均可能坠海"
+      },
+      {
+        "zone_id": "seadog_narrow_hold",
+        "name": "老海狗号四尺窄舱",
+        "coords": [
+          [7, 3],
+          [8, 3],
+          [7, 4],
+          [8, 4],
+          [9, 4],
+          [7, 5],
+          [9, 5],
+          [10, 5],
+          [11, 5],
+          [12, 5]
+        ],
+        "effect": "四尺宽过道限制三尺半重刀挥弧，敌军二阶头目重砍极易卡死于船肋柱（P）"
+      },
+      {
+        "zone_id": "silver_ingot_vault",
+        "name": "十口封铅银锭舱底",
+        "coords": [
+          [12, 3],
+          [12, 4],
+          [12, 6]
+        ],
+        "effect": "存放十口铅箱共五百斤缚银锭（总值 12,500 银马克），缩孔内渗出活银丝与灰色腐尸油脂"
+      }
+    ]
+  },
+  "units_player": [
+    {
+      "id": "roland_wynne",
+      "name": "罗兰",
+      "role": "夜袭破局突击手（解构之瞳 / 丧钟）",
+      "spawn": [5, 4],
+      "stats": {
+        "hp": 58,
+        "atk": 20,
+        "def": 10,
+        "mov": 4,
+        "rng": 2,
+        "facing": "east",
+        "silver_seal_tier": 1,
+        "initial_silver_erosion": 0,
+        "weapon": "【丧钟】22寸双管霰弹枪 + 三尺花剑（左胸逆银髓）"
+      },
+      "skills": [
+        {
+          "skill_id": "deconstruct_eye_awakening",
+          "name": "解构之瞳 · 锁骨停顿狙击",
+          "type": "active",
+          "range": 2,
+          "cooldown_turns": 1,
+          "effect": "识破“独眼鳗”右锁骨肺伤 0.3 秒僵直与左眼铁罩死角，无视护甲与减伤触发弱点暴击"
+        },
+        {
+          "skill_id": "sleeve_flintlock_shot",
+          "name": "丧钟 · 十字刻槽破甲独头弹",
+          "type": "active",
+          "range": 2,
+          "ammo": 4,
+          "effect": "击发防潮牛油封蜡铜底纸弹，十步内精准洞穿胸腹并封喉破防，留存硝烟掩体"
+        }
+      ]
+    },
+    {
+      "id": "toby_watt",
+      "name": "托比",
+      "role": "水下破网盾卫兼铜壳火器工匠",
+      "spawn": [4, 4],
+      "stats": {
+        "hp": 66,
+        "atk": 15,
+        "def": 14,
+        "mov": 3,
+        "rng": 2,
+        "facing": "east",
+        "shield_frontal_dr_pct": 45,
+        "silver_seal_tier": 0,
+        "initial_silver_erosion": 0,
+        "weapon": "三层生牛皮嵌五毫米熟铁防暴盾 + 沉船铜底火散弹"
+      },
+      "skills": [
+        {
+          "skill_id": "crack_armor_barrage",
+          "name": "沉船铜底火齐射",
+          "type": "active",
+          "range": 2,
+          "ammo": 3,
+          "effect": "12号口径纸壳腊封粗铅弹破门轰散敌阵，引爆渗油木箱或震碎前排木盾"
+        },
+        {
+          "skill_id": "rawhide_bulwark_brace",
+          "name": "三层生牛皮顶盾卡位",
+          "type": "passive",
+          "effect": "卡住四尺窄舱入口，正面承受 45% 散弹铅丸与刀劈减伤，掩护罗兰侧翼绕杀"
+        }
+      ]
+    }
+  ],
+  "units_enemy": [
+    {
+      "id": "old_seadog_musketeer_1",
+      "name": "花布衫散弹水匪（前舱）",
+      "role": "老海狗号前舱哨兵",
+      "spawn": [7, 4],
+      "stats": {
+        "hp": 26,
+        "atk": 13,
+        "def": 6,
+        "mov": 3,
+        "rng": 2,
+        "facing": "west",
+        "silver_seal_tier": 0,
+        "weapon": "走私老旧散弹燧发铳"
+      },
+      "skills": [
+        {
+          "skill_id": "scatter_shot_volley",
+          "name": "舱门霰弹阻击",
+          "type": "active",
+          "range": 2,
+          "effect": "贴脸喷射生铁渣散弹，被铁面防暴盾挡下大半铅丸"
+        }
+      ]
+    },
+    {
+      "id": "old_seadog_musketeer_2",
+      "name": "花布衫火铳手（左舷）",
+      "role": "赤脚火枪水鬼",
+      "spawn": [7, 6],
+      "stats": {
+        "hp": 26,
+        "atk": 13,
+        "def": 6,
+        "mov": 3,
+        "rng": 2,
+        "facing": "west",
+        "silver_seal_tier": 0,
+        "weapon": "双管手铳与短鱼叉"
+      },
+      "skills": [
+        {
+          "skill_id": "rusty_flintlock_fire",
+          "name": "货箱掩护点射",
+          "type": "active",
+          "range": 2,
+          "effect": "躲在鲸油箱后放冷枪，击中火药桶会波及自身"
+        }
+      ]
+    },
+    {
+      "id": "old_seadog_cutthroat_1",
+      "name": "一阶水匪弯刀手",
+      "role": "走私船内舱打手",
+      "spawn": [9, 5],
+      "stats": {
+        "hp": 34,
+        "atk": 15,
+        "def": 8,
+        "mov": 3,
+        "rng": 1,
+        "facing": "west",
+        "silver_seal_tier": 1,
+        "initial_silver_erosion": 16,
+        "weapon": "缺口登船短弯刀"
+      },
+      "skills": [
+        {
+          "skill_id": "hooked_cutlass_slash",
+          "name": "窄舱乱刀砍劈",
+          "type": "active",
+          "range": 1,
+          "effect": "催动一阶灰皮银印猛劈，试图把突击手逼退回跳板落海"
+        }
+      ]
+    },
+    {
+      "id": "old_seadog_cutthroat_2",
+      "name": "护箱双钩打手",
+      "role": "银箱底舱守卫",
+      "spawn": [10, 6],
+      "stats": {
+        "hp": 36,
+        "atk": 15,
+        "def": 9,
+        "mov": 3,
+        "rng": 1,
+        "facing": "west",
+        "silver_seal_tier": 1,
+        "initial_silver_erosion": 18,
+        "weapon": "包铁抓钩与鲨皮盾"
+      },
+      "skills": [
+        {
+          "skill_id": "cargo_hold_ambush",
+          "name": "货堆夹击拖拽",
+          "type": "active",
+          "range": 1,
+          "effect": "借鲸油箱狭窄拐角拦截接近银锭堆的敌人"
+        }
+      ]
+    },
+    {
+      "id": "one_eyed_eel_pablo",
+      "name": "“独眼鳗”巴勃罗",
+      "role": "二阶覆甲狂战头目",
+      "spawn": [11, 5],
+      "stats": {
+        "hp": 84,
+        "atk": 22,
+        "def": 14,
+        "mov": 3,
+        "rng": 1,
+        "facing": "west",
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 42,
+        "weapon": "三十磅三尺半鲨齿重刀 + 左臂三爪浸毒铁钩"
+      },
+      "skills": [
+        {
+          "skill_id": "heavy_overhead_cleave",
+          "name": "三十磅鲨齿斜劈",
+          "type": "active",
+          "range": 1,
+          "cost_erosion": 4,
+          "effect": "42% 银蚀狂催巨刃力劈，若被侧移避开则重刀极易深卡入包铁船肋柱（P）"
+        },
+        {
+          "skill_id": "poison_hook_blindspot",
+          "name": "三爪毒钩扫掠",
+          "type": "passive",
+          "effect": "左眼带刺铁罩遮蔽右侧视野，但右锁骨陈年肺伤导致每次劈空必有 0.3 秒僵直"
+        }
+      ]
+    }
+  ],
+  "units_npc": [
+    {
+      "id": "vivian_medici",
+      "name": "薇薇安·美第奇",
+      "role": "美第奇家主 · 铅板静音小艇观测者",
+      "spawn": [1, 4],
+      "stats": {
+        "hp": 40,
+        "atk": 8,
+        "def": 6,
+        "mov": 0,
+        "rng": 2,
+        "facing": "east",
+        "silver_seal_tier": 0,
+        "non_combatant_observer": true,
+        "status": "立于小艇舰桥暗影，持螺钿双管短铳冷眼核算时间与账本"
+      },
+      "skills": []
+    },
+    {
+      "id": "mateo_steward",
+      "name": "马泰奥",
+      "role": "美第奇老管家兼外围滩头清道率领者",
+      "spawn": [2, 5],
+      "stats": {
+        "hp": 52,
+        "atk": 14,
+        "def": 10,
+        "mov": 0,
+        "rng": 2,
+        "facing": "east",
+        "silver_seal_tier": 1,
+        "non_combatant_observer": true,
+        "status": "率十二名持消音强弩家丁压制外围滩头十九名花布衫散匪"
+      },
+      "skills": []
+    }
+  ],
+  "battle_rules": {
+    "phases": 2,
+    "turn_limit": 10,
+    "victory_conditions": [
+      "突破四尺窄舱，击毙二阶覆甲狂战头目【“独眼鳗”巴勃罗】并肃清船舱残敌",
+      "清点并抢运十口封铅木箱（五百斤掺灰脂古怪银锭）撤回美第奇接应小艇"
+    ],
+    "defeat_conditions": [
+      "罗兰或托比任意一人阵亡或跌落深槽急流（W）",
+      "超过 10 回合仍未结束战斗，引来老鲨鱼港口巡逻快船封锁溶洞"
+    ],
+    "silver_ammo_economy": {
+      "starting_silver_piercing_slugs": 4,
+      "copper_primer_paper_shells": 8,
+      "note": "托比改制的沉船铜底火腊封纸壳弹无惧海洞潮气，每回合可稳定连发，不必省弹药"
+    }
+  },
+  "map_gimmicks": [
+    {
+      "gimmick_id": "deep_sea_drowning_edge",
+      "name": "落海即死涌潮深槽",
+      "trigger": "全回合被动",
+      "rule": "防滑跳板（N）两侧即为涨潮激流深槽（W），外围水匪受重击后仰翻滚入槽即被暗流卷走溺亡，我方亦不可贸然逼近断崖边缘。"
+    },
+    {
+      "gimmick_id": "narrow_hull_pillar_jam",
+      "name": "四尺窄舱船肋卡刀",
+      "trigger": "巴勃罗发动重劈且命中角度偏斜时",
+      "rule": "“老海狗号”过道仅四尺宽，巴勃罗三十磅三尺半长刀挥弧受制，劈偏即深深楔入包铁橡木船肋柱（P），暴露左臂毒钩与右锁骨旧伤 0.3 秒硬直。"
+    },
+    {
+      "gimmick_id": "grey_corpse_grease_audit",
+      "name": "银锭缩孔灰脂异象",
+      "trigger": "清点十口封铅木箱（V）时",
+      "rule": "击穿铅封检验五百斤缚银，可见凝固银块缩孔中嵌有极细活银丝与灰白色粘稠异香油脂，需以第七科稽核扣押封条拍封留证。"
+    }
+  ],
+  "mid_battle_dialogue": [
+    {
+      "trigger_id": "turn_1_board_start",
+      "condition": "第1回合开始时触发",
+      "lines": [
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "水下铁丝网已剪断。四尺长铁钳沉在礁底，防暴盾顶前，你们进舱。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "跳板左右是涨潮深槽，一步踩空就是十尺海沟。托比扛住正前火铳。"
+        },
+        {
+          "speaker_id": "vivian_medici",
+          "speaker_name": "薇薇安·美第奇",
+          "text": "外围十九只花衫老鼠归马泰奥清场。舱内五百斤银子，天亮前必须过秤。"
+        },
+        {
+          "speaker_id": "mateo_steward",
+          "speaker_name": "马泰奥",
+          "text": "夫人请站稳舰桥。消音强弩已压死礁滩缺口，一只耗子也逃不出去。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "腊封纸壳散弹不受海雾潮气影响。二十分钟内清完窄舱，走。"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "生牛皮衬五毫米熟铁！前舱土散弹打不穿，尽管压上去！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "hold_breached_gunfire",
+      "condition": "玩家推进至老海狗号内舱（x>=7）或击破前排哨兵",
+      "lines": [
+        {
+          "speaker_id": "old_seadog_musketeer_1",
+          "speaker_name": "花布衫散弹水匪",
+          "text": "见鬼！是美第奇家的铁甲护卫？老式铁渣铅丸怎么打穿不了那破木盾！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "沉船捞出来的黄铜底火配定装纸弹，比你们海盗黑药快四倍！"
+        },
+        {
+          "speaker_id": "one_eyed_eel_pablo",
+          "speaker_name": "“独眼鳗”巴勃罗",
+          "text": "别退！后面就是五百斤老鲨鱼的点名银锭！谁放人进底舱老子剁谁手指！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "巴勃罗，一阶半的杂牌货也敢碰四十二成银蚀。你左眼罩后全是死角。"
+        },
+        {
+          "speaker_id": "one_eyed_eel_pablo",
+          "speaker_name": "“独眼鳗”巴勃罗",
+          "text": "少装神弄鬼！这把三十磅鲨齿重刀连老鲨鱼护卫的铁甲都能连肩劈碎！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "过道只有四尺宽。你挥三尺半的重刀，连半圈弧度都拉不开。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "pablo_pillar_jam_deconstruct",
+      "condition": "巴勃罗血量低于 70% 或罗兰对其施放【解构之瞳】",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "右锁骨第三肋间呼吸发滞，收刀比左臂毒钩慢整整零点三秒。"
+        },
+        {
+          "speaker_id": "one_eyed_eel_pablo",
+          "speaker_name": "“独眼鳗”巴勃罗",
+          "text": "呃啊——该死的橡木肋柱！三尺半刀刃怎么卡进包铁槽里拔不出来！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "三尺花剑钉死你左腕三爪毒钩的死轴。现在换【丧钟】左管上膛。"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "头儿，那是刻了十字槽的四钱缚银独头弹！贴脸轰下去连人带钢都能炸碎！"
+        },
+        {
+          "speaker_id": "one_eyed_eel_pablo",
+          "speaker_name": "“独眼鳗”巴勃罗",
+          "text": "别——那是老鲨鱼点名送去青铜熔炉的——呃！！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "两发点射洞穿胸腔与喉骨。算作美第奇收编的违约利息。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "crate_grease_discovery",
+      "condition": "接近十口封铅银箱堆（x>=11）或全灭船舱守卫时",
+      "lines": [
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "头儿快看！十口封铅箱整整齐齐五百斤！市价足足一万二千五百银马克！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "用枪管挑开铅封。不对——正常官铸银锭的缩孔里哪来的活银丝？"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "这股怪味像烧干的死鲸蜡混了防腐香脂！银块里面还渗出灰白色油脂！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "活人脊椎熬出来的腐脂，掺了七成纯银浇成假官锭走私。"
+        },
+        {
+          "speaker_id": "vivian_medici",
+          "speaker_name": "薇薇安·美第奇",
+          "text": "难怪黑帆港日吞三千两银子不见物价暴跌。这是用人命折算成的阴间通货。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "拿一块切角样本收进防渗铅盒。把索伦第七科稽核扣押封条贴上铁门。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "victory_extraction_barge",
+      "condition": "战斗胜利并完成接应撤离时",
+      "lines": [
+        {
+          "speaker_id": "mateo_steward",
+          "speaker_name": "马泰奥",
+          "text": "十口铅箱全部抬上静音小艇，海面未留一滴浮油与木屑，撤离通道畅通。"
+        },
+        {
+          "speaker_id": "vivian_medici",
+          "speaker_name": "薇薇安·美第奇",
+          "text": "五百斤缚银扣去黑市熔炼折损，按四六开入账。你比索伦来的官老爷利索得多。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "账面只算死银，缩孔里的活人油脂另算账。船靠暗码头前别动我的铅盒。"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "沉船底火经这一仗完全定型了！给我两天工期，能攒出三十发定装快射弹。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "留好那枚掺灰油脂的银样本。迟早要顺着这股尸油味摸进老鲨鱼的水下总库。"
+        },
+        {
+          "speaker_id": "vivian_medici",
+          "speaker_name": "薇薇安·美第奇",
+          "text": "拉缆启航。天亮之前，这批死人的银子会先填平美第奇商会的现金缺口。"
+        }
+      ]
+    }
+  ],
+  "veo_cutin_slots": [
+    {
+      "slot_id": "veo_b2_01_gangplank_breach",
+      "trigger_ref": "turn_1_board_start",
+      "duration_sec": 8,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Midnight raid inside a cavernous red iron-ore sea cave at Anchor Island, relentless foaming tide surging into deep lethal sea trenches on both sides of a narrow wet timber gangplank leading into a grounded rusted iron lighter ship; 17-year-old craftsman Toby Klein crouches forward behind a thick triple-layered rawhide and riveted 5mm iron riot shield sparking under rusted musket pellets, 19-year-old marksman Roland Wayne in soaked charcoal canvas jacket and flat cap advances tightly in his shadow gripping a 22-inch double-barrel shotgun; in the dark foreground, 26-year-old widow Vivian Medici stands calmly on a lead-lined silent barge holding a pearl-inlaid derringer under cold lantern mist, dark Victorian maritime grimdark oil painting, Rembrandt chiaroscuro lighting",
+      "sfx_notes": "涌潮拍打海蚀岩壁的轰鸣，防暴盾被土散弹击打的沉闷铁震，远处消音强弩穿透肉体的微弱撕裂声"
+    },
+    {
+      "slot_id": "veo_b2_01_deconstruct_pablo",
+      "trigger_ref": "pablo_pillar_jam_deconstruct",
+      "duration_sec": 10,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Claustrophobic four-foot-wide oil-soaked oak cargo corridor inside the grounded iron pirate hull, lantern swaying wildly; 48-year-old burly pirate boss One-Eyed Eel wearing a barbed iron eyepatch swings a 30-pound 3.5-chi shark-tooth heavy saber that violently embeds deep into an iron-clad oak ship-rib pillar, freezing his right collarbone old-lung injury for a split second; Roland Wayne flashes past the left blindspot pinning Pablo's poison-clawed forearm against the bulkhead with a three-foot rapier while ramming the 22-inch Death Knell double-barrel shotgun point-blank into Pablo's chest and firing a cross-scored silver slug in blinding orange muzzle flame, visceral dark maritime oil painting",
+      "sfx_notes": "三十磅重刀深楔入包铁橡木柱的震颤声，花剑格架毒钩的冷铁清鸣，近距重霰弹震碎胸骨的轰隆爆响"
+    },
+    {
+      "slot_id": "veo_b2_01_grey_grease_silver",
+      "trigger_ref": "crate_grease_discovery",
+      "duration_sec": 8,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Close-up chiaroscuro frame inside the dim cargo bilge: Roland prying open a heavy lead-lined crate revealing stacks of gleaming 500-jin crude binding-silver ingots; inside a jagged cooling shrink cavity at the center of an ingot, eerie translucent silver filaments and pale grey viscous corpse grease ooze out under storm-lantern glow as Roland slams a crimson wax Seventh Audit Division confiscation seal onto the iron door, dark gothic forensic atmosphere",
+      "sfx_notes": "撬棍撬开厚铅封口的咯吱金属摩擦声，潮湿船底水滴回响，硬质红火漆印拍落铁门的低沉闷音"
+    }
+  ],
+  "rewards_and_mutations": {
+    "ledger_cards_unlocked": [
+      "EV-V2-05"
+    ],
+    "ledger_card_refs": [
+      "EV-V2-05"
+    ],
+    "seized_dirty_notes_silver": 12500,
+    "state_mutations": {
+      "flags_planted": [
+        "b2_01_red_reef_cleared",
+        "grey_grease_silver_verified",
+        "ev_v2_05_unlocked",
+        "vivian_alliance_sealed"
+      ],
+      "seized_silver_jin": 500,
+      "toby_paper_cartridge_prototype": true
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S1-04",
+  "node_type": "story_node",
+  "title": "灰骸初现与活埋铅棺",
+  "source_chapters": [10, 11, 12, 13, 14, 15],
+  "timeline": "圣历792年10月23日 - 10月31日 18:00",
+  "location": "慈悲堂 / 钟楼六层 / 枢密院外档库 / 地下圣徒墓室",
+  "est_play_minutes": 5.0,
+  "next_node_id": "B1-02",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_MERCY_HALL_MORTUARY",
+      "BG_OLD_BELL_TOWER_ATTIC",
+      "BG_PRIVY_ARCHIVE_B4",
+      "BG_UNDERGROUND_SAINT_VAULT"
+    ],
+    "bgm_id": "BGM_LEAD_AND_SILVER_SCALE",
+    "ambient_sfx": [
+      "SFX_BLIZZARD_STONE_BRIDGE",
+      "SFX_CROWBAR_OAK_CRACK",
+      "SFX_POCKET_WATCH_TICK"
+    ]
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S1-04-A",
+      "trigger_at_line": 22,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Snowstorm twilight on a gothic stone bridge overlooking dark frozen canal; a handsome young blonde noble knight in charcoal fur-trimmed riding cloak unclasps an intricate twin-lion silver-plated pocket watch and places it gently into the ink-stained hand of a thin grey-coated scribe in copper-wire glasses.",
+      "sfx_notes": "Howling first-snow gale, soft snap of silver watch chain, crisp brass click of hinged lid closing."
+    },
+    {
+      "slot_id": "VEO-S1-04-B",
+      "trigger_at_line": 39,
+      "duration_sec": 12,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Subterranean Saint Vault lit only by cupped amber oil lamps at 11:35 PM; a muscular broadsword knight and grey-coated auditor lever open splintered black oak coffin 007 packed with grey lead mortar and nine deep bloody fingernail gouges inside the lid, beside hollow empty coffin 031 melted cleanly down through thick lead and stone into a pitch-black drainage shaft.",
+      "sfx_notes": "Greased iron hinges sighing open, sharp splinter of wet oak, distant wet echo rising from broken shaft below."
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V1-07",
+    "EV-V1-08",
+    "EV-V1-09"
+  ],
+  "state_mutations": {
+    "purse_note": "收霍尔半躯检验分成 4 文余 17 文，钟楼购汤 4 文余 13 文，守灯津贴 3 文垫支小伊恩芦苇草鞋 2 文后余 14 文（另获双狮镀银怀表与六齿铜钥匙）",
+    "flags_planted": [
+      "flag_ash_husk_claw_7_5_inch",
+      "flag_marcus_nine_fingers_confirmed",
+      "flag_weighbridge_19610_jin_530_avg",
+      "flag_arthur_twin_lion_watch",
+      "flag_ian_scars_seven_nails_rhyme",
+      "flag_031_colin_alive_5lb_tallow"
+    ],
+    "flags_resolved": [
+      "flag_lawrence_790_11_03_letter",
+      "flag_888_receipts_6_thumbs_4292"
+    ]
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "proud_soot",
+      "stage_cue": "初雪夜北四室，托比扛着船用信号灯改装筒",
+      "text": "烟煤涨到二十文了！别算煤价，看我改的镁粉探照灯，能连闪五次瞎人三十步！"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "constable_hall",
+      "speaker_name": "霍尔队长",
+      "portrait_variant": "impatient_badge",
+      "stage_cue": "晚上八点慈悲堂，血水从停尸木箱滴落",
+      "text": "硝皮巷暗渠口五天失踪了三个夜班皮匠和暗娼红杏。剩这半截躯干，签个野狗啃死，八文。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "examining_corpse",
+      "stage_cue": "蹲身拨开残躯第五到第九根胸肋",
+      "text": "霍尔队长靴底还沾着暗渠青苔。第五到第九根肋骨被七寸半宽的五爪直接扯断。"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "从第七肋间刮出一枚六边形淡银薄鳞",
+      "text": "巴德尔叔，它还热着。鳞片上是大圣堂没药味，混着咱们慈悲堂的樟脑防腐兽脂。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "furious_pale",
+      "stage_cue": "抢过鳞片丢进铁炉烧作灰黑焦块",
+      "text": "闭嘴！十一月二十号结业前不准再摸晚上来的尸体。明早去，别在停尸房发疯！"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "serious_noble",
+      "stage_cue": "周五傍晚，四人在旧钟楼羊杂汤锅前围坐",
+      "text": "先看我查到的粮饷异常。七九〇年十月二十日至十一月二十六日，寒鸦关整整三十六天。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "calculating_noble",
+      "text": "那三十七名‘阵亡’圣徒名下，天天核发上等金麦粉、止痛苦艾酒，还有四号铁链押运南下。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "brooding_blade",
+      "stage_cue": "加尔文握着瘪银酒壶，将三银马克拍上桌面",
+      "text": "把那份不公开的三十七人名单给我。我只要找一个人——编号零零七，马库斯·霍恩。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "grim_pain",
+      "stage_cue": "唐纳德一把抓皱那张钞票，后腰微颤",
+      "text": "收起你的脏钱，克劳狄乌斯的儿子！老子查账不是为了替逃将家族擦屁股！"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "把四碗羊杂汤推进桌面中央",
+      "text": "汤四文，平摊。加尔文，我把名单给你，你先交代清楚马库斯·霍恩的右手指。"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "fierce_still",
+      "text": "七八四年十月，马库斯为了拉我父亲上冰桥，齐根断了右手大拇指。外号九指马库斯。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "low_suspicious",
+      "stage_cue": "唐纳德脸色发青，从桌下拍出烧焦半角的字条",
+      "text": "算他妈鬼证了！他只有九根指头！再看老马修死前塞给我那张库房焦纸条！"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "examining_clue",
+      "stage_cue": "并排摊开八百八十八张领条抄件与劳伦斯炭条",
+      "text": "‘七九〇圣徒共三十七具，银蚀逾五成半，抵城前灌五百斤缚银生铅封棺。’全对上了。"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "text": "九指的死人能在全城按下清晰双箕右拇指印，而八百八十八张领条一共才用了六枚假指印。"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "serious_noble",
+      "text": "明早九点跟我进枢密院外档库B-4室，直接翻北门税关当晚的地秤原始账。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "stage_cue": "周六清晨枢密院外档库，灰木尺压住泛黄秤单",
+      "text": "十一月二十六日夜，六辆重车毛重两万四千七百一十斤，空车出关减皮五千一百斤。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "text": "三十七口铅棺净重整整一万九千六百一十斤，平均每口五百三十斤。每口足足多灌了一百八十斤生铅！"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "shocked_noble",
+      "stage_cue": "亚瑟手指顺着账页最底下的老秤匠批注下移",
+      "text": "快看老秤匠格雷留的小字：三号车与五号车过磅时棺内连震三声，秤砣跳起，裁判所却说是铅块松了。",
+      "ui_event": "show_card:EV-V1-07"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "text": "三号车装零零七号马库斯，五号车装零三一号科林·瓦尔。入关那夜，棺材里的活人还没断气。"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "serious_noble",
+      "stage_cue": "风雪桥上停步，亚瑟从衣襟解下镀银怀表",
+      "text": "我十九岁礼上的利昂双狮镀银怀表，你拿去卡地下墓园换岗的秒数。办完这桩，跟我去北方管军需。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "text": "十金王冠的年薪我暂记账上，表我借来掐夜巡。不过莫泽尔的税官，还是比北境军需长活得久。"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "gentle_smile",
+      "text": "表盖里刻着‘愿白昼常伴吾友’。周一你去地下核验鲸油账，千万别惊动墓园执事。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "pale_scared",
+      "stage_cue": "周一一点半，瘦弱守灯童拎着长铁钩走下三十六级石阶",
+      "text": "书吏先生，这儿四百多盏鲸油长明灯都归我添油。草鞋破了些，冻脚不碍事。"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "stage_cue": "借着验油账，目光停在小伊恩左腕内侧密密麻麻刀疤",
+      "text": "十四岁就放血攒伤疤了？你手里哼的歌谣，我好像听北境老兵唱过。"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "whisper_rhyme",
+      "text": "《铁匠铺的七根钉》……六根钉死偷火的人，第七根留给天亮开门。我哥生前最爱唱。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "flat_glasses",
+      "text": "你哥叫科林·瓦尔，编号零三一，就封在前面那扇双弹簧黄铜锁的圣徒墓室里吧？"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "panicked_block",
+      "stage_cue": "小伊恩猛地横铁钩挡住铜锁，脸色惨白",
+      "text": "别提他！执事老爷替我攒着抚恤银子到十八岁呢！求你别查那间墓室，千万别开棺！"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "借检查母灯锁孔按入软蜂蜡，随手递过两文钱",
+      "text": "我不开棺，只量鲸油。这两文去街口买双一文半的新芦苇草鞋，剩下的半文买块热麦饼。"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "focused_craft",
+      "stage_cue": "周二工坊暗角，锉刀刮出六齿黄铜钥匙坯",
+      "text": "按你的蜂蜡模锉好了六齿铜钥匙。别提什么酬劳，那把工-IV-09卡尺我还欠着人情呢。"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "周三夜十一点三十三分，猪油抹门轴溜进圣徒厅",
+      "text": "换岗空窗总共二十二分钟，现在剩十九分。加尔文，撬左排第一个，零零七号棺。"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "grim_strain",
+      "stage_cue": "撬棍崩断封漆，棺盖内壁赫然垂满血抓痕",
+      "text": "四百斤缚银生铅浆浇到了胸口……下巴脱臼灌满铅，里面还绑着倒刺铁链！"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "text": "数棺盖内侧。整整九道抓烂木板的血指甲印，唯独右手缺了大拇指。真的是九指马库斯。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "choking_grief",
+      "stage_cue": "加尔文咬破缠手布强压灰白银气，撕下半截飞马铜领徽",
+      "text": "他活着进城，在闷死的铅棺里挠了一整夜……这就是大圣堂供奉的圣徒永眠之所！"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "指节敲过零三一号，传出石膏混煤灰的空响",
+      "text": "别停，撬零三一号科林·瓦尔！这口棺材的声音是空的！"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "shocked_combat",
+      "stage_cue": "棺盖翻开，两寸铅底与三尺玄武岩台被撕出两尺黑洞",
+      "text": "里头没人！铅皮熔穿，石台往下掏了个直通地下暗渠的洞……墙角全是淡银鳞片和碎芦苇草！"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "拦住拔剑欲下洞追杀的加尔文，扫去一撮苦艾兽脂",
+      "text": "退回来！硝皮巷吃人的怪物就是零三一号，但这头活着的灰骸才是能砸烂审计司的活铁证！",
+      "ui_event": "show_card:EV-V1-08"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "stage_cue": "周四下午慈悲堂，罗兰合上三年份《耗材出入库流水簿》",
+      "text": "巴德尔叔，您那本流水账我算清了。从七九〇年十二月三十日起，足足二十三个月。"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "bitter_handout",
+      "stage_cue": "巴德尔正把八成银蚀断腿泡进明矾红花热水桶",
+      "text": "地下停尸房闹耗子，啃坏些防腐料有什么稀奇？"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "指向北墙通风铁栅下抹过羊油石墨的滑轨与五磅兽脂块",
+      "text": "哪有耗子每月准时只偷三磅半苦艾防腐兽脂加一磅半封蜡，整整二十三个月一口咬定一百一十五磅？",
+      "ui_event": "show_card:EV-V1-09"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "text": "白灰地上踩着旧三趾草鞋印，压着我刚给小伊恩买的新芦苇草鞋纹。今晚这五磅双倍苦艾脂，也是留给他的吧。"
+    },
+    {
+      "line_no": 41,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "weary_sad",
+      "stage_cue": "老裁缝叹息声砸进热水桶，盯着壁炉火光",
+      "text": "两年前腊月寒夜，十二岁的小家伙割腕滴血喂地下，偷挖生蛆尸油……我心软放了一回，就喂了两年。"
+    },
+    {
+      "line_no": 42,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "warning_grim",
+      "text": "可最近三个月它冲破暗渠吃了活人肉，区区五磅苦艾脂早压不住兽性了。"
+    },
+    {
+      "line_no": 43,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "warning_grim",
+      "text": "这周日十一月三号十点半送完最后一次，我亲手用灰浆砌死北墙风口。"
+    },
+    {
+      "line_no": 44,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "擦亮燧发袖珍短铳，磨响五寸剔骨刀刃",
+      "text": "离十一月三号还有三天。可灰鹫和外柜那群人，只怕等不到周日就会先来拆我们这根硬骨头。"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S2-04",
+  "node_type": "story_node",
+  "title": "血珍珠黑市与死雾海沟",
+  "source_chapters": [
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "timeline": "圣历794年3月26日 - 4月29日",
+  "location": "咸鱼骨客栈、古钟楼四层、珊瑚骨暗拍场、望海亭",
+  "est_play_minutes": 5.5,
+  "next_node_id": "B2-02",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_CLOCKTOWER_PLUM_RAIN_4F",
+      "BG_CORAL_BONE_AUCTION_VAULT",
+      "BG_SEAGAZE_PAVILION_DUSK"
+    ],
+    "bgm_id": "BGM_PLUM_RAIN_AND_DEEP_TRENCH",
+    "ambient_sfx": [
+      "SFX_APRIL_PLUM_RAIN_LOUVER",
+      "SFX_BLACK_MARKET_GAVEL",
+      "SFX_SUBTERRANEAN_TIDE_ECHO"
+    ]
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S2-04-A",
+      "trigger_at_line": 12,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Dim fourth-floor clocktower workshop during April plum rainstorm, sudden lightning gust blowing open wooden louver to extinguish oil lamp into pitch blackness, match flare revealing pale scholar Evelyn pupils contracting slowly with snow-blind frost rim over steaming white-pepper oyster chowder, Roland quietly closing shutter and sliding shaded brass kerosene lamp three inches beside her left hand.",
+      "sfx_notes": "Sudden gust slamming louver latch, sharp match strike hiss, bubbling oyster chowder pot over pine charcoal."
+    },
+    {
+      "slot_id": "VEO-S2-04-B",
+      "trigger_at_line": 31,
+      "duration_sec": 11,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Extreme macro lens inside dark inn study beneath twin brass compound microscope objectives, fractured dull-crimson Blood Pearl scrap revealing microscopic human lumbar trabecular honeycomb fused with helical pure silver crystals, match-cut dissolving onto weathered fourth-epoch sea chart marking ten-thousand-meter Abyssal Trench of Dead Fog.",
+      "sfx_notes": "Precise brass microscope focus rack click, ghostly deep-cavern water drip and metallic silver chime."
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V2-07",
+    "EV-V2-08"
+  ],
+  "state_mutations": {
+    "purse_note": "购“血珍珠”炉底碎粒支出6金王冠；樟木箱余现银2金王冠14银马克；加尔文付老佩德罗黑船包租银10银马克。",
+    "flags_planted": [
+      "calvin_24pct_scar_arrived",
+      "evelyn_snow_blindness_discovered",
+      "blood_pearl_spinal_marrow_verified",
+      "dead_fog_trench_800li_river_mapped",
+      "borgia_78pct_confession_debunked"
+    ],
+    "flags_resolved": []
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "scarred_24pct_cloak",
+      "stage_cue": "圣历七百九十四年三月二十六日，莱昂护航船队靠岸，加尔文左颊带着三寸浅疤步入客栈石室。",
+      "sfx": "SFX_HEAVY_BOOT_THUD",
+      "text": "正月十五死人沟遇上八尺灰骸王种，超限连斩十六次后，我银蚀彻底锁在百分之二十四。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟·莱昂哈特",
+      "portrait_variant": "grave_commander",
+      "stage_cue": "二十一岁的莱昂世子摘下深蓝斗篷，将埃米尔与亨利克核验的北境急报摊上木桌。",
+      "text": "冬天壁垒灰潮未曾休眠，阵亡逾四千，圣血配耗暴涨两倍半。六十四岁铁公爵奥托二月吐血。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "罗兰抬眸审视老友发红的眼底，迅速心算出壁垒高阶战力的崩溃临界线。",
+      "text": "铁公爵银蚀逼近八成五以上，北四邦继位危机近在眼前。加尔文，你亲自跨海来买药？"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "fierce_resolve",
+      "stage_cue": "加尔文解开护心皮甲，重重拍出一整袋沉甸甸的金王冠。",
+      "sfx": "SFX_GOLD_CROWN_CLINK",
+      "text": "雷恩哈特恩师银蚀已到七成五。我典当亡母蓝宝石剑凑六百金王冠，专程拍一粒血珍珠！"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calculating_grim",
+      "stage_cue": "罗兰按住金币袋口，翻出去年在礼拜堂刮下的那粒骨髓铅晶残屑。",
+      "text": "黑市一粒五百金王冠抵一万银马克。先拿碎渣验过成色，别花倾家荡产的钱替死人买毒药。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟·莱昂哈特",
+      "portrait_variant": "concerned_ally",
+      "stage_cue": "亚瑟压低嗓音，看了一眼窗外雨雾中巡弋的黑鲨双桅快船。",
+      "text": "埃米尔与亨利克留在雄狮之心号盯南五邦军费单。黑市门禁极严，需有本地银团的暗筹码。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "flat_glasses",
+      "stage_cue": "罗兰掏出薇薇安提前备好的两枚血珊瑚赌筹，又转头取过一篮沾着海泥的黑礁牡蛎。",
+      "text": "红珊瑚筹码我早备齐了。黑市月底才开场，今晚我先上古钟楼，把霍恩比那角死海图撬出来。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "gentle_facade",
+      "stage_cue": "四月八日钟楼梅雨夜，罗兰提二十四只黑礁牡蛎上四楼，拿五寸解骨刀撬肉熬白胡椒浓汤。",
+      "sfx": "SFX_APRIL_PLUM_RAIN_LOUVER",
+      "text": "外面梅子雨下得发潮，牡蛎汤里加了白胡椒驱寒，先趁热喝半碗再摊卷宗。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "composed_mask",
+      "stage_cue": "伊芙琳接过瓷碗，手指隔着羊皮套探向墙角那张缺了左下角海床图层的残卷。",
+      "text": "审计大人最近倒关心起《排海暗闸》残卷？霍恩比师傅当年说过，西南暗崖底下藏着大货。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "testing_probe",
+      "stage_cue": "骤雷砸响海崖，狂风猛地撞开百叶木窗吹熄铜油灯，四楼瞬间堕入伸手不见五指的黑夜。",
+      "sfx": "SFX_THUNDER_LAMP_OUT",
+      "text": "别动。窗栓生锈脱扣了，我摸一下桌角的防风火柴盒。"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "snow_blind_freeze",
+      "stage_cue": "嚓地亮起火柴，罗兰清楚捕捉到她瞳孔在光暗转换下足足滞后三秒才勉强收缩。",
+      "text": "……没事，刚才风沙吹进眼睛，缓过这口黑气就好了。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "deconstruct_eye",
+      "stage_cue": "火柴微光映出她眼底灰白灼伤边缘——标准极地重度雪盲留下的夜盲暗适应滞后旧伤。",
+      "text": "北境冰原反射日光灼伤的雪盲旧疾，每逢骤暗就要瞎足三秒。先坐下喝口汤压压寒气。"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "quiet_mercy",
+      "stage_cue": "罗兰合上木窗插好铜栓重燃火芯，一言不发把带遮光铜罩的煤油灯往她左手边推近三寸。",
+      "text": "遮光板偏左三寸照图，光晕不刺眼睛。这碗牡蛎汤还烫，慢些喝。"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "softened_guard",
+      "stage_cue": "伊芙琳低垂睫毛望住三寸挪移后温柔避开眩光的灯罩，沉默半晌，从暗格抽出残缺古海图。",
+      "text": "这是霍恩比留下的一角西海海床图……西边一百海里外，标着古名死雾海沟。"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "disguised_mask",
+      "stage_cue": "四月二十四日子夜，罗兰替加尔文肩头封银伤放两盎司黑血作验身凭证，戴白鲟鱼面具入鲸骨盐栈。",
+      "sfx": "SFX_BLACK_MARKET_GAVEL",
+      "text": "红珊瑚筹码过关，加尔文按住剑柄别抬头。台上的拍卖师红蟹马上要亮第十二号压轴货。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "auctioneer_balthazar",
+      "speaker_name": "“红蟹”巴尔塔萨",
+      "portrait_variant": "velvet_mask_hawk",
+      "stage_cue": "台中央拖上银蚀六成八的死囚试药，微滴赤红药液滴入舌苔，灰白银鳞竟当众肉眼褪缩。",
+      "text": "第十二号甲等血珍珠！半息褪鳞、延寿三载，底价四百金王冠，落槌五百金王冠归圣城贵宾！"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "tense_whisper",
+      "stage_cue": "加尔文隔着白鲨面具死盯一万银马克成交的圣城奥尔西尼买家，掌心紧攥。",
+      "text": "真能压住银蚀！那人挂奥尔西尼徽记，难道老鲨鱼和枢机院靠这玩意儿敛财？"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "罗兰起身尾随瘸腿炼药学徒烂指头莫尔拐进盲眼海妖后巷，敲响六枚足重金王冠。",
+      "sfx": "SFX_GOLD_CROWN_CLINK",
+      "text": "六枚金王冠买你怀里那粒三号炉裂口残渣，再加一句实话——黑鲨底窑每月初一怎么起炉？"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "rotten_finger_moore",
+      "speaker_name": "“烂指头”莫尔",
+      "portrait_variant": "trembling_alchemist",
+      "stage_cue": "瘸脚学徒扑通跪抓金王冠，樟木箱家底随之缩水至两金王冠零十四银马克，声音打颤。",
+      "text": "小的招！初一十五大潮夜铁网捞白鳞尸进三号炉，生劈脊椎熬汁……二十具才出三四粒！"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "deconstruct_eye",
+      "stage_cue": "凌晨一时四十分客栈灯下，罗兰将黑红碎粉推入复式黄铜显微镜，催动解构之瞳。",
+      "text": "加尔文看仔细——这根本不是深海灰琥珀，结晶底座嵌着密密麻麻人类腰椎骨小梁！"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "horrified_rage",
+      "stage_cue": "一缕熟悉痛苦的幻听震荡过显微镜银丝螺旋，加尔文扑近桌沿如遭雷劈。",
+      "ui_event": "show_card:EV-V2-07",
+      "text": "白银结晶呈螺旋状……去年索伦失踪的三号死囚零三一号科林·瓦尔！人尸怎么从圣城飘到这里？！"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calculating_grim",
+      "stage_cue": "次日四月二十五午后，罗兰赴古钟楼四楼拖出霍恩比十四号铁箱，再度把油灯推近三寸。",
+      "text": "伊芙琳小姐，把碱水泡过的十四号箱鱼鳔牛皮卷全部拆开，我想对一对南陆深层水系。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "focused_restorer",
+      "stage_cue": "伊芙琳用骨刀细心揭开碱封鱼鳔膜，拼出《旧帝国第四纪大陆深层水系与南海海床全图》。",
+      "sfx": "SFX_MAP_UNROLL",
+      "text": "圣城地底大河在南三百里黑曜石大断层劈成两股：六成北注叹息壁垒，四成西南奔流八百里！"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "deconstruct_eye",
+      "stage_cue": "罗兰顺着炭铅标注游走：流经十八至二十二天，总出口直插西礁黑鲨海堡悬崖底闸！",
+      "text": "难怪四成水脉走西南！八百里暗河直穿黑鲨海堡三扇铁闸，把北边死囚当鱼往网里赶！"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "grave_warning",
+      "stage_cue": "伊芙琳修长指尖最后点向海图最西端标注万米深渊的漆黑裂谷带。",
+      "ui_event": "show_card:EV-V2-08",
+      "text": "再往西百海里就是三万三千余尺的死雾海沟，四百年前吞没了三十六艘初代银母矿铁甲舰。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "楼下突发黑鲨水鬼破门搜查，罗兰翻开十七世纪吨位税旧卷面不改色几句话诈退暗哨。",
+      "text": "多谢借图。海堡刚才派水鬼搜楼，已经起了疑心，十四号箱图纸务必拆成双份收死。"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "grim_oath",
+      "stage_cue": "罗兰返回客栈，得知加尔文已先行下烂泥湾摸清西崖下排海闸换潮规律。",
+      "text": "博尔吉亚单邀亚瑟后天赴望海亭。我已经用十银马克租下哑巴渔夫老佩德罗，五月初一子夜进洞！"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "cesare_borgia",
+      "speaker_name": "切萨雷·博尔吉亚",
+      "portrait_variant": "dying_shark_scales",
+      "stage_cue": "四月二十九日望海亭。博尔吉亚甩出六金王冠残片收据，当着亚瑟之面猛然撕开衬衣襟口。",
+      "sfx": "SFX_CLOTH_TEAR",
+      "text": "世子殿下自己看！胸膛七成八银鳞加四枚定脉钢钉，老夫七六六年为护全岛饮含铅劣血换的！"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟·莱昂哈特",
+      "portrait_variant": "shaken_knight",
+      "stage_cue": "亚瑟望着老总督咳出的银丝血痰与满胸死灰结晶，金褐眼眸震动不已。",
+      "text": "当年退红胡子海盗竟是拿性命拼出来的……可总督为何还替洛伦佐拦截暗河尸骸炼药？"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "cesare_borgia",
+      "speaker_name": "切萨雷·博尔吉亚",
+      "portrait_variant": "desperate_father",
+      "stage_cue": "六十岁老鲨鱼死死按住渗血桌沿，老泪纵横哀求这位莱昂公国继承人。",
+      "text": "塞西莉亚胎毒活不过二十岁！只求世子稳住维恩与加尔文熬到十月十五，换枢机院赐纯净母液！"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟·莱昂哈特",
+      "portrait_variant": "conflicted_ideal",
+      "stage_cue": "亚瑟返回咸鱼骨客栈转述所见，右手按剑却略显迟疑。",
+      "text": "维恩，博尔吉亚胸口钉着四根U型定脉钢钉，他也是为了救那盲眼女儿才被洛伦佐死死捏住……"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "罗兰慢条斯理擦净显微镜目镜，三笔冷言直接撕碎骑士的怜悯。",
+      "text": "第一，真有纯净母液，马丁内斯就不必死于走私灰琥珀。奥尔西尼只把她当活体试药容器。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calculating_grim",
+      "stage_cue": "罗兰拿解剖探针轻叩桌角那粒残次血珍珠，点明第二笔最残忍的账。",
+      "text": "第二，螺旋结晶须借活体心脏搏动才能成形。洛伦佐一伙人在下刀凿取脊椎骨髓时，人还活着！"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟·莱昂哈特",
+      "portrait_variant": "pale_horror",
+      "stage_cue": "亚瑟后退半步撞到木桌，手中铜盏险些滑落。",
+      "text": "顺暗河漂流八百里……他们怎么可能熬得住十八天？"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "deconstruct_eye",
+      "stage_cue": "罗兰手指重重按在第四纪地下河剖面图上标注七处气室的高点。",
+      "text": "第三，高水压加速只需七到九天，沿途七座溶洞气室供氧。少说一半北境弟兄是被活生生开膛的！"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "wrath_quiet",
+      "stage_cue": "加尔文猛地攥碎瓷杯，暗红鲜血顺着骨节裂痕淌到重剑乌钢脊上。",
+      "sfx": "SFX_CUP_SHATTER",
+      "text": "那帮披红袍的畜生！五月一日初一退潮，老子非要下洞砍翻三号炉看个究竟！"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟·莱昂哈特",
+      "portrait_variant": "determined_prince",
+      "stage_cue": "亚瑟脸颊最后一丝犹豫彻底褪净，起身整肃深蓝军服翻领。",
+      "text": "我五月一日晚间借莱昂海防名义在金海马俱乐部大宴博尔吉亚与洛伦佐，替你们拖住城防视线。"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "ready_gunsmith",
+      "stage_cue": "托比捧出一只包油布的防潮铜弹盒，里面齐刷刷码着十二发鲸蜡鱼鳔双层密封定装弹。",
+      "text": "十二发深水定装霰弹用鲸蜡裹紧鱼鳔封口，掉进暗河浑水里泡半个时辰照样击发！"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "tactical_calm",
+      "stage_cue": "罗兰收拢解骨刀、蜡封竹筒与双管猎铳，望向海堡底部的涨潮方位。",
+      "text": "五月初一子夜趁天文大潮落差潜入排海铁闸。加尔文断后掩护，我进三号炼药密室取原始总账。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "grim_oath",
+      "stage_cue": "加尔文将五尺重阔剑背负上肩，左颊浅疤在鲸油灯下惨白刺目。",
+      "text": "老佩德罗的黑篷小舟半夜停在烂泥湾暗礁。谁敢拿死守壁垒的弟兄当药渣，今晚就先收利息！"
+    },
+    {
+      "line_no": 41,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "海雾漫过东礁木栈桥，罗兰将两发鲸蜡密封霰弹稳稳压入丧钟双管枪膛。",
+      "sfx": "SFX_SHOTGUN_BREAK_ACTION",
+      "text": "记住，下洞第一要务不是砍杀，是取账脱身。退潮闸门未关前，全员必须顺暗槽钻出崖底。"
+    }
+  ]
+}

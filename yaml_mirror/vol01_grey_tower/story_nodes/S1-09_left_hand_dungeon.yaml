@@ -1,0 +1,311 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S1-09
+node_type: story_node
+title: 左手反书递刀与黑牢点题
+source_chapters:
+  - 30
+  - 31
+  - 32
+timeline: 圣历792年11月14日深夜至11月20日正午
+location: 石桥与西钟楼砖缝 -> 白石联席议事厅 -> 裁判所地下四层甲一黑牢
+est_play_minutes: 4.9
+next_node_id: S1-10
+stage_assets:
+  backgrounds:
+    - bg_audit_4f_corner_desk
+    - bg_stone_bridge_twilight
+    - bg_white_stone_council_hall
+    - bg_inquisition_deep_prison_cell
+  bgm_cue: bgm_iron_seal_and_ashes
+  lighting_palette: crimson_wax_and_dungeon_iron
+veo_slots:
+  - slot_id: VEO-S1-09-01
+    trigger_at_line: 14
+    duration_sec: 12
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Grand White Stone Council Chamber beneath tall vaulted arches. A one-eyed northern general clad in frost-rimmed U-steel plate slams a broken copper cavalry badge onto a three-inch thick oak table, splitting the wood with three sharp cracks. Seven parchment drafts scatter beside crimson wax seals under cold skylight. Realistic gothic period drama, no text, no dialogue.
+    sfx_notes: heavy armored fist slamming oak, wood splitting cracks, scattered parchment
+  - slot_id: VEO-S1-09-02
+    trigger_at_line: 31
+    duration_sec: 15
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Deep subterranean prison twelve zhang underground. Torchlight flickers through the narrow four-inch iron food slot of Cell Jia-1, illuminating a sunken-cheeked deposed bishop in tattered robes facing a composed young clerk holding a twelve-pound bronze seal box, cinnabar ink paste, and a three-page settlement ledger. Cold charcoal and crimson tones, tight shot-reverse-shot framing, no spoken dialogue.
+    sfx_notes: distant dungeon water drip, wooden seal box thud, scratching quill
+ledger_card_refs:
+  - EV-V1-16
+state_mutations:
+  flags_set:
+    - blucher_and_gresham_letters_delivered
+    - old_leprosarium_raided_18_vets_found
+    - martinez_stripped_and_imprisoned
+    - gresham_promoted_acting_director
+    - eighteen_vets_euthanized_in_underground_river
+    - martinez_thumbprint_settled_244200_marks
+  inventory_consume:
+    - medici_whale_skin_cargo_tag_iv04
+    - golden_wheat_silver_pellet_half
+    - marcus_007_broken_cavalry_badge
+  ssot_reconciliation_note: 第32章黑牢核心独白保留原著‘圣城每年差一百万银马克’对白原文，同时于台词与账本中协同标注 SSOT（EV-V1-16 / world_ssot_ledger）全盘宏观净赤字 3,000,000 银马克口径，确保剧情原味与设定账本双自洽。
+dialogue_lines:
+  - line_no: 1
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 十一月十四日深夜，摊开三家店铺买来的粗桑皮纸与松烟墨，用左手反笔落成两封密信。
+    sfx: quill_scratch
+    text: 八万二欠饷加四万八千二假账，配十八个活兵和零零七号半枚骑兵牌，足够布吕歇尔咬死不放。
+  - line_no: 2
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glint
+    stage_cue: 把鲸皮货签与半粒金麦饼封入另一只紫蜡封套，烧掉废纸草稿踩碎灰烬。
+    sfx: paper_burn
+    text: 南五邦密献的十一万四千美第奇汇票配金麦药饵，格雷沙姆绝对不会错过这张梯子。
+  - line_no: 3
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: stealth_focused
+    stage_cue: 十一月十五日早八点，将第一封塞进西钟楼第十二级石阶空心砖缝，独眼粪车夫随即提走。
+    text: 北线货已出手，再等晚祷钟响。
+  - line_no: 4
+    speaker_id: calvin_claudius
+    speaker_name: 加尔文
+    portrait_variant: stoic_shadow
+    stage_cue: 下午四点一刻石桥阴影下，加尔文不着痕迹接过紫蜡封套揣入袖筒。
+    text: 晚祷时分我会压进格雷沙姆副主教紫色丝绒马车的坐垫底下，别留痕。
+  - line_no: 5
+    speaker_id: npc_winters
+    speaker_name: 温特斯
+    portrait_variant: bureaucratic_smug
+    stage_cue: 十六日傍晚五点翻看罗兰工整呈上的北XII-790核验单，顺手盖上甲下评等蓝章。
+    sfx: stamp_thud
+    text: 账面合计八千四百一十七银马克，凭据严丝合缝。维恩，准你拿到甲下通行条。
+  - line_no: 6
+    speaker_id: npc_blucher
+    speaker_name: 冯·布吕歇尔
+    portrait_variant: iron_general
+    stage_cue: 十六日午夜廿三点四十五，独眼将军亲率二十四名重甲骑兵砸穿旧麻风堂铁门，早到一刻钟。
+    sfx: gate_ram_crash
+    text: 围死地窖排水口！把正在抽髓的炼金师跟所有铁链活兵一起按住，别教黑甲抢了先！
+  - line_no: 7
+    speaker_id: npc_hans_muller
+    speaker_name: 汉斯·米勒
+    portrait_variant: scarred_veteran
+    stage_cue: 地下盐窖铁链咣当震响，满颈银鳞的第七军团斥候什长望见铁公爵狮鹫旗，喉咙滚出嘶声。
+    text: 将军……十二军团和第七军团共十八个弟兄都在这……他们当猪羊抽了两年骨髓……
+  - line_no: 8
+    speaker_id: npc_balthazar
+    speaker_name: 巴尔塔萨
+    portrait_variant: panicked_cornered
+    stage_cue: 手中骨髓玻璃瓶跌碎在盐砖地上，老炼金师连同内字-IV-04黑羊皮账本被铁钳按倒。
+    text: 你们无权越界抓人！我有枢机院密令与十二支催化原液清单——
+  - line_no: 9
+    speaker_id: npc_gresham
+    speaker_name: 格雷沙姆
+    portrait_variant: silken_viper
+    stage_cue: 十七日凌晨一点踩着黑雪堵死四楼壁炉，从灰堆里钳出未烧尽的七张美第奇汇票底单。
+    text: 马丁内斯大人烧纸烧得太急了。汇通银庄七张即期汇票，我替你全数验过真章。
+  - line_no: 10
+    speaker_id: npc_winters
+    speaker_name: 温特斯
+    portrait_variant: nervous_clerk
+    stage_cue: 十八日早晨七点四十五白石联席议事厅外廊，温特斯抱着四号至六号账箱腿肚微颤。
+    text: 维恩，跟紧我坐角落长凳只管翻页传档，里头待会儿要劈死人，绝不准抬眼多看。
+  - line_no: 11
+    speaker_id: npc_blucher
+    speaker_name: 冯·布吕歇尔
+    portrait_variant: iron_general
+    stage_cue: 身穿全套结霜U型重钢甲踏入大厅，铁拳狠狠砸碎三寸橡木长桌，木面裂开三道长缝。
+    sfx: table_crack_boom
+    text: 教皇陛下请看！零零七号半枚断徽，劳伦斯遗书，还有盐窖十八名活死人的名字！
+  - line_no: 12
+    speaker_id: npc_blucher
+    speaker_name: 冯·布吕歇尔
+    portrait_variant: iron_general
+    stage_cue: 指节逐一点过汉斯·米勒等十八名军士的胸甲铭牌，压迫全场寂静。
+    text: 欠十二军团的八万二千银马克冬饷，加灰鹫吃掉的四万八千二，日落前全额结清！
+  - line_no: 13
+    speaker_id: npc_blucher
+    speaker_name: 冯·布吕歇尔
+    portrait_variant: iron_general
+    stage_cue: 手按重剑剑柄前压半步，独眼直逼教皇宝座，亮出北邦最后通牒。
+    text: 否则北四邦明年圣税直削四成，十二军团自寒鸦关后撤三十里防线，让黑冰兽潮南下！
+  - line_no: 14
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: cornered_desperate
+    stage_cue: 被铁卫按在原地的马丁内斯猛然抬头，试图扯开那份五百年的共同体死结。
+    text: 胡说！五百年前白河《封圣排尸密约》你们北四邦也盖了血印，账本不全在我一人——
+  - line_no: 15
+    speaker_id: npc_gresham
+    speaker_name: 格雷沙姆
+    portrait_variant: silken_viper
+    stage_cue: 副主教及时一步切入，将七张美第奇汇票与半粒金麦药饵高高捧到教皇御前。
+    text: 主教请慎言！您私自挪用南五邦密献的十一万四千银马克炼制四阶禁药，与北邦密约何干？
+  - line_no: 16
+    speaker_id: npc_pius_vii
+    speaker_name: 庇护七世
+    portrait_variant: aged_papal_cold
+    stage_cue: 七十八岁的老教皇垂着昏黄眼皮听完，干枯手杖重重一顿大理石地面。
+    sfx: staff_strike_marble
+    text: 审计司主事马丁内斯贪渎违禁、戕害忠良，即刻革职下黑牢，同巴尔塔萨及灰鹫东主一并收监。
+  - line_no: 17
+    speaker_id: npc_pius_vii
+    speaker_name: 庇护七世
+    portrait_variant: aged_papal_cold
+    stage_cue: 微抬下巴示意格雷沙姆上前接印，语调毫无一丝波澜。
+    text: 日落前拨现银十三万零二百银马克赔付北境，格雷沙姆暂代审计司主事。至于那十八名旧部……
+  - line_no: 18
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: numb_suppressed
+    stage_cue: 罗兰低头死死盯住手里的六号账箱。当夜十八名老兵喝下三倍乌头铅粉，被以授予安眠投入暗河。
+    text: 一人一百银马克抚恤换三条人命……十八个活口当晚还是被灌了三倍乌头铅水冲进暗河。
+  - line_no: 19
+    speaker_id: npc_winters
+    speaker_name: 温特斯
+    portrait_variant: shivering_weak
+    stage_cue: 十一月廿日上午九点，二人抱十二磅重青铜印匣下入地下十二丈、四层缚银重犯黑牢。
+    text: 楼底审讯室在拔巴尔塔萨十根指甲……我受不了这血腥味，烤热酒坐火盆边等你。
+  - line_no: 20
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_analytical
+    stage_cue: 独自抱起十二磅重青铜印匣走完三十六步潮湿石廊，停在最深处的甲一重牢铁门前。
+    sfx: heavy_footsteps_dungeon
+    text: 大人，【审-丙-01】销号木印、朱砂印盒和三页《结清状》送到了，请过目画押。
+  - line_no: 21
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 蹲下借着走廊火把亮光，隔着四寸送饭铁槽口一字一顿念出三笔合并总账。
+    ui_event: "show_card:EV-V1-16"
+    text: 八万二、四万八千二与十一万四千合计二十四万四千二百银马克，北XII-790账面仅八千四百一十七。
+  - line_no: 22
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_sharp
+    stage_cue: 黑牢角落里披着破麻衣的旧主教缓缓抬头，凑到四寸铁槽口盯死少年微垂的手指。
+    text: 在审计司待了三年两个月十四天……虎口压算盘茧、十月十六那晚也恰巧守过老马修的灵棚。
+  - line_no: 23
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_sharp
+    stage_cue: 浑浊眼珠忽然眯成两条缝，把一个月来看似无关的所有孤立死结串联成一条线。
+    text: 十一月七日去城南买鹅避开火场，头七夜从死橡树起出枪托旧账，十四日夜同时递出两把左手刀。
+  - line_no: 24
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_analytical
+    stage_cue: 手指没有停顿，用铜尺压平铁槽口外沿的三页结清状与朱砂泥。
+    text: 大人现在看清楚不算晚。但外头那张死刑复核令等不到明天早晨，请签字按印。
+  - line_no: 25
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_crazed_lucid
+    stage_cue: 没有先碰炭笔，枯瘦手指抠紧湿冷铁槛栏杆，嘶哑笑着吐出整座帝国的底层亏空。
+    text: 你拿我二十四万的私账当罪证，可你算过九大公国两千四百三十万人口的大盘么？
+  - line_no: 26
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_crazed_lucid
+    stage_cue: 语速转急，一笔一笔把雪灾、城墙军费与四十二年未出圣者的账目敲在铁栏上。
+    text: 北境粮食减产四成，叹息壁垒军费一年一百八十万加三千驻军，九邦赈济一年两百万。
+  - line_no: 27
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_crazed_lucid
+    stage_cue: 声音骤然拔高回荡在漆黑石牢，句句带着四十二年老账房算不平总表的绝望。
+    text: 圣城每年差一百万银马克，账就是这么算不平！
+  - line_no: 28
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_crazed_lucid
+    stage_cue: 咳出一口血沫贴近铁槽，补清含防务滚存与南邦暗贴在内的真实宏观缺口。
+    text: 算全盘防务和救济滚存，圣庭一年净亏整整三百万银马克！陛下七十八岁了，四十二年无四阶圣者！
+  - line_no: 29
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_weary
+    stage_cue: 喘匀气靠回潮湿石墙，浑浊双目透出一抹令人寒毛直竖的悲悯与自辩。
+    text: 上面坐着的，只是一群算不过来账的可怜人。罗兰·维恩，将来你坐到那把椅子上，一样会签字！
+  - line_no: 30
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 罗兰垂下视线，在《结清状》空白边缘轻点炭笔，一笔笔拆穿宏观苦衷底下的私赃。
+    text: 这本三百万的悲情大账确实动听。可北境欠的那八万二千银马克，买了枢机院高价鲸油。
+  - line_no: 31
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 字句冷硬如算盘落地，继续点破卢卡斯庄园与红衣主教贿选的精准数字。
+    text: 灰鹫三成回扣换了卢卡斯名下的丝绸和庄园；三十六支纯化骨髓十四支送进七位红衣私宅。
+  - line_no: 32
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glint
+    stage_cue: 抬起那双毫无退缩的平直冷瞳，隔着铁栅与前任大总管对视。
+    text: 用十二军团断臂老兵的骨髓替自己买选票升副主事——这笔账与圣城存亡半文钱关系也没有。
+  - line_no: 33
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_sharp
+    stage_cue: 牢门里哑了一瞬，随后枯指反抓进石缝逼问少年最后一句。
+    text: 那你呢？真若有一天坐进四楼那把算不平三百万赤字的红木椅，你罗兰·维恩拿什么平账！
+  - line_no: 34
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: ice_cold_resolve
+    stage_cue: 一动不动迎着黑暗，声线干脆得听不见丝毫颤抖。
+    text: 若坐上那把椅子算来算去还是算不平——我不签字。
+  - line_no: 35
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: ice_cold_resolve
+    stage_cue: 一字一顿砸进死寂的地下四层黑牢，回音撞向冷铁壁。
+    text: 我把这本烂账、这张吃人的桌子，连同围着桌子分肉吃的所有人，扔进火炉烧成灰从头重算！
+  - line_no: 36
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_laughing
+    stage_cue: 寂静两息后，黑牢里爆出一阵拉风箱般嘶哑荒诞的大笑，笑得直捶铁槛。
+    sfx: hoarse_laughter_echo
+    text: 哈哈哈哈……好！好一个扔进火炉烧成灰从头重算！老夫替巴德尔那个老瘸子多看你这一眼！
+  - line_no: 37
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_weary
+    stage_cue: 抓过炭笔刷刷写下马丁内斯·冯·克虏伯全名，大拇指重重蘸进朱砂泥按上单箕手印。
+    sfx: thumbprint_press
+    text: 字签完了，手印也按实了。临走前，老夫白送你一条免死的人情。
+  - line_no: 38
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: alert_focus
+    stage_cue: 小心吹干朱砂手印收回《结清状》，将十二磅铜匣重新搭扣锁严。
+    text: 大人请讲，只要还在账面上，我都会听。
+  - line_no: 39
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: dungeon_sharp
+    stage_cue: 退回黑影最深处，指尖最后叩了一声冰凉铁槛。
+    text: 礼拜堂二楼大厅地板下，格雷沙姆当年替自己留了一根引信。他绝不会容你活过明年开春。
+  - line_no: 40
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_analytical
+    stage_cue: 拎起十二磅青铜印匣转身走回三十六步长廊，背影稳如尺规。
+    text: 多谢提醒。不过要烧穿四楼木地板之前，我也早算好离开圣城的船期了。
+  - line_no: 41
+    speaker_id: npc_winters
+    speaker_name: 温特斯
+    portrait_variant: relieved_clerk
+    stage_cue: 见罗兰提匣平平静静跨出重牢铁闸，温特斯手里热红酒差点泼翻。
+    text: 手印齐了？咱们这就回地面销差！待在这个活死人窖里连骨头缝都是寒的。
+  - line_no: 42
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: meek_mask
+    stage_cue: 捧着铜匣低眉退后半步让温特斯先行，眼底平淡无波。
+    text: 马丁内斯·冯·克虏伯画押完毕，二十四万四千二百整笔结清，大人请前头引路。

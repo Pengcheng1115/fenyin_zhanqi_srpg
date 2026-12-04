@@ -1,0 +1,373 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S1-05",
+  "node_type": "story_node",
+  "title": "司长室姜茶与地下暗渠",
+  "source_chapters": [17, 18, 19],
+  "timeline": "圣历792年11月2日 07:30 - 11月3日 22:50",
+  "location": "审计司四楼司长室 / 钟楼底门 / 地下百二十尺帝国暗渠",
+  "est_play_minutes": 4.5,
+  "next_node_id": "B1-03",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_PENSION_OUTER_COUNTER",
+      "BG_MARTINEZ_OFFICE_4F",
+      "BG_AQUEDUCT_SHAFT_DESCENT",
+      "BG_AQUEDUCT_CIRCULAR_CISTERN"
+    ],
+    "bgm_id": "BGM_GINGER_TEA_AND_GREEK_FIRE",
+    "ambient_sfx": [
+      "SFX_PORCELAIN_TEA_CLINK",
+      "SFX_DEEP_AQUEDUCT_ECHO",
+      "SFX_BRONZE_CHAIN_DRAG_WATER"
+    ]
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S1-05-A",
+      "trigger_at_line": 12,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Cold austere fourth-floor stone director office; a gaunt fifty-year-old bishop wearing a faded grey linen cassock with two dark elbow patches sits beside steaming pine cones in a small iron stove and plain cold oat porridge, pouring hot amber ginger tea for a pale thin young auditor whose copper-wire glasses glint as he hides spitting the untasted tea into his cuff handkerchief.",
+      "sfx_notes": "Dry pine cone crackle in small stove, delicate porcelain cup lid scrape, hushed draft behind tall shutters."
+    },
+    {
+      "slot_id": "VEO-S1-05-B",
+      "trigger_at_line": 25,
+      "duration_sec": 12,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Colossal 120-foot subterranean vaulted stone cistern dimly lit by a single shaking oil lamp; a pale frail fourteen-year-old boy holds his bleeding scarred wrist above pitch-black water while a towering nine-foot hunched silver-scaled creature with seven spine bone-spears, crystal blind sockets, and bronze tag XII-031 rises silently through mist, two tiny naphtha fuses hissing far above on the high dark catwalk.",
+      "sfx_notes": "Heavy rusted bronze chain sliding beneath dark water, shrill two-short one-long brass whistle echoing, distant oily fuse crackle."
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V1-11"
+  ],
+  "state_mutations": {
+    "purse_note": "账面资金未大动（备好双管短铳、袖铳与镁粉弹药准备夜袭；小伊恩随身铁盒存 146 铜便士）",
+    "flags_planted": [
+      "flag_martinez_44436_2064_match",
+      "flag_martinez_clean_hands_no_scales",
+      "flag_colin_6_neck_needle_holes",
+      "flag_ian_146_copper_wheelbarrow_plan",
+      "flag_greek_fire_ambush_cistern"
+    ],
+    "flags_resolved": [
+      "flag_patched_priest_midnight_coffins",
+      "flag_031_colin_alive_5lb_tallow"
+    ]
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "lucas_clerk",
+      "speaker_name": "卢卡斯",
+      "portrait_variant": "panicked_pale",
+      "stage_cue": "周六早七点半外柜厅，哑巴执事袍角沾着西巷红泥",
+      "text": "巴克失踪，货栈也烧干净了！执事大人饶命，那些单子不是我私印的！"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "stage_cue": "九点一刻，哑巴执事领着罗兰敲响四楼司长室",
+      "text": "西后巷枯井特有的红黏土……推门就闻见苦艾味，混着大圣堂没药和白乳香。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "austere_desk",
+      "stage_cue": "小炉燃着松果，桌上摆着冷燕麦粥与白萝卜片",
+      "text": "坐。第十二军团八万一千四百银马克冬饷催款刚到，南五邦又求缓缴四十万田赋。"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "testing_gaze",
+      "text": "不动算盘考你一笔数：明年三月到期的五万南河盐引，九二折贴现，每月扣息六厘。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "testing_gaze",
+      "text": "算足五个月利息，外加千分之四铸银火耗，现在套成官锭现银能落多少？"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "stage_cue": "罗兰垂眼默数整五息，头也不抬开口报数",
+      "text": "九二折剩四万六千，扣五个月三厘息合四万四千六百二十，再减去千分之四火耗。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "text": "净得四万四千四百三十六银马克，折八十八条十斤官锭另二十一马克六铜板。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "text": "或者不走钱庄，转东水门锦兴船帮九七折实货互抵，能多省两千零六十四银马克。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "mild_approval",
+      "stage_cue": "司长起身拎起炭炉锡壶，替罗兰斟满滚烫姜茶",
+      "text": "五息报完两套账，不愧能看懂旧档的年轻人。喝杯热姜茶暖暖寒气。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "stage_cue": "假意啜饮，借低头把姜茶尽数吐进袖口麻帕",
+      "text": "谢司长……他双手皮肤干净，半点银鳞都没有。可这身没药味跟死去的马修一模一样。"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "gentle_threat",
+      "text": "聪明人要懂得相信算盘底下的总数。老实结业，明年外放莫泽尔河谷的税缺还空着。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "gentle_threat",
+      "stage_cue": "司长用铁钳翻动松果炭灰，语调温和如常",
+      "text": "老巴德尔左腿已经八成银蚀了。圣城地下耗子洞又深又冷，别让他半夜滑脚摔进去。"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "退出四楼木门，指腹摩挲袖帕里的湿姜茶渍",
+      "text": "他在逼我周一前收手，否则周一就亲自清扫地下暗渠。等不及了，明晚动手！"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "geared_up",
+      "stage_cue": "十一月三日周日晚祷钟响，八百修士聚在东堂",
+      "text": "双管锯短霰弹枪装满十二发碎银铅弹，镁粉强光灯满电！袖铳药池再压紧些！"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "combat_leather",
+      "stage_cue": "亚瑟按住墨绿皮甲佩剑，望向钟楼顶望远镜光斑",
+      "text": "十点一刻，唐纳德在楼顶连闪两次！小伊恩从废灯芯桶摸出五磅兽脂进了墓室。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "老巴德尔果真封死了慈悲堂风口，四人溜进墓室",
+      "text": "顺零三一号棺底黑洞绳降。抓稳岩壁，下面一百二十尺深是古帝国三阶排水迷宫。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "brooding_blade",
+      "stage_cue": "十斤精钢重剑裹紧消音麻布，脚踩冰凉石砌暗槽",
+      "text": "头顶钟乳石全挂着圣徒碱，水位线里还卡着碎棺材板和结晶化的人手指骨。"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "alert_whisper",
+      "stage_cue": "蹲身指着黑泥边缘一串未消散的交叉铆钉印",
+      "text": "别踩烂泥地！交叉防滑铆钉靴印还渗着污水，裁判所暗探不到半小时前刚走过！"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "nervous_whisper",
+      "stage_cue": "四人蹲伏十丈圆形蓄水池锈铁栅后，仰望三丈铁桥",
+      "text": "看头顶！三丈高的黑铁栈桥上蹲着两个黑衣人，怀里搂着装绿红油液的玻璃瓶！"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "text": "那是装满白磷的猛火油。压低呼吸别开镁粉灯，先盯着池边的小伊恩。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "bleeding_calm",
+      "stage_cue": "小伊恩掀开旧疤，拿铁皮割腕把热滴滴进黑水",
+      "text": "哥，今天晚了几分钟。我从废桶里找到块双倍苦艾的五磅兽脂，快上来吧……"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "whistling_boy",
+      "stage_cue": "举起磨损铜哨吹出第十二军团两短一长斥候信号",
+      "text": "（铜哨：嘀——嘀——嘀————）"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "shocked_whisper",
+      "stage_cue": "黑池水沸腾翻卷，断成两截的符文银脚镣划破池底",
+      "text": "九尺高……背脊刺出七根灰白骨枪！右肩骨肉里还嵌着XII·圣字031号铜牌！"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "tense_blade",
+      "stage_cue": "八成以上银鳞灰骸裂口嘶吼，循血肉味扑向锈铁栅",
+      "text": "它闻到我们四个活人的气味了！这扇锈铁栅顶不住它一爪！"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "desperate_shout",
+      "stage_cue": "小伊恩死死冲前贴近腥臭银鳞巨爪，再次吹响铜哨",
+      "text": "哥！是我！别扑那边——吃这个，苦艾兽脂！"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "colin_warr",
+      "speaker_name": "科林·瓦尔",
+      "portrait_variant": "hunched_scale_calm",
+      "stage_cue": "九尺灰骸急刹在铁栅前半尺，晶化盲眼转向少年",
+      "text": "……嗬……嘎……"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "amazed_whisper",
+      "stage_cue": "九尺灰骸单膝跪倒，倒钩长舌小心卷回嘴内吞下兽脂",
+      "text": "见鬼了……它吞脂块的时候特意卷起倒刺舌头，生怕刮破弟弟流血的掌心……"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "caring_scarred",
+      "stage_cue": "少年借油灯光掀开兄长后颈白霜鳞甲，拭去乌血",
+      "text": "哥，上个月才添的窟窿怎么还渗黑血？是不是东边白石门的白瓷房又扎你了？"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "shocked_still",
+      "stage_cue": "罗兰借微光数清零三一号后颈排成竖列的针眼",
+      "text": "后颈正中整整六个新鲜空心银针抽髓孔！大圣堂没药味……灰袍主子拿它当活体药罐抽骨髓！"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "hopeful_proud",
+      "stage_cue": "小伊恩晃响怀里小锈铁盒，借微光数给盲眼哥哥看",
+      "text": "哥你看，我捡了两年煤渣，攒足一百四十六个铜便士了，足足十二银马克零两文！",
+      "ui_event": "show_card:EV-V1-11"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "determined_boy",
+      "text": "明年三月我就满十五岁。买辆二手独轮车和大木酒桶，我推你回家！"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "gentle_tears",
+      "text": "顺着北边官道走，推回咱们白水河的老磨坊，再也不当什么圣徒了。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "colin_warr",
+      "speaker_name": "科林·瓦尔",
+      "portrait_variant": "hunched_scale_calm",
+      "stage_cue": "银鳞巨爪低垂下去，粗糙指尖轻柔碰了碰破旧铁盒",
+      "text": "……白……水……"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "alert_combat",
+      "stage_cue": "鼻尖骤然嗅到上风口刺鼻硝石硫磺味，反手扑倒托比",
+      "text": "趴下！头顶栈桥的猛火油引信点着了！"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "inquisition_agent",
+      "speaker_name": "铁面暗探",
+      "portrait_variant": "hostile_mask",
+      "stage_cue": "三丈黑影甩下两只冒着绿红火舌的猛火油琉璃瓶",
+      "text": "三号实验体已经出笼！烧瞎它的招子，趁火势把四肢钉死带走！"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "combat_roar",
+      "stage_cue": "三丈绿红白磷火墙轰然爆燃，科林骨枪暴长发狂怒吼",
+      "text": "白磷火墙封死回头梯了！先护住那孩子，顶住发狂的零三一号！"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "combat_shout",
+      "stage_cue": "托比单膝跪地扣开镁粉探照灯挡板，拉响霰弹枪击锤",
+      "text": "罗兰！镁粉强光还剩五次，碎银霰弹全上膛了，先打哪边！"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "combat_noble",
+      "text": "托比打强光闪盲灰骸，加尔文护住左翼石柱！罗兰盯紧上层放冷箭的暗探！"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "little_ian",
+      "speaker_name": "小伊恩",
+      "portrait_variant": "scared_desperate",
+      "text": "别开枪杀我哥！那些火油烫到他后颈的伤了！"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "combat_cold",
+      "stage_cue": "火光映亮单发燧发袖铳枪口，眼神紧锁上方栈桥梯口",
+      "text": "护住伊恩和铁盒里的账！留住零三一号或者一个暗探活口，咱们这笔抽髓账才算得清！"
+    }
+  ]
+}

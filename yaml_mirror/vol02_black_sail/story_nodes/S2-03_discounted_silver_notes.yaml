@@ -1,0 +1,293 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S2-03
+node_type: story_node
+title: 远期贴现银票与盲女调音
+source_chapters:
+  - 45
+  - 46
+timeline: 圣历793年6月26日 - 10月28日
+location: 中礁翡翠拱廊三号、海景大理石露台、西礁总督府盲女礼拜堂
+est_play_minutes: 5.0
+next_node_id: W2-01
+stage_assets:
+  bg_4k_ids:
+    - BG_MEDICI_LOBBY_SILVER_CAGE
+    - BG_SEA_TERRACE_BRANDY_DAWN
+    - BG_WEST_CLIFF_PIPE_ORGAN_CHAPEL
+  bgm_id: BGM_ABACUS_TRADING_AND_ORGAN
+  ambient_sfx:
+    - SFX_SILVER_INGOT_STACK_THUD
+    - SFX_GOLD_ABACUS_CLACK
+    - SFX_A440_TUNING_FORK_ORGAN
+veo_slots:
+  - slot_id: VEO-S2-03-A
+    trigger_at_line: 4
+    duration_sec: 10
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Packed granite banking hall of Medici Syndicate in morning light, five hundred catties of grey-tallow coated military binding-silver bars stamped with crimson Audit seals stacked behind iron cage bars, frantic depositors waving demand bills while elderly clerk slowly weighs coins on brass pan scale and Vivian calmly distributes tea beside Roland, moody historical finance realism.
+    sfx_notes: Heavy silver ingots thudding onto iron tray, impatient crowd chatter subsiding under clinking scale weights.
+  - slot_id: VEO-S2-03-B
+    trigger_at_line: 36
+    duration_sec: 10
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Candlelit limestone chapel inside western sea cliff fortress, twenty-one-year-old Roland vibrating a brass tuning fork against 24-stop pipe organ while eighteen-year-old blind Cecilia in white linen dress leans close listening, camera dropping beneath hollow basalt floorboards to reveal faint dark abyss tide echo and lead box shadow below, high contrast solemn chiaroscuro.
+    sfx_notes: Pure resonant brass tuning fork hum, low subterranean river rumble beneath cliff stone, gentle organ reed hiss.
+ledger_card_refs:
+  - EV-V2-06
+state_mutations:
+  purse_note: 红礁分赃四成200斤缚银(5,000银马克)+银票红利1,000银马克=6,000银马克；月息5.5厘存甲字暗库(扣白兰地睡衣半厘=30银马克)；3,000转公账/军械，3,000作个人净利。
+  flags_planted:
+    - medici_run_crushed_in_3days
+    - discounted_freight_notes_active
+    - vivian_night_no_strings_40_60
+    - cecilia_first_day_tidal_leadbox_clue
+  flags_resolved:
+    - vivian_20day_run_exposed
+dialogue_lines:
+  - line_no: 1
+    speaker_id: old_cosimo
+    speaker_name: 老科西莫
+    portrait_variant: panicked_clerk
+    stage_cue: 六月二十六日卯时，五百斤红礁截获的灰银锭刚抬进翡翠拱廊地库，大门外已聚满挤兑人潮。
+    sfx: SFX_SILVER_INGOT_STACK_THUD
+    text: 家主！外面热那亚人放出谣言，今天递进柜台的本票高达四万六千银马克，三天要兑六万二！
+  - line_no: 2
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: black_velvet_widow
+    stage_cue: 薇薇安盯着刚入账的一万两千五百银马克缚银大锭，合并地库残银仅两万三千八百八十。
+    text: 就算抢回这五百斤大锭，现银也不足两万四，撑到中午便会断流，怎么挡住四万六的盘口？
+  - line_no: 3
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰命护卫将五十块百斤级灰银锭垒在正厅铁栅内，贴上红漆圣座审计封条。
+    sfx: SFX_INK_STAMP_THUD
+    text: 五十银马克以下小额散户立刻痛快兑现银再奉两文热茶；大额做空本票交七十岁老账房慢剪称重。
+  - line_no: 4
+    speaker_id: old_cosimo
+    speaker_name: 老科西莫
+    portrait_variant: awed_clerk
+    stage_cue: 小储户领到亮晶晶足银与热茶顿时喧哗散去大半，而大厅正中银山令热那亚暗桩惊疑不定。
+    text: 先放三千八百现银安抚零散水手，可热那亚人捏着两万八千远期巨票还在门外虎视眈眈！
+  - line_no: 5
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 罗兰将一沓烫金铜版新票拍上柜台：九十日远期贴现船货银票。
+    text: 拿五百斤灰银锭压舱做两成准备金，先撬动五倍首盘，再联动二十四家船坞火药铺放大十倍信用！
+  - line_no: 6
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: amazed_sharp
+    stage_cue: 薇薇安飞快扫过银票条款：一百换一百零八定息，八月胡椒船队九折交割且船坞平价抵现。
+    text: 两成现银杠杆撬动全港十倍商船信用！二十四家船厂欠咱们贷款，这票就是海上通货！
+  - line_no: 7
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰提笔在黑板写下最后一道铁闸：恶意囤票挤兑限额。
+    text: 热那亚商号手持远期票，每日限兑两百银马克还要扣六分火耗；想现在变现就按八八折吐出来。
+  - line_no: 8
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: triumphant_calm
+    stage_cue: 六月二十八日黄昏，做空投机客扛不住资金占用纷纷八八折抛票套现，三日挤兑潮彻底平息。
+    ui_event: "show_card:EV-V2-06"
+    text: 三天吃回三万二千八八折黑票，倒赚三千八百四十银马克！这笔贴现信用盘口彻底立住了。
+  - line_no: 9
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: evening_amber_glass
+    stage_cue: 六月二十八日戌时三楼海景露台，海风微暖，薇薇安斟起七六三年陈酿三十年莫泽尔琥珀白兰地。
+    sfx: SFX_WINE_POUR_GLASS
+    text: 全港银号都在算你的神仙账，今晚三楼屏退了科西莫，这瓶三十年陈酿敬我的合伙人。
+  - line_no: 10
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: unbuttoned_calm
+    stage_cue: 罗兰解开黑呢领扣倚在白石栏杆上，琥珀酒液在灯光里晃出细微涟漪。
+    text: 红礁船坞五十斤散碎银渣还没算完折耗，不过这杯三十年琥珀白兰地的确值两枚金王冠。
+  - line_no: 11
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: intimate_widow
+    stage_cue: 海景露台半明半昧，薇薇安借着微醺酒意褪下黑丝绒披肩，指尖搭上他衬衫第二颗纽扣。
+    text: 夜风凉了。这间屋子今晚只装聪明人的消遣，不需要明天的利息，也不谈假惺惺的誓言。
+  - line_no: 12
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_inquiry
+    stage_cue: 罗兰放下水晶酒杯，顺势扣住那截冰凉细白的手腕，没有说半句多余的话。
+    text: 正好，我也刚结清上个月的账，天亮前不需要任何人对这笔账负责。
+  - line_no: 13
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: morning_robe_abacus
+    stage_cue: 次日卯时三刻（六月二十九日七点），薇薇安穿戴整齐坐在紫檀桌后，清脆拨响十三档乌木金算盘。
+    sfx: SFX_GOLD_ABACUS_CLACK
+    text: 昨晚酒意算清了。两百斤缚银五千银马克加银票红利一千，合计六千整记入甲字暗库。
+  - line_no: 14
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰系好袖扣坐回对面，架起眼镜冷静翻检甲字暗库押款凭证。
+    text: 按月息六厘计准备金红利？美第奇夫人少算了一行拆借折旧。
+  - line_no: 15
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: poised_ledger
+    stage_cue: 薇薇安指尖压住算盘横梁，对昨晚同榻之事只字不提，语气利落公道。
+    text: 只能给五厘半。那半厘三十枚银马克，刚好抵扣昨晚的白兰地与撕坏的真丝睡裙。
+  - line_no: 16
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: flat_glasses
+    stage_cue: 罗兰提笔蘸墨在契纸落款签字，动作干脆得仿佛刚才什么都没发生。
+    text: 公道。三千留作圣座公账回款与托比买枪炮料，其余三千银马克封存甲字暗库随用随取。
+  - line_no: 17
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 圣历七百九十三年十月二十八日，西礁黑鲨海堡嫁妆库房，罗兰核查三十六口红木箱。
+    text: 按九月圣座新颁海运税则重估，嫁妆总值由三万一千四百二十减为两万九千八百银马克。
+  - line_no: 18
+    speaker_id: lorenzo_monsignor
+    speaker_name: 洛伦佐蒙席
+    portrait_variant: annoyed_envoy
+    stage_cue: 洛伦佐盯着生生少掉的四百二十银马克护航规费抽成，鹰钩鼻下脸色阴沉。
+    text: 维恩司务算盘拨得真巧，偏挑九月新税则削掉海堡四百多银马克的押运规费？
+  - line_no: 19
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: badge_raised
+    stage_cue: 罗兰摊开九月发行的教廷公报合订本，顺便指了指门外那座音律跑偏的小礼拜堂。
+    text: 依法核账，分文不少。顺带听见西崖礼拜堂那架风琴B音低了半音，顺手替总督修修管栓。
+  - line_no: 20
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: suspicious_shark
+    stage_cue: 博尔吉亚用绣银鸢尾的灰丝帕掩住唇角咳意，挥手放行。
+    text: 既省了老夫四百二十块现银，随他去礼拜堂拨弄铜管。派四个水手门外听曲。
+  - line_no: 21
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: gentle_facade
+    stage_cue: 罗兰走进空旷的石灰岩礼拜堂，轻轻敲响怀中纯铜A音叉，凑近二十四音栓铜管风琴。
+    sfx: SFX_A440_TUNING_FORK_ORGAN
+    text: 塞西莉亚小姐请坐。风箱簧片积了海盐碱，刮净铜绿就能还你一个纯正的A音。
+  - line_no: 22
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: blind_white_lace
+    stage_cue: 十八岁盲女隔着白蕾丝眼带侧耳倾听，白皙腕骨底下银毒脉络比六月更加青灰。
+    text: 你就是六月晚宴那位审计官吧？脚步重三十六斤，心跳每分钟五十四下，袖口有钟油味。
+  - line_no: 23
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: examining_clue
+    stage_cue: 罗兰一边用三棱刮刀清理风箱铜管底座，一边注意石板下空洞异常的回声震颤。
+    text: 耳朵很灵。我只是帮人核查音高，不过小姐脚下这片石灰岩礼拜堂，底子怎么发空？
+  - line_no: 24
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: whispering_secret
+    stage_cue: 盲女手指轻抚冰冷琴键借低音混响掩盖说话声，凑近调音台低语。
+    sfx: SFX_360_PIPE_ORGAN_BASS
+    text: 不要太大声……低音铜管正好连着崖底暗礁洞穴。每个月初一退大潮的半夜，底下总响铁链声。
+  - line_no: 25
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: alert_observation
+    stage_cue: 罗兰假装俯身校音，铜叉顺势抵住石地细缝，测算出极强的地下河潮汐共振。
+    text: 初一天文大潮的子夜？除开水声与重铁链绞盘声，还会撞出别的动静吗？
+  - line_no: 26
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: sorrowful_calm
+    stage_cue: 少女抿紧发白嘴唇，压低声音说出压抑整年的恐惧。
+    text: 水潮里像有成百只沉甸甸的麻袋砸上网绳。紧接着到了初二天亮，父亲就浑身冰凉地上来。
+  - line_no: 27
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: deconstruct_eye
+    stage_cue: 罗兰三棱刮刀顿在琴管基座缝隙，挑出一粒顺风道飘上来的灰白油腻碎屑。
+    text: 他大清早上岸时身上带什么味道，手里提着什么东西交给洛伦佐蒙席？
+  - line_no: 28
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: trembling_hands
+    stage_cue: 盲女双手攥住素白裙角，泪珠顺着蕾丝眼带边缘滚落一丝即刻拭去。
+    text: 呛人的鲸油和生石灰味……手推车上垫着冰块，放三四只巴掌大小的红蜡封口小铅盒。
+  - line_no: 29
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 罗兰用油纸默默包好刮下的那粒骨髓铅晶渣，装入随身牛皮夹层。
+    text: 生石灰、重铁链、冰封红蜡小铅盒。总督拼死交出这三四只盒子，换教廷给他什么？
+  - line_no: 30
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: bitter_acceptance
+    stage_cue: 塞西莉亚垂头抚过自己腕部逐渐硬化的灰色银脉，声音细若游丝。
+    text: 他说我这种胎毒活不过二十岁……只要十月乖乖嫁进圣城，枢机院就赏一支纯净圣血母液。
+  - line_no: 31
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰站起身收拢刮刀和A音叉，轻轻合上管风琴漆木琴盖。
+    text: 琴音校准了，小姐。记住，今后每月晦朔大潮夜把窗栓卡紧，不要往悬崖下面多听半句。
+  - line_no: 32
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: blind_white_lace
+    stage_cue: 盲女朝罗兰离去的方向微微欠身，手指停在最后一个消音的琴键上。
+    text: 审计官先生的怀表走时很准……但愿明年十月您还能替黑帆港算出一条生路。
+  - line_no: 33
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: examining_clue
+    stage_cue: 当夜咸鱼骨客栈工坊，罗兰将琴底刮出的那粒铅晶放进托比的铜放大镜下细察。
+    text: 表面沾满生石灰与海盐，内核却带着人类骨小梁蜂窝纹理。托比，先打磨十二发猎铳重弹。
+  - line_no: 34
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: focused_craftsman
+    stage_cue: 托比擦净手上的黄铜车屑，打开装满水银底火与精炼缚银锭的铁箱。
+    text: 遵命！我用新攒的银马克吃进一批纯硫磺和防水鲸蜡，趁着入冬前把工坊再扩深两尺！
+  - line_no: 35
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 罗兰凝视着桌案上那枚染着石灰粉的骨髓晶粒，合上樟木箱双层铜锁。
+    text: 初一的潮水里藏着圣城与西崖的真正血账，趁着来年开春，先去黑市验一验血珍珠的真容。
+  - line_no: 36
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: calculating_widow
+    stage_cue: 次日翡翠拱廊三号帐房，薇薇安将贴现银票周转清单递给罗兰核签，暗红血珊瑚筹码压在账头。
+    text: 船票盘口已稳占黑帆港六成航运结算。入冬后黑市珊瑚骨拍场重开，随时凭这两枚筹码入座。
+  - line_no: 37
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰收起红珊瑚筹码，将三千银马克个人净利本契锁回甲字暗库。
+    text: 账清了。等冬天风暴封港过去，开春第一艘南下商船靠岸，真正要交割的大账才刚开头。
+  - line_no: 38
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: earnest_mechanic
+    stage_cue: 托比抱起画满新膛线草图的牛皮纸卷，走下通往半地下熔炉石阶。
+    text: 我去请老格雷格把风箱火炉烧旺，过冬前一定替您造出能钻水下暗洞的防水定装霰弹！
+  - line_no: 39
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: observing_cold
+    stage_cue: 罗兰站在二楼雨窗前，目送黑帆海堡灯塔亮起暗红夜灯，手中转着一枚红珊瑚赌筹。
+    text: 三四只小铅盒、每月一次大潮网。洛伦佐，你从圣城冲下来收割的究竟是什么货色？
+  - line_no: 40
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: flat_glasses
+    stage_cue: 海雾笼罩三岛铁索桥，客栈半地下工坊的炭火映红了门缝。
+    text: 先把本钱备足、枪弹造齐，等明年春风吹开航道，再去黑市掀开这第一层血账。

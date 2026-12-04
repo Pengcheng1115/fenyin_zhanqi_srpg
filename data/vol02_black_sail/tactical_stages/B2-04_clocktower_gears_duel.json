@@ -1,0 +1,496 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "stage_id": "B2-04",
+  "node_type": "tactical_stage",
+  "title": "B2-04 古钟楼齿轮死斗：镁粉雪盲与一枪轰肩",
+  "source_chapters": [
+    66,
+    67,
+    68
+  ],
+  "timeline": "圣历794年10月15日 23:48 - 00:02（港务博物馆四层古天文钟楼）",
+  "location": "黑帆港务博物馆古钟楼四层修缮室与十吨青铜天文大齿轮盘",
+  "est_play_minutes": 11,
+  "next_node_id": "S2-07",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "bg_b2_04_clocktower_gears_4k",
+      "bg_b2_04_rose_window_storm_4k"
+    ],
+    "bgm_id": "bgm_b2_clocktower_1v1_duel",
+    "ambient_sfx": [
+      "ten_ton_bronze_gear_grind",
+      "two_thousand_lb_pendulum_whoosh",
+      "gale_rain_on_stained_glass"
+    ]
+  },
+  "map_spec": {
+    "width": 10,
+    "height": 10,
+    "biome": "clocktower_bronze_gears",
+    "ascii_rows": [
+      "##########",
+      "#ISGGPGG.#",
+      "#GGGPGGGG#",
+      "#..GPGG..#",
+      "W...P....#",
+      "W..TTT...#",
+      "#........#",
+      "#..T..T..#",
+      "#........#",
+      "#####D####"
+    ],
+    "legend": {
+      "#": {
+        "name": "古钟楼花岗岩承重墙",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      "W": {
+        "name": "海神彩绘玫瑰玻璃窗（十八丈海崖风口）",
+        "passable": false,
+        "cover_def": 1,
+        "move_cost": 99,
+        "destructible": true,
+        "hp": 10
+      },
+      "D": {
+        "name": "反锁橡木修复室重门",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": true,
+        "hp": 25
+      },
+      ".": {
+        "name": "松木修复地板与铁栅栈道",
+        "passable": true,
+        "cover_def": 0,
+        "move_cost": 1,
+        "destructible": false
+      },
+      "G": {
+        "name": "旋转十吨青铜大齿轮盘",
+        "passable": true,
+        "cover_def": 1,
+        "move_cost": 2,
+        "elevation": 1,
+        "destructible": false
+      },
+      "P": {
+        "name": "两千磅摆动铜钟摆轨道",
+        "passable": true,
+        "cover_def": 0,
+        "move_cost": 1,
+        "destructible": false
+      },
+      "I": {
+        "name": "主驱动轮纯黑阴影油槽",
+        "passable": true,
+        "cover_def": 2,
+        "move_cost": 1,
+        "destructible": false
+      },
+      "S": {
+        "name": "主驱动黑铁齿柱石墩",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      "T": {
+        "name": "包铁修复长桌与卷宗架",
+        "passable": false,
+        "cover_def": 2,
+        "move_cost": 99,
+        "destructible": true,
+        "hp": 18
+      }
+    },
+    "special_zones": [
+      {
+        "zone_id": "drive_wheel_magnesium_corner",
+        "name": "主驱动轮阴影镁粉死角",
+        "coords": [
+          [1, 1]
+        ],
+        "effect": "割开备用鲸油膀胱倒向高速摩擦的钢棘轮火星，引爆两千度镁粉强光直击伊芙琳极地雪盲死角"
+      },
+      {
+        "zone_id": "rotating_gears_and_pendulum",
+        "name": "十吨铜齿轮与两千磅钟摆域",
+        "coords": [
+          [3, 1],
+          [4, 1],
+          [5, 1],
+          [6, 1],
+          [7, 1],
+          [1, 2],
+          [2, 2],
+          [3, 2],
+          [4, 2],
+          [5, 2],
+          [6, 2],
+          [7, 2],
+          [8, 2],
+          [3, 3],
+          [4, 3],
+          [5, 3],
+          [6, 3],
+          [4, 4]
+        ],
+        "effect": "每回合齿轮咬合旋转并带动两千磅摆锤横扫中线（x=4,5），迫使交战双方沿齿轮咬齿高频位移错身"
+      },
+      {
+        "zone_id": "stained_glass_abyss_window",
+        "name": "西墙海神彩绘玫瑰玻璃窗",
+        "coords": [
+          [0, 4],
+          [0, 5]
+        ],
+        "effect": "窗外即是十八丈悬崖六丈巨浪，左肩琵琶骨碎裂的伊芙琳将拉爆白磷烟雾撞碎此窗坠海"
+      }
+    ]
+  },
+  "units_player": [
+    {
+      "id": "roland_wynne",
+      "name": "罗兰",
+      "role": "单挑孤狼 · 右肋饵身换枪",
+      "spawn": [4, 7],
+      "stats": {
+        "hp": 72,
+        "atk": 24,
+        "def": 12,
+        "mov": 4,
+        "rng": 2,
+        "facing": "north",
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 0,
+        "weapon": "【丧钟】双管重霰弹枪（左管20毫米十字纯银钢芯弹 / 右管24粒多面体散弹）+ 三尺花剑 + 镁磷火种包"
+      },
+      "skills": [
+        {
+          "skill_id": "magnesium_flash_lamp",
+          "name": "棘轮火星 · 两千度镁粉强光",
+          "type": "active",
+          "range": 3,
+          "cooldown_turns": 2,
+          "effect": "引爆齿轮油槽镁粉白光，专破伊芙琳极地雪盲症焦距滞后死角，令其强制显形并致盲 2 回合"
+        },
+        {
+          "skill_id": "deconstruct_eye_awakening",
+          "name": "右肋肉鞘锁腕 · 丧钟轰碎琵琶骨",
+          "type": "active",
+          "range": 2,
+          "cooldown_turns": 1,
+          "effect": "左偏半寸硬吃三棱潜水刺锁住刺客手腕，【解构之瞳】无视护甲贴脸暴击震碎左肩琵琶骨"
+        },
+        {
+          "skill_id": "sleeve_flintlock_shot",
+          "name": "丧钟 · 十字纯银独头弹",
+          "type": "active",
+          "range": 2,
+          "ammo": 2,
+          "effect": "20毫米口径重型纯银包钢芯独头弹，贴身偏离心脏两寸轰击防自毁酸囊"
+        }
+      ]
+    }
+  ],
+  "units_enemy": [
+    {
+      "id": "evelyn_nightcarol",
+      "name": "伊芙琳（白鸦首领）",
+      "role": "三阶巅峰极速折光刺客",
+      "spawn": [5, 2],
+      "stats": {
+        "hp": 78,
+        "atk": 22,
+        "def": 11,
+        "mov": 5,
+        "rng": 3,
+        "facing": "south",
+        "silver_seal_tier": 3,
+        "initial_silver_erosion": 15,
+        "weapon": "一尺四寸三棱潜水刺 + 六发乌头碱手腕连弩 + 白磷烟雾手雷"
+      },
+      "skills": [
+        {
+          "skill_id": "refraction_stealth_dart",
+          "name": "折光潜行 · 二尺一折步腕弩",
+          "type": "active",
+          "range": 3,
+          "cost_erosion": 2,
+          "effect": "依附齿轮黑影打出两尺一寸折线光学隐身滑步，贴身连射淬乌头碱短弩箭"
+        },
+        {
+          "skill_id": "awakened_garrote_stiletto",
+          "name": "三棱潜水刺透心直刺",
+          "type": "active",
+          "range": 1,
+          "effect": "在钟摆阴影回荡中突刺敌军咽喉与心口，唯惧强暗骤亮的三秒雪盲焦距停滞"
+        }
+      ]
+    }
+  ],
+  "units_npc": [],
+  "battle_rules": {
+    "phases": 2,
+    "turn_limit": 10,
+    "victory_conditions": [
+      "在旋转铜齿轮与摆锤位移战场中识破【折光潜行】，以镁粉强光触发伊芙琳雪盲死角后轰碎其左肩琵琶骨",
+      "从白鸦首领怀中撕回半卷《大陆暗河总图》（EV-V2-13）并结束钟楼死斗"
+    ],
+    "defeat_conditions": [
+      "罗兰在钟楼十吨齿轮死斗中阵亡",
+      "超过 10 回合未能破隐留住图卷，导致伊芙琳携整幅暗河总图自玫瑰玻璃窗遁入暴雨海崖"
+    ],
+    "silver_ammo_economy": {
+      "starting_silver_piercing_slugs": 2,
+      "left_barrel_ammo": "1发20毫米十字刻槽纯银包钢芯独头弹",
+      "right_barrel_ammo": "1发装填24粒棱角缚银散弹丸",
+      "note": "左管贴脸轰碎琵琶骨撕回半卷总图后，右管保留全装填霰弹瞄准破窗三秒窗口"
+    }
+  },
+  "map_gimmicks": [
+    {
+      "gimmick_id": "rotating_gears_pendulum_shift",
+      "name": "十吨铜齿轮旋转与两千磅钟摆位移",
+      "trigger": "每回合交替阶段",
+      "rule": "钟楼上层铜齿轮组（G）顺时针咬齿转动，凡停留于摆锤轨道（P）与齿轮缘边的单位随机械传动强制横移 1 格并打乱近战距离判定。"
+    },
+    {
+      "gimmick_id": "refraction_vs_polar_snowblindness",
+      "name": "折光潜行与极地雪盲三秒死角",
+      "trigger": "罗兰踏入油槽阴影死角（I）或施放镁粉强光后",
+      "rule": "伊芙琳依三阶【折光潜行】隐身折步偷袭，极难正面命中；但将鲸油洒向钢棘轮火星引爆两千度镁粉白光后，其极地旧伤雪盲症爆发，强制显形且陷入 2 回合致盲停滞。"
+    },
+    {
+      "gimmick_id": "rib_sheath_and_two_inch_offset",
+      "name": "右肋肉鞘锁腕与避开两寸自毁酸囊",
+      "trigger": "罗兰在伊芙琳致盲期贴身施放【解构之瞳】或致命一击时",
+      "rule": "罗兰故意左偏半寸让三棱刺扎入右肋七八肋间四寸作肉鞘锁死刺客手腕，【丧钟】枪口右偏心脏两寸避开伊芙琳肋下酸囊自毁机关，精准轰碎左肩琵琶骨撕回半卷主图。"
+    }
+  ],
+  "mid_battle_dialogue": [
+    {
+      "trigger_id": "turn_1_clocktower_standoff",
+      "condition": "第1回合古钟楼四层修缮室隔桌拔刀对峙",
+      "lines": [
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "顺着百年钟楼配重井一路爬上来？罗兰，那张修复长桌隔不开十二步霰弹。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "六九五年白鲸航海拓片、左手虎口硬茧。博物馆的小文员居然就是白鸦首领。"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "加尔文还在两层楼下喘粗气，整座四层只有你和我。把黑铁盒交给我，你还有命走。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "你要的是盒子里的大陆暗河原图。可惜老鲨鱼沉了海，只剩你身上这半卷。"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "那就用索伦小吏的血，给这十吨铜齿轮上最后一遍滑油。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "两千磅钟摆一分钟摆三十次。看清楚谁先踩碎松木地板。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "gears_twelve_clashes",
+      "condition": "第2至3回合伊芙琳首次发动【折光潜行】并逼近齿轮区",
+      "lines": [
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "三阶【折光潜行】，两尺一寸折线斜步。你的枪口跟得上铜齿轮的阴影吗？"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "乌头碱腕弩擦过耳廓，三尺花剑硬磕十二次……她在逼我背靠大齿轮盲区。"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "这叫以慢打快！摆锤擦头皮掠过的零点五秒，足够我一尺四寸三棱刺抹穿你的脖子！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "每次强光照进花窗裂隙，她浅灰冰蓝的左瞳都会不受控缩紧半拍流泪。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "在极地冰原留下来的重度雪盲症。暗转强的三秒焦距死角，就是唯一胜负手。"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "退到主驱动轮那堆纯黑死角去了？蠢货，那里连半寸逃跑退路都没有！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "magnesium_flare_snowblindness",
+      "condition": "罗兰进入油槽死角或施放【镁粉强光】触发致盲时",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "割破备用鲸油膀胱泼向高速旋转的钢棘轮！让两钱镁粉在纯黑死角里直接吃火星！"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "两千度白光——！？该死！！极地雪盲死角被算死了！三秒完全失焦！！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "折光膜在强光里碎成白雾！显形了！"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "（狠咬舌尖凭血腥味唤醒听觉，顺手甩出三棱潜水刺直捅听声辨位的心口方向）"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "闭眼盲刺照样又快又毒。不过——这一刺偏了半寸！"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "不对！刀刃吃进肉里了，为什么你没有倒地抽搐！？"
+        }
+      ]
+    },
+    {
+      "trigger_id": "rib_sheath_death_knell_shot",
+      "condition": "伊芙琳血量低于 45% 或罗兰施放【解构之瞳】轰肩决胜",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "我往左偏了半寸。三棱刺扎进右肋第七八肋间四寸，正好当成锁死你手腕的肉鞘。"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "你竟敢甩掉花剑用双手死卡我的手腕！？你想挨死还是换命——"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "【丧钟】左管二十毫米纯银独头弹抵着你胸口。往右挪两寸避开左肋自毁酸囊。"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "你连白鸦藏在肋下的硫酸自毁囊都看穿了——！？呃啊啊！！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "贴脸轰碎整块左肩琵琶骨与锁骨！滚下来，把胸口那半卷《大陆暗河主图》留给我！"
+        },
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "……半卷南方暗河支线……被你硬撕成两截……罗兰·巴德尔……"
+        }
+      ]
+    },
+    {
+      "trigger_id": "victory_window_plunge_784",
+      "condition": "击败伊芙琳触发结局（加尔文破门与三秒海窗抉择）",
+      "lines": [
+        {
+          "speaker_id": "evelyn_nightcarol",
+          "speaker_name": "伊芙琳",
+          "text": "门外大剑劈门声到了！引爆最后一枚白磷烟雾弹——海神彩绘玫瑰窗，破！！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "（右管二十四粒散弹稳稳套住坠崖残影整整三秒，任六丈白浪将其吞没后垂下枪管）"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "罗兰！！（一剑砍碎反锁橡木门冲进室中）——右肋淌了这么多血！白鸦呢？！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "撞碎彩绘玻璃跌进十八丈黑海了。浪太大，死了也捞不着。拿白矾松香粉替我摁住。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "撕回来的南方暗河半卷图在我怀里。这份《七八四年第七军团名单》，交给你北上带给唐纳德。"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "七百八十四人……这笔账我们带上北境铁路。走之前先去老船厂烧了你的死籍。"
+        }
+      ]
+    }
+  ],
+  "veo_cutin_slots": [
+    {
+      "slot_id": "veo_b2_04_magnesium_snowblind_trade",
+      "trigger_ref": "magnesium_flare_snowblindness",
+      "duration_sec": 12,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Inside the colossal rotating 10-ton bronze astronomical clocktower loft of Port Museum: giant brass gear teeth grinding and a 2,000-lb pendulum slicing inches past combatants; cornered in the pitch-black shadow nook beneath the main drive wheel, 19-year-old Roland Wayne slices open a spare whale-oil bladder onto spinning steel ratchet sparks and triggers a blinding 2,000-degree magnesium flare; 19-year-old matte-black stealth assassin White Crow reels backward crying out as polar snow-blindness freezes her pale icy-grey eyes for 3 seconds; lunging blindly by sound she rams 4 inches of her three-edged stiletto into Roland's right 7th-8th ribs as he shifts 0.5 inch left using his own flesh as a sheath, drops his rapier to lock her wrist, shifts the 22-inch Death Knell shotgun 2 inches right off her heart acid vial and pulls the trigger point-blank shattering her left collarbone and scapula in blinding crimson gunpowder smoke while tearing half of the leather-scroll Continent Underground River Map from her chest, grimdark chiaroscuro oil painting",
+      "sfx_notes": "十吨铜齿轮啃合低沉轰鸣与摆锤破空风啸，镁粉爆闪的刺耳高频白噪，短刺入肋肉闷声与左管近距震碎肩胛的惊天枪响"
+    },
+    {
+      "slot_id": "veo_b2_04_rose_window_plunge",
+      "trigger_ref": "victory_window_plunge_784",
+      "duration_sec": 10,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Dramatic slow-motion finale inside the shattered gothic clocktower loft: clutching her pulverized left shoulder through thick blinding white-phosphorus smoke, White Crow throws herself backward through the soaring Sea-God stained-glass rose window into raging storm wind 18 zhang above crashing black surf; stained glass shards glitter like dark ice in lightning flashes; bleeding heavily at his right ribs, Roland raises the Death Knell right barrel aiming calmly through the splintered frame for three agonizing heartbeats as a six-zhang black wave swallows her silhouette, then slowly lowers the smoking shotgun just as scarred knight Kalvin axes open the heavy oak door behind him, maritime gothic oil painting",
+      "sfx_notes": "白磷烟雾弹炸裂嗤响，彩色海神玫瑰玻璃窗漫天崩碎声，十八丈下六丈黑浪吞没崖底的轰隆涛声，重剑劈开橡木门的木屑炸响"
+    }
+  ],
+  "rewards_and_mutations": {
+    "ledger_cards_unlocked": [
+      "EV-V2-13"
+    ],
+    "ledger_card_refs": [
+      "EV-V2-13"
+    ],
+    "state_mutations": {
+      "calvin_silver_erosion_pct": 26,
+      "flags_planted": [
+        "b2_04_clocktower_duel_won",
+        "evelyn_scapula_shattered_plunged",
+        "ev_v2_13_unlocked",
+        "underground_river_south_half_recaptured",
+        "list_784_handed_to_calvin"
+      ],
+      "roland_new_scar": "右肋第七至八肋间半月刀疤"
+    }
+  }
+}

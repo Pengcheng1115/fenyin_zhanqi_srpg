@@ -1,0 +1,326 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S2-01
+node_type: story_node
+title: 三岛寡妇与老鲨鱼
+source_chapters:
+  - 37
+  - 38
+  - 39
+timeline: 圣历793年6月3日 - 6月9日
+location: 黑帆自由港 · 东礁铁锚岛、中礁翡翠拱廊三号、西礁黑鲨海堡
+est_play_minutes: 5.0
+next_node_id: S2-02
+stage_assets:
+  bg_4k_ids:
+    - BG_BLACKSAIL_THREE_ISLANDS_DOCK
+    - BG_MEDICI_JADE_ARCADE_RUN
+    - BG_SHARK_FORTRESS_WHALE_HALL
+  bgm_id: BGM_SALT_CHAIN_SUSPENSE
+  ambient_sfx:
+    - SFX_HEAVY_IRON_CHAIN_CREAK
+    - SFX_BANK_RUN_CROWD_MURMUR
+    - SFX_360_PIPE_ORGAN_BASS
+veo_slots:
+  - slot_id: VEO-S2-01-A
+    trigger_at_line: 2
+    duration_sec: 10
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Low-angle wide cinematic shot of Black Sail Free Port at misty dawn, three dark volcanic reef islands linked by six oak-barrel-thick black wrought-iron suspension chains swaying over boiling slate sea, sailors in loud red-and-blue chintz linen shirts pushing wooden carts across rain-slick timber planks, massive bronze coastal cannons gleaming dimly on western basalt sea fortress, desaturated slate grey and ochre steel color grade, historical gritty realism.
+    sfx_notes: Heavy rusted iron suspension chain groan, crashing surf against basalt cliff, distant steam ferry whistle.
+  - slot_id: VEO-S2-01-B
+    trigger_at_line: 42
+    duration_sec: 11
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Chiaroscuro candlelit interior of Black Shark Fortress Whale Bone Hall beneath 36 colossal bleached whale ribs, sixty-year-old silver-eroded governor Cesare Borgia coughing crimson blood and glittering pure silver crystals into a white silk handkerchief, while eighteen-year-old blind daughter Cecilia in white lace blindfold presses ivory keys of a towering 360-pipe sea-brass organ in background shadow, tense close-up on silver goblet stem buckling silently beneath oak table.
+    sfx_notes: Deep resonant sea-organ bass chord reverberating off stone vault, muffled cough, sharp metallic snap of bending silver.
+ledger_card_refs:
+  - EV-V2-01
+  - EV-V2-02
+state_mutations:
+  purse_note: 樟木箱抵港实存8金王冠24银马克(184银马克)；收莫里斯零用银6银马克；客栈房钱4银马克、老格雷格情报费2银马克。
+  flags_planted:
+    - arrived_black_sail_harbor
+    - morris_homicide_verified
+    - vivian_20day_run_exposed
+    - borgia_78pct_erosion_observed
+    - cecilia_hostage_marriage_confirmed
+  flags_resolved: []
+dialogue_lines:
+  - line_no: 1
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: sea_weary_cap
+    stage_cue: 海燕号明轮客船靠上东礁焦油栈桥，托比抱紧装有生铅暗格的樟木箱。
+    sfx: SFX_WOODEN_PLANK_CREAK
+    text: 罗兰先生，漂了十九天终归踩上陆地，可这三座礁岛怎么只靠六根铁链吊着？
+  - line_no: 2
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰按住细铜框眼镜，望向东锚中银西鲨三座火山礁间水桶粗的黑铁悬索。
+    sfx: SFX_HEAVY_IRON_CHAIN_CREAK
+    text: 东礁铁锚，中礁银盘，西礁黑鲨海堡架着一百二十门青铜重炮。
+  - line_no: 3
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: alert_stare
+    stage_cue: 托比盯着码头苦力身上刺眼的红蓝碎花亚麻衫。
+    text: 怪事，怎么满码头水手都穿这红蓝碎花旧布衫，活像从女眷裙子上裁的？
+  - line_no: 4
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: observing_cold
+    stage_cue: 罗兰视线扫过挑夫肩头暗褐色渍迹，脚步稳稳踏上湿滑栈桥。
+    text: 两文钱一件的吕宋劫船布，刀口血水与黑火药灰沾上去，夜里看不真切。
+  - line_no: 5
+    speaker_id: harbor_tax_sergeant
+    speaker_name: 独眼税务军士长
+    portrait_variant: scarred_scowl
+    stage_cue: 独眼海兵斜挎火药筒，用生锈半月钩枪柄拦住箱角。
+    sfx: SFX_PIKE_THUD
+    text: 外乡人入港费每人两银马克，五十磅以上铁箱加税一银马克，开箱验货。
+  - line_no: 6
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: badge_raised
+    stage_cue: 罗兰亮出红漆铸铁封筒与从七品审计司务铜牌。
+    sfx: SFX_BRASS_BADGE_CLINK
+    text: 圣座审计院接替莫里斯司务核查东礁死账，莫里斯五月十九日怎么落的海？
+  - line_no: 7
+    speaker_id: harbor_tax_sergeant
+    speaker_name: 独眼税务军士长
+    portrait_variant: feigned_innocence
+    stage_cue: 独眼军士长眼皮抽动一瞬，勉强挤出几分敷衍笑意。
+    text: 那位书呆子半夜喝醉朗姆酒，自己在一号铁索桥踩空掉进碎骨水道喂鲨鱼了。
+  - line_no: 8
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 入夜咸鱼骨客栈。罗兰掏四银马克付房钱，用银镊拆检莫里斯遗留湿左靴。
+    sfx: SFX_SURGICAL_TWEEZER
+    text: 靴筒裂口宽二寸三分，内嵌含砷青铜与鲸油，没有半点朗姆酒味。
+  - line_no: 9
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: shocked_whisper
+    stage_cue: 托比凑近鲸油灯，看罗兰把从莫里斯残缺七九三账簿后半撕口拼出纹路。
+    text: 含砷青铜是港口税警的钩枪材质，而且账簿第三十七到四十二页全被剃刀割了！
+  - line_no: 10
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 罗兰指向三十六页残墨：内字四号七张汇票十一万四千银马克流向钟楼街守钟人。
+    text: 莫里斯是在一号桥百零八号木板遇袭，靴底还粘着中礁西崖玄武岩粉与白垩。
+  - line_no: 11
+    speaker_id: old_greg
+    speaker_name: “铁砧”老格雷格
+    portrait_variant: one_armed_smith
+    stage_cue: 次日红礁废铁集市，罗兰以修怀表发条销子接头，递去两银马克硬币。
+    sfx: SFX_BLACKSMITH_HAMMER
+    text: 唐纳德小子算盘精，还真派了个能活过头七的后生过来。
+  - line_no: 12
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_inquiry
+    stage_cue: 罗兰借着风箱火光压低声音，将铜牌推向铁匠砧沿。
+    text: 前辈在七军团守过北境，黑鲨与教廷眼线如今盯着中礁哪几条线？
+  - line_no: 13
+    speaker_id: old_greg
+    speaker_name: “铁砧”老格雷格
+    portrait_variant: gruff_warning
+    stage_cue: 老格雷格独臂拎起三磅铁锤敲灭炭火星。
+    ui_event: "show_card:EV-V2-01"
+    text: 钟楼街全是老鲨鱼暗桩。三天前他又扣下美第奇三艘香料船，翡翠拱廊正挤兑呢。
+  - line_no: 14
+    speaker_id: old_cosimo
+    speaker_name: 老科西莫
+    portrait_variant: sweating_steward
+    stage_cue: 六月八日巳时，中礁翡翠拱廊三号，数百储户堵门兑付，对面金鹦鹉茶座暗桩盯梢。
+    sfx: SFX_BANK_RUN_CROWD_MURMUR
+    text: 莫挤！每张票都要过天平称重验银丝，今儿银库放行只照规矩来！
+  - line_no: 15
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: deconstruct_eye
+    stage_cue: 罗兰推门走入银号内廊，目光掠过墙角十只贴封条的铁皮银箱与透气格栅。
+    text: 百九十磅标准箱只有六十二磅虚重，箱底垫松木格子生铁块，风口新糊生石灰。
+  - line_no: 16
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: black_velvet_widow
+    stage_cue: 三楼家主室。二十六岁的黑丝绒寡妇合上乌木金算盘，抬眸冷视不速之客。
+    sfx: SFX_ABACUS_SLIDE
+    text: 圣座专员大驾光临，不知是来补莫里斯司务漏签的哪几页差旅账？
+  - line_no: 17
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰落座紫檀桌对面，直接摊开圣座核查公文。
+    text: 不补差旅。贵号拖欠圣城两千斤军用缚银，连同十一万四千汇票，限十日清讫。
+  - line_no: 18
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: poised_ledger
+    stage_cue: 薇薇安示意老科西莫捧出三本烫金账册，指尖轻点封签。
+    text: 两千斤缚银早被博尔吉亚总督征作海防，我们现银尚余三十万银马克，账目清楚。
+  - line_no: 19
+    speaker_id: old_cosimo
+    speaker_name: 老科西莫
+    portrait_variant: defensive_clerk
+    stage_cue: 老科西莫陪笑翻开第一本封底，递上朱砂压印船单。
+    text: 专员请看，白鹅号银鸥号季风之星刚被港督截留，实在周转不开才略作拖延。
+  - line_no: 20
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰连书皮都未翻开，单手将三本账册推回桌心。
+    text: 炭火烘干四十八小时的松烟墨，配七九三年春双浪暗纹纸，连装订线都还没泛潮。
+  - line_no: 21
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: guarded_stare
+    stage_cue: 薇薇安指尖停在金算珠上，黑曜石般的眼珠一动不动。
+    text: 专员眼力倒毒，可单凭纸墨，就能断定我三十万现银银库是空的？
+  - line_no: 22
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 罗兰敲了敲桌沿，逐条报出楼下柜台的精准算术。
+    text: 一箱虚重六十二磅不足八百枚银币，大厅十二分钟兑一笔，每日出库封顶四千二。
+  - line_no: 23
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 老科西莫瞬间脸色惨白，后退半步撞歪紫檀木椅。
+    text: 地库实存不到七万银马克，按眼下挤兑速度，贵银团现金流最多只够撑二十天。
+  - line_no: 24
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: cold_composure
+    stage_cue: 薇薇安挥手屏退浑身冷汗的老科西莫，反手拔动算盘归零。
+    sfx: SFX_ABACUS_CLACK
+    text: 就算真只够二十天，十六天后门外就会变成疯狗咬死我，你也拿不到半枚铜子。
+  - line_no: 25
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: badge_raised
+    stage_cue: 罗兰留下一枚折角便条，纸上写着咸鱼骨客栈二楼东侧角房外挂木梯。
+    ui_event: "show_card:EV-V2-02"
+    text: 第十六天他们会集中抛两万八千远期银票。那晚想保银团，顺木梯上我房间。
+  - line_no: 26
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: calculating_widow
+    stage_cue: 薇薇安盯着便条停顿两息，将其收入黑丝绒袖袋。
+    text: 你收圣城的俸禄，帮我算外敌的杀盘？先活过明晚老鲨鱼的鲨鱼骨晚宴再说吧。
+  - line_no: 27
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: alert_observation
+    stage_cue: 六月九日酉时末，跨二号铁索桥入西礁，罗兰瞥见海堡西崖下三扇铸铁海闸与赤泥硫磺漩涡。
+    text: 圣城地下暗河的西南出海口就在崖底，潮声里混着硫磺与铁锈味。
+  - line_no: 28
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: old_shark_smile
+    stage_cue: 鲸骨大厅三十六根巨鲸肋骨拱顶下，六十岁的老鲨鱼举起纯银高脚杯。
+    sfx: SFX_SILVER_GOBLET_CLINK
+    text: 新来的司务先生坐这么稳？上回你前任莫里斯坐这把椅子，酒杯还没端稳就醉了。
+  - line_no: 29
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: flat_glasses
+    stage_cue: 罗兰举杯却不沾唇，视线扫过总督指节泛灰的裂纹与三阶灰瞳。
+    text: 莫里斯酒量浅，我从不喝没验过成色的酒，只核圣座与海堡之间的现银总账。
+  - line_no: 30
+    speaker_id: lorenzo_monsignor
+    speaker_name: 洛伦佐蒙席
+    portrait_variant: hawk_nosed_envoy
+    stage_cue: 鹰钩鼻教廷特使转动七枚宝石戒，漫不经心打断对话。
+    text: 小司务操心的账太细。秋季北境灰骸潮涨，圣座需要八万银马克海防特别捐。
+  - line_no: 31
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: ruthless_governor
+    stage_cue: 博尔吉亚指尖敲响桌面，直指美第奇银团留白的三万配额。
+    text: 全港银号水手共凑五万，剩下三万，美第奇家小寡妇不肯出血就拿香料船折算。
+  - line_no: 32
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: deconstruct_eye
+    stage_cue: 话音未落，博尔吉亚骤然俯身偏头剧咳，白色丝帕边缘滑出一抹亮银碎屑。
+    text: 帕角渗血，里头裹着三十七粒纯白银晶。他体内银蚀已到百分之七十八，活不过半年。
+  - line_no: 33
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: coughing_blood_silk
+    stage_cue: 老鲨鱼迅速将染血丝帕攥回掌心，哑声朝高台尽头招手。
+    text: 海风潮湿，呛了嗓子。塞西莉亚，替洛伦佐蒙席和审计大人奏一曲迎宾调。
+  - line_no: 34
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: blind_white_lace
+    stage_cue: 十八岁盲女着素白亚麻裙、系白蕾丝眼带，摸索坐上三百六十管海螺青铜管风琴座。
+    sfx: SFX_360_PIPE_ORGAN_BASS
+    text: 父亲今日的呼吸声比上月初慢了两拍，请贵客莫要嫌弃《深海安魂曲》太冷清。
+  - line_no: 35
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: observing_cold
+    stage_cue: 低音铜管震动整座鲸骨厅，罗兰看清少女素白袖口下蔓延的浅灰银脉。
+    text: 胎里带出来的先天银毒脉。那座三百六十管铜琴，正压着悬崖底下的风道空腔。
+  - line_no: 36
+    speaker_id: lorenzo_monsignor
+    speaker_name: 洛伦佐蒙席
+    portrait_variant: smug_envoy
+    stage_cue: 琴声收尾，洛伦佐微笑抚掌，宣告早已拟定的政治联姻。
+    text: 金秋十月十五大婚吉日，奥尔西尼枢机族孙恩里克少校迎娶黑帆新娘过门圣城。
+  - line_no: 37
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: trembling_hands
+    stage_cue: 少女苍白指尖死死按住象牙琴键，指节泛白发颤，礼貌欠身。
+    text: 多谢蒙席恩典，只要父亲能替港湾守住船路，小女甘愿赴圣城侍奉宗族。
+  - line_no: 38
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: deconstruct_eye
+    stage_cue: 桌布遮掩处，罗兰听见三毫米厚的实心纯银酒杯柄发出金属扭曲脆响。
+    sfx: SFX_SILVER_STEM_CRUSH
+    text: 这绝非联姻，博尔吉亚刚在桌下把纯银杯柄捏扁了——盲女是圣城抓在手里的人质。
+  - line_no: 39
+    speaker_id: lorenzo_monsignor
+    speaker_name: 洛伦佐蒙席
+    portrait_variant: cold_threat
+    stage_cue: 洛伦佐转头俯视席末黑袍的审计司务，语调压低三分。
+    text: 维恩司务年纪轻，既查出前任失足落海，便安分照旧账核销，少往西崖冷巷子里钻。
+  - line_no: 40
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: grim_warning
+    stage_cue: 老鲨鱼端起被捏歪的银杯轻抿血酒，灰瞳锁定罗兰镜片。
+    text: 黑帆港潮水深，三百磅重的生铁沉下去连泡都不冒，年轻官爷可别把脚踩滑了。
+  - line_no: 41
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰起身扣好风衣纽扣，冲父女二人与特使微一颔首。
+    text: 承蒙总督提点。只要两千斤缚银账面一日没对平，卑职脚底下便一日打滑不了。
+  - line_no: 42
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 步出黑鲨海堡铁门，海浪拍击暗河口激起腥风，罗兰心中飞速复算三方底牌。
+    text: 老鲨鱼剩半年寿命求药续命，美第奇只撑二十天，洛伦佐捏死盲女换血珍珠。
+  - line_no: 43
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: waiting_lantern
+    stage_cue: 二号铁索桥东头，托比提着防风鲸油灯迎上来。
+    text: 罗兰先生！海堡里没为难您吧？我在废铁集市问到守钟人旧铺的门路了！
+  - line_no: 44
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰接过油灯，望向中礁西崖耸立的十八丈古钟楼黑影。
+    text: 正好。明天一早备齐火漆、硬币和羊皮拓纸，去钟楼会会那位吃下十一万的人。

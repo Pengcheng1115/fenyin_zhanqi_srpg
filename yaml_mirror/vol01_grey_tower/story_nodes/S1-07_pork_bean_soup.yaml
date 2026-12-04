@@ -1,0 +1,310 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S1-07
+node_type: story_node
+title: 调档令与父子的咸肉豆汤
+source_chapters:
+  - 25
+  - 26
+timeline: 圣历792年11月5日清晨5时30分至11月7日傍晚
+location: 圣庭焚化炉与四楼办公室 -> 裁判所一号档案窟 -> 慈悲堂地窖与黑石解剖室
+est_play_minutes: 4.3
+next_node_id: B1-04
+stage_assets:
+  backgrounds:
+    - bg_inquisition_crematorium
+    - bg_audit_4f_office
+    - bg_archive_vault_no1
+    - bg_mercy_hall_cellar_hearth
+    - bg_mercy_hall_black_stone_room
+  bgm_cue: bgm_ash_and_bean_soup
+  lighting_palette: coke_ember_and_pewter_warmth
+veo_slots:
+  - slot_id: VEO-S1-07-01
+    trigger_at_line: 20
+    duration_sec: 10
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Pitch-black stone archive vault lit by a single smoking tallow lamp. An old blind and deaf archivist presses a trembling calloused thumbnail into a half-charred spruce wood tally, carving three deep notches, then slips it secretly under the armpit of a frozen beggar corpse inside a burlap sack. Stark chiaroscuro gothic realism, no text, no spoken dialogue.
+    sfx_notes: creaking iron door, fingernail gouging charred wood, burlap rustle
+  - slot_id: VEO-S1-07-02
+    trigger_at_line: 34
+    duration_sec: 12
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Dim amber kitchen beside cold black dissection stone tables. Steam rises from a pewter bowl of smoked pork belly and white bean soup beside an unstrapped ashwood prosthetic leg. On the stone slab sits an opened oiled-canvas chest revealing a twenty-two-inch matte Damascus double-barrel break-action shotgun engraved A.V. Anno 695 with twenty-four silver-core slugs. Intimate somber realism, no dialogue.
+    sfx_notes: simmering stew, heavy shotgun break-action latch click, oilcloth rubbing
+ledger_card_refs:
+  - EV-V1-14
+state_mutations:
+  flags_set:
+    - hidden_scale_cut_detected_by_inquisition
+    - files_695_and_774_unsealed
+    - moses_three_notch_warning_received
+    - sangzhong_shotgun_entrusted
+    - roland_sent_to_willow_bay_alibi
+  inventory_add:
+    - gold_crowns_5_from_balder
+    - shotgun_sangzhong_buried_in_dead_oak
+    - three_chi_bloodletting_stiletto_buried
+  currency_delta_silver_marks: 100
+dialogue_lines:
+  - line_no: 1
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: stealth_focused
+    stage_cue: 十一月五日清晨五点半，将半粒金麦饼与鲸皮货签缝进《北四邦军粮漕运旧例》书脊。
+    sfx: stitch_thread
+    text: 这本账册借自亚瑟，恰好藏进硬羊皮书脊暗槽。
+  - line_no: 2
+    speaker_id: klaus
+    speaker_name: 克劳斯
+    portrait_variant: suspicious_cold
+    stage_cue: 圣庭焚化炉开炉前拆开四号铅缸，镊子挑起科林第三颈椎上的凝固尸蜡。
+    text: 大师您看，三寸纯银长针挑出半片极薄的切口，像失传的隐鳞切。
+  - line_no: 3
+    speaker_id: npc_balthazar
+    speaker_name: 巴尔塔萨
+    portrait_variant: alchemist_grim
+    stage_cue: 裁判所三十年老首席炼金师俯近颈椎，银灰独眼盯住已经彻底沉寂的视神经银丝。
+    text: 银髓活性被强行抽熄了。能使这手法又贴着颈前穿刺，全城只那间老解剖室。
+  - line_no: 4
+    speaker_id: klaus
+    speaker_name: 克劳斯
+    portrait_variant: cold_ferocious
+    stage_cue: 合上铅缸起身整了整黑袍。
+    text: 五寸窄锋柳叶刀……我立刻上四楼请马丁内斯主教批令拿人。
+  - line_no: 5
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: cold_bookkeeper
+    stage_cue: 四楼办公桌前翻阅案卷：十月十六马修、十月十九墨水瓶、十一月一巴克、十一月三科林。
+    text: 从十月十六到十一月三日，四桩死案全绕着慈悲堂和南区那只小老鼠转。
+  - line_no: 6
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: cold_glint
+    stage_cue: 枯指敲响桌面，一锤压碎桌角，丢出一枚刻着圣十字的象牙虎符。
+    sfx: ivory_tally_drop
+    text: 石盲测银石那晚碎得反常，拿这枚象牙虎符去一号死档窟，调六九五与七七四年死档。
+  - line_no: 7
+    speaker_id: klaus
+    speaker_name: 克劳斯
+    portrait_variant: shocked_tense
+    stage_cue: 六日午后四点在一号档案窟点燃油灯，逐行读完封存十八年的泛黄卷宗。
+    text: 巴德尔·格雷曾在黑刑室守了奥古斯都·维恩的六九五年死档整整八年，直到七七二年断腿。
+  - line_no: 8
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: cold_bookkeeper
+    stage_cue: 接过七七四年九月十八日南河水磨坊案卷，指尖压住最后两行墨迹。
+    text: 水磨坊满门七口死绝，独独少了个七七三年八月生的十四个月男婴。
+  - line_no: 9
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: cold_analytical
+    stage_cue: 冷冷念出追兵尸检与两个月后的孤儿登记薄页码。
+    text: 两名二阶骑士死于大口径霰弹与柳叶刀，现场只有单腿木杖印，十一月九日罗兰·维恩入籍慈悲堂。
+  - line_no: 10
+    speaker_id: klaus
+    speaker_name: 克劳斯
+    portrait_variant: ferocious_smile
+    stage_cue: 合拢羊皮卷，黑皮手套捏得咯吱作响。
+    text: 他把罪裔遗孤养在咱们眼皮底下整整十八年！我这就点齐二十个纯银弩手砸门。
+  - line_no: 11
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: cold_bookkeeper
+    stage_cue: 抬手按住克劳斯肩头，算准格雷沙姆耳目和南区宵禁时辰。
+    text: 明晚二十点宵禁后带三名二阶巅峰秘捕动手，记住打断四肢留活口。
+  - line_no: 12
+    speaker_id: npc_balthazar
+    speaker_name: 巴尔塔萨
+    portrait_variant: alchemist_grim
+    stage_cue: 从紫檀木匣夹出一根细蜡封的安息迷烟香管。
+    text: 廿点半我亲自去值班室投迷烟，保证把那小子完整无缺绑上黑马车。
+  - line_no: 13
+    speaker_id: bishop_martinez
+    speaker_name: 马丁内斯
+    portrait_variant: cold_glint
+    stage_cue: 吹熄桌畔半截蜡烛，将象牙虎符收回袖袋。
+    text: 不要惊动格雷沙姆的探子。慈悲堂明天夜里只能算作一场意外走水。
+  - line_no: 14
+    speaker_id: npc_old_moses
+    speaker_name: 老摩西
+    portrait_variant: blind_silent
+    stage_cue: 一号档案窟石桌后，七十岁瞎聋老档头凭指腹摸过卷宗封蜡凹凸。
+    text: ……六九五……七七四……二十年前的死档竟然又被掀开了……
+  - line_no: 15
+    speaker_id: npc_old_moses
+    speaker_name: 老摩西
+    portrait_variant: blind_silent
+    stage_cue: 想起三十五年前曾受老巴德尔救命之恩，摸索案角压着的那根半焦杉木签。
+    text: 三十五年前欠下巴德尔那条命，今天连本带利还给那个独腿守尸人。
+  - line_no: 16
+    speaker_id: npc_old_moses
+    speaker_name: 老摩西
+    portrait_variant: blind_silent
+    stage_cue: 枯爪在半焦杉木签上狠狠掐出三道深指甲刻痕，塞入无名乞丐尸袋。
+    ui_event: "show_card:EV-V1-14"
+    text: 三痕死档开，黑狗至……快走吧，老伙计，走得越远越好。
+  - line_no: 17
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: grave_stern
+    stage_cue: 十一月七日下午四点十五，从无名乞丐腋下摸出三痕焦杉木签，投进灶膛烧成黑灰。
+    sfx: fire_crackle
+    text: 老摩西这老糊涂，连这把老骨头都替我押上台面了。
+  - line_no: 18
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: calm_weary
+    stage_cue: 提石灰水刷净两张黑石解剖台，回厨将两斤半烟熏五花肉切下一斤半炖白豆。
+    text: 石灰压血味，大火煨白豆……十八年没熬过这么厚实的一锅肉汤。
+  - line_no: 19
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: alert_focus
+    stage_cue: 五点半考完温特斯周测提前推门，鼻尖立刻嗅出反常的浓烈熏肉香。
+    text: 老头，今天不是发例钱的日子，怎么把藏梁上的腊五花全下锅了？
+  - line_no: 20
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: calm_weary
+    stage_cue: 单腿撑着白蜡木拐站在炉前，拿木勺把锅里五花肉全舀进罗兰白瓷碗。
+    text: 天冷了给你补油水。把床头第三块青石板掀开，里头油布长箱顺手擦一擦。
+  - line_no: 21
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: tense_observant
+    stage_cue: 掀开四尺油布箱，先抽出三尺二寸黑钢三棱窄脊刺剑，随即盯着枪身顿住呼吸。
+    sfx: gun_case_unlatch
+    text: 九磅半重、二十二寸大马士革双管折断猎枪……你什么时候把家伙擦成这样？
+  - line_no: 22
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: cold_veteran
+    stage_cue: 坐在矮凳扳开T形锁栓，拇指拨了拨护圈前食指底下的半月形内保险。
+    text: 它叫丧钟。二十四发十字刻槽缚银独头弹配齐了，贴脸一枪能轰碎二阶铁甲。
+  - line_no: 23
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: cold_veteran
+    stage_cue: 指节叩响胡桃木枪托后侧的第二道透气孔，压低嗓音交代机关。
+    text: 第二透气孔逆时针旋半圈是暗格，里头刻着逆转天平与六九五年的旧号。
+  - line_no: 24
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: suspicious_calm
+    stage_cue: 捧起浮满白豆的浓汤碗，视线却落在老人空荡的左裤管和干裂木拐上。
+    text: 往常擦枪连油箱角都不准我碰，今天怎么连暗格和击发保险全摊开教？
+  - line_no: 25
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: weary_smile
+    stage_cue: 拿粗布垫着枪管抹上一层蜂蜡，又抓出一把晒干的艾草碎。
+    text: 莫泽尔河畔湿气重，火药袋底贴层干艾草叶子吸潮，免得临阵哑火。
+  - line_no: 26
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: weary_smile
+    stage_cue: 扫了眼埋头吃肉的少年，独眼眯起一条缝，语调难得平缓。
+    text: 以后娶媳妇别挑大户娇小姐，挑个半夜响枪时不哭不嚎、默默给你递子弹的女人。
+  - line_no: 27
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: tense_observant
+    stage_cue: 停下木勺，视线顺着刚用石灰刷白的石台扫向逐渐漆黑的窗外。
+    text: 桌上没有死尸血迹，灶膛却有新烧纸灰。老头，上面是不是派人查过来了？
+  - line_no: 28
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: masked_gruff
+    stage_cue: 从怀里掏出五枚沉甸甸的金王冠拍在桌角，故意撇嘴啐了一声。
+    sfx: gold_coins_clink
+    text: 少瞎猜。老子把丧钟作价十金王冠卖了，预订了莱昂商行八王冠的弹簧假腿。
+  - line_no: 29
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: masked_gruff
+    stage_cue: 抬手指指那五枚金王冠，将油布箱与三尺刺剑重新扣严实。
+    text: 这五金王冠你收好。廿点关城门前把枪箱埋进东郊乱葬岗雷劈死橡树洞。
+  - line_no: 30
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 按住冰冷的箱扣心算片刻，抬头迎上老人浑浊却锐利的独眼。
+    text: 买主既出十金王冠收货，为什么不等人在屋里当面验枪银货两讫？
+  - line_no: 31
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: stern_command
+    stage_cue: 抓起半块冷面包拍在少年手背上，嗓音陡然严厉。
+    text: 买主明天交钱！今夜圣城巡防收紧，留凶器在停尸棚嫌扎眼，照办！
+  - line_no: 32
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: stern_command
+    stage_cue: 暗暗扣算城南往返的精确脚程，故意支开两小时。
+    text: 埋完绕城南最南头柳树湾金麦穗酒馆买整只荷叶烤鹅和十年陈黑麦酒，两小时赶回。
+  - line_no: 33
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: reluctant_suspicious
+    stage_cue: 将五枚金王冠贴胸口藏妥，拎箱回头最后看了一眼那碗满满的肉豆。
+    text: 十年陈黑麦酒一坛两银马克，你喝半杯就头疼。烤鹅凉了脆皮会软，我尽量走快点。
+  - line_no: 34
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: calm_final
+    stage_cue: 背对着门口不再转头，用木勺缓缓压实锅底最后一点浮沫。
+    text: 别跑太急，黑路雪滑，慢些走稳当。
+  - line_no: 35
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: uneasy_cold
+    stage_cue: 铁包橡木门咔哒关死，少年立在寒风里看着紧闭的门缝算了一笔旧账。
+    sfx: heavy_door_shut
+    text: 八王冠弹簧腿加上我怀里五金王冠，老头手里的十金王冠已经超出账面三枚。
+  - line_no: 36
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: uneasy_cold
+    stage_cue: 风雪打湿黑呢袖口，罗兰咬紧牙关迈步朝东城门小跑。
+    text: 那五块金王冠根本不是卖枪的订金，是他箱底存了十几年的全部家当。
+  - line_no: 37
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: final_resolve
+    stage_cue: 门外脚步声终于彻底散入风雪，老巴德尔坐回矮凳系紧白蜡木假腿皮带。
+    text: 小崽子走远了。这身逾八成的烂银蚀，撑过今夜也算赚到。
+  - line_no: 38
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: final_resolve
+    stage_cue: 掀开地窖暗板，一桶接一桶滚出五十斤装的精炼鲸油。
+    sfx: barrel_roll_heavy
+    text: 六桶五十斤精炼鲸油，加两桶高度烧酒，泼透木梁只需四分钟。
+  - line_no: 39
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: final_resolve
+    stage_cue: 拧松两枚铜阀门，让辛辣刺鼻的清油顺着青石缝渗向大门门槛。
+    text: 克劳斯那帮鹰犬最懂按银印算胜率，可惜火油和铁钩不认几阶骑士。
+  - line_no: 40
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: final_resolve
+    stage_cue: 只留一盏矮灯守在黑石解剖室门后，手里横握浸满火油麻布的生锈铁钩。
+    text: 二十点整宵禁钟响了。算清六九五和七七四的两笔死账，我先替少爷开路。
+  - line_no: 41
+    speaker_id: klaus
+    speaker_name: 克劳斯
+    portrait_variant: cold_ferocious
+    stage_cue: 门外暗雪响起三长一短铁靴踏雪声，克劳斯举手示意三名二阶巅峰秘捕合围石屋。
+    sfx: iron_boots_snow
+    text: 封死左右窗棂，撞门之后直接击碎老瘸子四肢关节。
+  - line_no: 42
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    portrait_variant: final_resolve
+    stage_cue: 厚重橡木门框在巨斧下轰然震颤，老巴德尔划亮火折子丢向脚边浸透鲸油的门板。
+    sfx: axe_smash_door
+    text: 请进吧，黑狗们——尝尝老子煮好的最后一口滚油。

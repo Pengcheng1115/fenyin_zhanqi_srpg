@@ -1,0 +1,233 @@
+schema_version: fenyin-srpg-v1.0
+project_title: 焚银（Burn Silver）— 战棋 SRPG 全局真相表 (SSOT)
+source_basis:
+  - 全书设定与第一卷大纲_审计台账.md
+  - 00_第一卷全三十六章总目录与审校报告.md
+  - 第一卷_灰塔与腐骨 第01–36章完稿正文
+story_span:
+  opening_date: 圣历 792 年 10 月 16 日（深秋）
+  vol01_span: 圣历 792 年 10 月 — 圣历 793 年 5 月 15 日
+  full_story_span: 圣历 792 年 — 圣历 808 年（跨度 16 年，罗兰 19 岁至 35 岁）
+  total_chapters: 310
+  total_volumes: 8
+currency_and_silver_standard:
+  exchange_rates:
+    gold_crown_to_silver_mark: 20
+    silver_mark_to_copper_pence: 12
+    gold_crown_to_copper_pence: 240
+    formula_text: 1 金王冠 = 20 银马克 = 240 铜便士；1 银马克 = 12 铜便士
+  silver_weight_standard:
+    pure_silver_grams_per_mark: 20
+    silver_marks_per_metric_ton: 50000
+    formula_text: 1 枚银马克含纯银 20 克；1 吨纯银 = 50,000 枚银马克
+  baseline_prices_and_wages_vol01:
+    bituminous_coal_standard_copper_per_basket:
+      - 18
+      - 19
+    bituminous_coal_post_snow_copper_per_basket: 20
+    coal_dust_bag_copper:
+      - 11
+      - 12
+    coal_price_override_note: 严格锁死第 1 章正文口径：前装/市面烟煤 18–19 铜便士/篓（雪后涨至 20 文），碎煤泥 11–12 文；覆写旧版大纲第 1 章摘要中的 40 铜便士/篓。
+    mutton_offal_soup_copper_per_bowl: 2
+    rye_mush_and_herring_copper: 2
+    scribe_stall_fee_copper_per_doc: 2
+    skilled_blacksmith_monthly_silver_marks: 8
+    roland_morgue_weekly_copper: 6
+    roland_morgue_monthly_silver_marks: 2
+    roland_wage_override_note: 锁死罗兰停尸房兼职周薪 6 铜便士（月入 2 银马克 = 24 铜便士）；覆写旧版大纲每周 3 银马克冲突。
+    standard_flintlock_silver_marks: 18
+    vernier_caliper_silver_marks: 3
+    myrrh_frankincense_oil_silver_marks_per_ounce: 4
+    sacred_blood_tier3_official_silver_marks: 50
+    sacred_blood_tier3_black_market_silver_marks: 180
+    blood_pearl_black_market_gold_crowns: 500
+canonical_macro_ledger_and_overrides:
+  continent_total_silver_tons: 3500
+  continent_total_silver_marks: 175000000
+  continent_silver_override_note: 全大陆千年存银（流通银币 + 教会三千座银神像 + 贵族窖藏）锁死 3,500 吨 = 175,000,000 银马克；覆写旧版第 6 卷大纲中的 35,000 吨旧数字。
+  twelve_binding_towers_silver_need_tons: 3000
+  twelve_binding_towers_silver_need_marks: 150000000
+  twelve_towers_override_note: 十二座缚银剥离巨塔需强征熔炼 3,000 吨纯银（150,000,000 银马克），抽干全大陆 3000 / 3500 = 85.7% 以上白银；覆写旧版第 6 卷大纲中的 30,000 吨旧数字。
+  soren_cathedral_virgin_statue_height_chi: 300
+  soren_cathedral_virgin_statue_silver_tons: 500
+  soren_cathedral_virgin_statue_silver_marks: 25000000
+  holy_see_annual_revenue_silver_marks: 12000000
+  northern_secret_office_annual_deficit_silver_marks: 3000000
+  deficit_override_and_ch32_dialogue_note: 锁死北境军费与暗部宏观年赤字 3,000,000 银马克（300 万银马克，已于第 32 章正文中同步为三百万枚银马克）。在旧版大纲第 32 章摘要（审计台账第 336 行）曾记为“圣城每年差一百万银马克”；若游戏剧本 S1-09 保留“每年差一百万银马克”经典原味台词，必须于账本注释中明确标注宏观真实口径为 3,000,000 银马克，或直接采用第 32 章正文定稿的“三百万枚银马克”。
+  south_nine_duchies_population: 24000000
+  south_empire_population_ch32_exact: 24300000
+  northern_five_cities_population: 1600000
+  soren_city_population: 1800000
+  sigh_wall_length_km: 1400
+  sigh_wall_height_meters: 65
+  leon_duchy_annual_defense_rebate_silver_marks: 300000
+  northern_12th_legion_hero_pension:
+    knight_count: 37
+    months_audited: 24
+    monthly_pension_silver_marks: 4
+    pension_per_knight_24m_silver_marks: 96
+    burial_allowance_per_knight_silver_marks: 20
+    total_per_knight_silver_marks: 116
+    total_37_knights_silver_marks: 4292
+    split_inner_vault_80pct: 3434
+    split_outer_grey_vulture_20pct: 858
+    ordinary_auxiliary_count: 275
+    ordinary_auxiliary_lump_sum_silver_marks: 15
+    ordinary_auxiliary_total_silver_marks: 4125
+    marta_override_note: 玛尔塔·韦伯亡夫劳伦斯 24 个月优抚银严格锁死为 24 * 4 = 96 银马克（折合 4 金王冠零 16 银马克）；覆写旧审校报告第 30 行摘要误写的 60 银马克。
+vol01_three_tier_cashflow:
+  tier_1_apprentice_copper_ledger:
+    - chapter: 1
+      event: 停尸房缝尸周薪 6 文 + 老巴德尔补煤剪边铜板 4 文 + 原有 3 文
+      delta_copper: 10
+      balance_copper: 13
+      notes: 随身携带 10 文加上原有 3 文共 13 文
+    - chapter: 2
+      event: 买碎煤泥 11 文 + 食堂冷黑麦糊与半个咸鲱鱼头 2 文
+      delta_copper: -13
+      balance_copper: 0
+      notes: 随身零钱清零（另有箱底应急储蓄）
+    - chapter: 5
+      event: 铁砧桥代书 5 封与核契 4 张、买羊杂汤 2 文，攒下可动用现金
+      delta_copper: 16
+      balance_copper: 20
+      notes: 含托比跑腿费 2 文后达本金 12 文以上
+    - chapter: 6
+      event: 演武场押加尔文 1 赔 2.4 独赢本金 12 文返还 28 文（净赚 16 文）+ 跑腿费 2 文
+      delta_copper: 18
+      balance_copper: 38
+      notes: 随身凑足 38 铜便士
+    - chapter: 8
+      event: 老榆树茶棚花 24 铜便士（2 银马克）买回玛尔塔假驳回单原件
+      delta_copper: -24
+      balance_copper: 13
+      notes: 第 8–9 章后剩 13 铜便士
+    - chapter: 10
+      event: 验半具皮匠残尸分得霍尔封口费 4 铜便士
+      delta_copper: 4
+      balance_copper: 17
+      notes: 13 + 4 = 17 铜便士
+    - chapter: 11
+      event: 钟楼羊杂汤牌局出汤钱 4 铜便士
+      delta_copper: -4
+      balance_copper: 13
+      notes: 17 - 4 = 13 铜便士
+    - chapter: 13
+      event: 地下墓园点油补贴 3 文 - 赏小伊恩买草鞋 2 文
+      delta_copper: 1
+      balance_copper: 14
+      notes: 13 + 3 - 2 = 14 铜便士
+    - chapter: 16
+      event: 硝皮巷反杀歪鼻巴克搜出私囊 4 银马克 8 文（56 铜便士）
+      delta_copper: 56
+      balance_copper: 70
+      notes: 14 + 56 = 70 铜便士（即 5 银马克零 10 铜便士）；另截获 128 银马克暗票
+    - chapter: 19
+      event: 小伊恩铁盒单独账：攒存供兄长推车返乡盘缠
+      delta_copper: 0
+      balance_copper: 146
+      notes: 小伊恩个人储蓄 146 枚铜便士（折合 12 银马克零 2 铜便士），第 21–22 章核实
+  tier_2_roland_gold_and_travel_silver:
+    - chapter: 26-27
+      event: 老巴德尔诀别夜支开罗兰买烤鹅与陈黑麦酒，塞入 5 枚金王冠
+      gold_crowns: 5
+      silver_marks: 0
+      equivalent_silver_marks: 100
+    - chapter: 28
+      event: 慈悲堂失火殉职，罗兰签领老巴德尔官方丧葬抚恤银 10 银马克
+      gold_crowns: 5
+      silver_marks: 10
+      equivalent_silver_marks: 110
+    - chapter: 29
+      event: 开启“丧钟”枪托暗格得 4 金王冠 + 零散凑整 1 金王冠 = 10 金王冠拍上钟楼木桌；唐纳德只收 1 枚驿马草料费退回 9 枚
+      gold_crowns: 9
+      silver_marks: 12
+      equivalent_silver_marks: 192
+    - chapter: 34-36
+      event: 格雷沙姆批赴黑帆港折半差旅勘合银 20 银马克（加日常结余 12 银马克 = 32 银马克）；离院清晨留 1 枚金王冠于西钟楼一楼第 12 级石阶空心砖缝赠唐纳德（第 35 章购陈黑麦酒 2 银马克及给老杰克 4 文已由零钱支出）
+      gold_crowns: 8
+      silver_marks: 32
+      equivalent_silver_marks: 192
+      notes: 锁入生铅夹层樟木行李箱带往黑帆港：8 枚金王冠（160 银马克） + 32 枚银马克 = 192 银马克
+  tier_3_cathedral_244200_black_ledger:
+    item_1_northern_winter_pay_arrears:
+      amount_silver_marks: 82000
+      description: 北境第十二军团与寒鸦关冬饷及火药折银欠款（第 17 章细项：口粮 32,000 + 冬衣煤炭 19,000 + 圣血折银 30,400 = 81,400，第 31 章联席会核定按 82,000 银马克追赔）
+    item_2_grey_vulture_and_subsidy_embezzlement:
+      amount_silver_marks: 48200
+      description: 灰鹫信局假回执及北邦协济补贴私吞（含 37 名封圣骑士 4,292 银马克：每月 37 * 4 = 148 银马克，128 上缴枯井 + 12 巴克 + 8 卢卡斯；北境合计追索 82,000 + 48,200 = 130,200 银马克）
+    item_3_south_tribute_medici_laundering:
+      amount_silver_marks: 114000
+      description: 马丁内斯欺瞒教皇截留南五邦三成暗贡，经黑帆港美第奇银团 7 张不记名汇票洗钱并采买深海灰琥珀肆号精炼原液（【内字-IV-04】转【内字-V-01】）
+    total_black_ledger_silver_marks: 244200
+    verification_formula: 82000 + 48200 + 114000 = 244200
+supernatural_system_silver_seal:
+  power_ceiling_rule: 严格低武尺度：全书绝无飞天遁地、御剑飞行或一人屠灭大军；高阶强者仍受重炮与缚银排枪齐射物理威慑。
+  four_tiers:
+    - tier: 1
+      title: 一阶·燃血徒
+      physical_multiplier: 常人 2 倍体能与神经反射
+      traits: 快速止血、肌肉爆发力翻倍，近身可敌 5–8 名精兵
+    - tier: 2
+      title: 二阶·持印者
+      physical_multiplier: 常人 3 倍体能
+      traits: 体内凝结银印，觉醒唯一专属异能（如【裂甲劲】【狮心壁垒】【折光潜行】），百步内可预判闪避单发前装火铳瞄准
+    - tier: 3
+      title: 三阶·灰瞳宗师
+      physical_multiplier: 体能极限并伴随瞳孔边缘染银灰
+      traits: 异能可附着兵刃弹丸，短距爆发劈开流弹，可凿穿百人步兵阵；但遭十二磅重炮或三十杆缚银火铳齐射必死
+    - tier: 4
+      title: 四阶·半银圣徒
+      physical_multiplier: 全书个体极境（全大陆同时存活不超十人）
+      traits: 内脏半结晶化、寿命不超过三年，人形凶兽级战力可劈断城门铁栓；一旦越界持续开炉必速朽
+  silver_erosion_curve:
+    irreversible: true
+    routine_use_gain_pct: 0
+    boundary_break_gain_pct_range:
+      - 8
+      - 15
+    thresholds:
+      - pct: 0
+        label: 零银蚀·无垢/未染
+        effect: 正常凡人或罗兰唯一逆银骨髓体质，不受母体生命场反向引爆锁死
+      - pct: 50
+        label: 50% 警戒线·躯体局部硬化
+        effect: 关节或创口出现死灰色银鳞/结晶，情绪转向偏执嗜血，不可逆
+      - pct: 85
+        label: 85% 临界失控线
+        effect: 器官大面积结晶化、剧痛失控边缘（老巴德尔初始 82%，B1-04 主动推至 90% -> 96% -> 100% 燃尽）
+      - pct: 100
+        label: 100% 死亡线
+        effect: 彻底异化为丧失人性的高阶灰骸（如科林）或原地化为银雕暴毙（如老巴德尔）
+  roland_reverse_silver_marrow:
+    erosion_lock_pct: 0
+    max_combat_tier: 3
+    progression:
+      - tier: 1
+        stage: Vol.1 Ch.01–19
+        abilities: 一阶顶峰体魄与解骨刀微操（靠三层炭砂滤水隔绝母体孢子、当年用尸碱灰苦矾伪装石盲废体）
+      - tier: 2
+        stage: Vol.1 B1-03 (Ch.20) 解锁
+        abilities: 【解构之瞳】：双瞳泛起银白几何刻度，看穿甲胄/骨骼/建筑应力死穴（如科林第三颈椎 3mm 旧铅弹断层），触尸读取临终数秒残影记忆
+      - tier: 3
+        stage: Vol.3 解锁
+        abilities: 【无垢截脉】：以自身零孢子血液涂刃或刻弹，破防见血可强制令敌方银印与圣血熄火停滞 2–3 秒
+historical_and_cross_vol_anchors:
+  timeline_milestones:
+    - year: 695
+      event: 第六次最高异端火刑，先祖奥古斯都·维恩受刑，留下刻有 A.V. · Anno 695 的双管猎铳“丧钟”与逆银血脉
+    - year: 773
+      event: 圣历 773 年 8 月，罗兰·维恩出生
+    - year: 774
+      event: 圣历 774 年 9 月，维恩第三代水磨坊被剿灭，退伍暗部老卒巴德尔救下 14 个月大的罗兰，11 月入籍圣城慈悲堂
+    - year: 784
+      event: 上一次北境十年大南征：第七军团撞破暗河排尸口全灭，19 岁唐纳德断脊钉入三枚缚银钢钉留级 8 年；加尔文之父抗命救援被毒杀诬为白河谷叛将
+    - year: 789
+      event: 圣历 789 年 9 月，16 岁罗兰手抹尸碱灰与苦矾捏裂测血石，伪造“石盲废体”通过审计院体检
+    - year: 790
+      event: 圣历 790 年 10 月 14 日北境冰河战役（官方阵亡日）；11 月 3 日劳伦斯写绝笔信；11 月 26 日 37 口铅棺（19,610 斤）活埋封运入圣城
+    - year: 792
+      event: 圣历 792 年 10 月 16 日第一卷开篇；11 月 3 日暗渠死战破境；11 月 7 日慈悲堂大火老巴德尔战死；11 月 20 日黑牢决算
+    - year: 793
+      event: "圣历 793 年 5 月 15 日清晨 6:00，罗兰与托比乘蒸汽装甲专列驶出圣城赴黑帆自由港"

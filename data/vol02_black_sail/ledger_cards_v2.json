@@ -1,0 +1,264 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "volume_id": "vol02_black_sail",
+  "total_cards": 16,
+  "cards": [
+    {
+      "card_id": "EV-V2-01",
+      "unlock_node": "S2-01",
+      "source_chapter": 37,
+      "title": "黑帆港三岛铁索水路图与红蓝碎花水手亚麻衫记",
+      "category": "地理志与凶案勘验",
+      "key_numbers": {
+        "giant_iron_chains": 6,
+        "suspension_bridges": 3,
+        "bridge_width_zhang": 2,
+        "floral_shirt_price_coppers": 2,
+        "predecessor_death_date": "793-05-19"
+      },
+      "summary": "6根橡木水桶粗的熟铁悬索巨链将东礁铁锚岛、中礁银盘岛与西礁黑鲨海堡锁成一体；码头水手普遍只花2铜便士买红蓝碎花亚麻衫以遮掩溅血，前任专员莫里斯于五月十九夜过一号铁索桥时遭桥下长柄铁钩精准拽落坠海，验尸报告却伪造为醉酒失足。",
+      "forensic_conclusion": "黑帆港表面由老鲨鱼海堡铁链封闭秩序，实则连圣座核查专员也随时会被暗桩拖入黑鲨水道灭口。",
+      "flux_card_prompt_en": "archival tabletop forensic sketch of a three-island harbor connected by six colossal black iron suspension chains over dark surging sea trenches, beside a folded faded red-and-blue floral sailor linen shirt priced at 2 copper coins and an iron boathook stained with whale oil, dimly lit mahogany ledger table, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-02",
+      "unlock_node": "S2-01",
+      "source_chapter": 38,
+      "title": "美第奇银团20天现金流挤兑缺口账与2,000斤拖欠缚银契",
+      "category": "金融核心账册",
+      "key_numbers": {
+        "available_cash_reserve_marks": 68040,
+        "daily_net_outflow_min_marks": 3500,
+        "daily_net_outflow_max_marks": 4200,
+        "survival_runway_days": 20,
+        "defaulted_silver_jin": 2000,
+        "defaulted_silver_value_marks": 50000
+      },
+      "summary": "美第奇家主暴毙后南五邦与港口银号遭同步挤兑，账面流动银备付跌至68040银马克以下，日净流出3500至4200银马克，现金流最长只撑20天；偏偏博尔吉亚家以海上防务与清关查封为由拖欠2000斤重熔缚银（折50000银马克），将银团生生按在破产边缘。",
+      "forensic_conclusion": "薇薇安必须在20天内凭高风险海上武装审计抢回第一批黑银现金流，否则美第奇百年商号将连同船队一起被博尔吉亚与教廷吞并。",
+      "flux_card_prompt_en": "open brass-clasp leather bank ledger showing columns of plunging cashflow numbers in red ink alongside a heavy ebony-and-gold abacus, stacked promissory contracts demanding 2000 jin of refined binding silver, black wax seal of Medici, moody candlelit harbor counting room, dark grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-03",
+      "unlock_node": "S2-02",
+      "source_chapter": 41,
+      "title": "古钟楼 A.V. 695 拓片与伊芙琳虎口弩弦老茧侧记",
+      "category": "人物破绽与历史拓片",
+      "key_numbers": {
+        "archival_year": "A.V. 695",
+        "assassin_tier": "三阶巅峰【折光潜行】",
+        "snow_blindness_lag_breaths": 4
+      },
+      "summary": "港务博物馆古钟楼铜铭记有 A.V. 695 古帝国时期港湾与内陆地下暗河接驳旧图；抄录古卷的瘦削女文员伊芙琳自称手无缚鸡之力，却在递交拓片时露出右手虎口与指腹长期拉拽硬质弩弦和钢绞丝磨出的厚实暗褐老茧，且目光遇到摇晃烛火瞬间出现微滞。",
+      "forensic_conclusion": "昼间温顺抄书的女文员与夜间索命的“白鸦”实为同一人，其极地雪盲症遗留下的明暗交替三四息焦距滞后正是近战破局死门。",
+      "flux_card_prompt_en": "weathered charcoal paper rubbing showing ancient A.V. 695 imperial aqueduct inscriptions beside thin brass round spectacles on a bell-tower oak desk, close visual emphasis on a subtle worn crossbow-cord callus strip on leather archer glove sample, dusty sunlight shafts through clocktower gears, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-04",
+      "unlock_node": "S2-02",
+      "source_chapter": 42,
+      "title": "托比10银马克沉船铜壳撞针研发清单",
+      "category": "军械与收支明细",
+      "key_numbers": {
+        "rd_cost_silver_marks": 10,
+        "remaining_chest_gold_crowns": 8,
+        "remaining_chest_silver_marks": 14,
+        "remaining_total_marks_equiv": 174
+      },
+      "summary": "针对黑帆港高盐高湿海风极易令普通前装火绳哑火的死穴，罗兰从樟木箱现款中划拨10银马克（使箱存降为8金王冠14银马克即174银马克），由托比采购废旧沉船黄铜弹壳、硝硫引药与防潮油蜡，改造出可对抗暴雨溅水的沉船铜壳撞针试制品。",
+      "forensic_conclusion": "每10银马克的技术迭代都在把火器从晴天礼器变成随时能在海战中一击致命的屠宰工具。",
+      "flux_card_prompt_en": "artisan ordnance blueprint on salt-stained linen showing 10 silver marks next to corroded shipwreck brass shell casings, miniature steel firing pins, sulfur vials, and brass calipers on a scarred workbench under a green-shaded oil lamp, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-05",
+      "unlock_node": "B2-01",
+      "source_chapter": 44,
+      "title": "红礁走私船坞500斤掺灰色油脂古怪银锭检样",
+      "category": "走私脏物与化验",
+      "key_numbers": {
+        "seized_silver_jin": 500,
+        "gross_market_value_marks": 12500,
+        "roland_split_ratio": 0.4,
+        "roland_silver_share_jin": 200,
+        "roland_vault_credit_marks": 6000
+      },
+      "summary": "夜袭红礁走私船坞一举缴获500斤无号地下黑银锭（市价约12500银马克）；按与薇薇安预先签定的四六分成，罗兰实获200斤折现5000银马克加1000贴现分成共6000银马克入美第奇金库。然而熔切化验显示银锭内部掺有粘稠灰黑色腥臭防腐油脂，绝非普通银矿炼制。",
+      "forensic_conclusion": "黑帆港的走私黑银链条直通某处浸泡大量尸体与矿毒的高压水下工场，所谓缚银提纯背后必藏惨烈人体代价。",
+      "flux_card_prompt_en": "halved heavy rough-cast contraband silver ingot stamped with no mint mark, oozing dark grey foul-smelling tallow-like grease from its freshly cut cross-section beside a silver balance scale and red tally slips showing 500 jin split 40 to 60, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-06",
+      "unlock_node": "S2-03",
+      "source_chapter": 45,
+      "title": "两成现银撬动十倍商船信用贴现银票总账",
+      "category": "金融操作凭证",
+      "key_numbers": {
+        "cash_margin_ratio": 0.2,
+        "leverage_multiplier": 10,
+        "discount_spread_rate": 0.15
+      },
+      "summary": "拿到红礁黑银补血后，薇薇安在翡翠拱廊银号果断以2成现银押底撬动10倍商船信用远期贴现银票；罗兰则换穿从七品核查官袍演了一出“查封威胁反逼蒙席放行”的双簧，用洛伦佐贪腐的七枚宝石戒指为杠杆反噬教廷水关封锁。",
+      "forensic_conclusion": "在黑帆港，一张借二成现银开出的十倍信用贴现纸票，比十门船载青铜炮更能逼着贪腐特使主动开闸放水。",
+      "flux_card_prompt_en": "ornate embossed Medici discounted maritime promissory silver notes fanned over heavy stacks of sterling silver coins in a 2-to-10 ratio calculation, weighted down by a purple wax seal and seven sparkling gemstone rings sketched on the corner blotter, chiaroscuro oil painting"
+    },
+    {
+      "card_id": "EV-V2-07",
+      "unlock_node": "S2-04",
+      "source_chapter": 49,
+      "title": "黑市500金王冠“血珍珠”活人脊髓结晶切片",
+      "category": "禁忌物证与生化检验",
+      "key_numbers": {
+        "whole_pearl_black_market_gold": 500,
+        "whole_pearl_marks_equiv": 10000,
+        "fragment_purchase_gold": 6,
+        "post_purchase_chest_gold": 2,
+        "post_purchase_chest_silver": 14
+      },
+      "summary": "独眼鳗巴勃罗在“暗海”地下黑市兜售号称延缓银蚀的顶级奢侈品“血珍珠”，整颗售价高达500足金王冠（合10000银马克）；罗兰果断从樟木箱掏出6枚金王冠买下破损碎粒切片检验（箱中现款降至2金王冠14银马克），酸液镜检显出明显的活人脊髓神经束残丝。",
+      "forensic_conclusion": "贵族颈间炫耀的血色奢华珍宝，本质是深潜矿奴在高浓度银毒与深海重压下脊髓畸变凝结的骨灰血石。",
+      "flux_card_prompt_en": "macro forensic oil-painting view of a fractured glowing crimson-and-silver Blood Pearl specimen inside a brass specimen tray, cross-section revealing calcified translucent spinal filament fibers beside a glass acid dropper and six gold crowns on black velvet, dark grimdark study"
+    },
+    {
+      "card_id": "EV-V2-08",
+      "unlock_node": "S2-04",
+      "source_chapter": 50,
+      "title": "西南暗河百里出口与万米“死雾海沟”水文禁图",
+      "category": "航海与水文秘图",
+      "key_numbers": {
+        "underground_river_export_li": 100,
+        "abyssal_trench_depth_meters": 10000
+      },
+      "summary": "哑巴采珠老渔民老佩德罗在油布掌心反复划出潮汐流速与冷水断层线：大陆深山废弃古银矿脉所排含银剧毒废水经西南地下暗河奔流数百里，直泻黑帆港外万米级“死雾海沟”海底悬崖，黑鲨家正暗中驱赶无证苦工下潜该处捞取畸变原珠与沉船残骸。",
+      "forensic_conclusion": "死雾海沟不是孤立天灾，而是连通大陆内陆毒矿源头与外海海盗黑产的天然排污尾端。",
+      "flux_card_prompt_en": "tattered salted parchment bathymetric sea chart marked with charcoal contour lines plunging into a 10,000-meter Dead Mist Trench fed by a jagged red-ink underground river outfall hundreds of li from shore, weighted with wet seashells and a brass diving bell sketch, grimdark maritime oil painting"
+    },
+    {
+      "card_id": "EV-V2-09",
+      "unlock_node": "S2-05",
+      "source_chapter": 54,
+      "title": "圣血同源结晶稀释慢毒对比化验单",
+      "category": "法医化验对比",
+      "key_numbers": {
+        "reagent_batches_tested": 2,
+        "purity_match_Conclusion": "同源脊髓稀释抑毒架构"
+      },
+      "summary": "将教会向三阶以上圣殿骑士与联姻大主教秘密配发的“圣血母液”结晶，与黑市高价卖出的“血珍珠”碎粒放在同组强酸试金皿里加热比对：两者在银离子析出曲线、焦化脊髓蛋白味及抑蚀缓冲机理上呈现令人脊背发寒的高度同源性。",
+      "forensic_conclusion": "教廷口中神圣纯洁的恩赐圣血与海盗沉尸练就的黑市毒珠竟属同一套人体炼成体系，所谓体制秩序本身即是食人机器。",
+      "flux_card_prompt_en": "dual glass chemical assay dishes side by side over a tarnished brass alcohol burner, one holding pale-silver Sacred Blood crystal residue and the other crimson Blood Pearl powder yielding identical swirling silver crystallization traces on an annotated forensic parchment sheet, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-10",
+      "unlock_node": "S2-05",
+      "source_chapter": 53,
+      "title": "第十二军团老杰克独子萨姆半银化铜铭牌与北境描图纸",
+      "category": "军团物证与理念裂痕",
+      "key_numbers": {
+        "sam_jack_dogtag": "北XII-辎三-0419",
+        "julian_vance_dogtag": "S-III-089",
+        "ledger_annex_code": "《附卷七》白河谷排尸底账 D-01-09"
+      },
+      "summary": "在潮汐水窟沉尸礁沟中起获老杰克失踪独子的遗骨军牌：编号北XII-辎三-0419的铜铭牌已有一半被毒银冷铸包裹；连同朱利安·万斯S-III-089铜牌与蜡封北境《附卷七》D-01-09描图纸一道被罗兰收作贴身铁证，却也在暴雨防波堤彻底撕裂了罗兰与加尔文、亚瑟的路线。",
+      "forensic_conclusion": "加尔文相信带铭牌回京死谏仍能扳回公道，亚瑟主张保全有生力量徐图改良，唯有罗兰看清“上面那套账本改不动，只能连桌子一起掀”。",
+      "flux_card_prompt_en": "two weathered tarnished copper military dog tags embossed with North-XII-0419 and S-III-089—one half-encrusted in cold crystalline grey silver—resting atop a rain-soaked wax-sealed tracing chart of northern railway valleys and a crimson ledger stamp D-01-09, storm breakwater stone background, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-11",
+      "unlock_node": "S2-06",
+      "source_chapter": 61,
+      "title": "30发纸壳定装缚银霰弹(提速4倍)与3枚延时酸液雷管清单",
+      "category": "决战军械突破",
+      "key_numbers": {
+        "paper_cartridge_shells": 30,
+        "reload_speed_multiplier": 4,
+        "acid_delay_detonators": 3
+      },
+      "summary": "十级台风夜决战前夕，托比突破铜壳加工产能瓶颈，改用涂抹蜂蜡与桐油的防水硬纸筒赶制出30发定装缚银霰弹（使单兵实际装填速度足足提升4倍），另配3枚以硫酸咬穿铅塞计时的玻璃管延时雷管，为潜入黑鲨海堡排污管炸毁主水门备好火种。",
+      "forensic_conclusion": "在黑火药受潮即等同自杀的台风海战中，纸壳定装弹的射速红利将彻底颠覆冷兵器三阶强者对火枪装填间歇的轻视。",
+      "flux_card_prompt_en": "30 meticulously rolled waterproof beeswax paper shotgun cartridges packed with silver-etched buckshot lined up in a mahogany ammo box beside three amber glass acid-timer tube detonators dripping viscous corrosive reagent into copper caps, storm lightning flickering outside porthole, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-12",
+      "unlock_node": "S2-06",
+      "source_chapter": 59,
+      "title": "假“纯净母液”空瓶与礼堂六桶黑火药密约",
+      "category": "毒杀阴谋与葬礼赌局",
+      "key_numbers": {
+        "old_shark_erosion_surge_pct": 79.0,
+        "coughed_silver_filaments": 37,
+        "black_powder_barrels_under_hall": 6,
+        "lead_coffin_tubes": 36
+      },
+      "summary": "瓦莱里乌斯主教挟柏木新郎替身偶与36管铅棺大军压境联姻之际，老鲨鱼痛饮下掺有劣质加速银毒的假“纯净母液”空瓶，一夜白头，银蚀暴涨至79%，手帕咯血咳出37缕纯银丝；盲女塞西莉亚则不动声色调音24音栓青铜管风琴，在婚礼礼堂下秘密布下6大桶黑火药。",
+      "forensic_conclusion": "老鲨鱼毒发临死仍想拉教廷主祭与叛逆者同沉海底，而盲女新娘早在婚礼钟响前就替整个博尔吉亚海堡选好了葬身火海的音阶。",
+      "flux_card_prompt_en": "an empty crystal vial labeled with a forged Vatican seal beside a blood-flecked white silk handkerchief entangled with 37 fine glistening pure-silver threads, framed against a candlelit cathedral cellar diagram showing six iron-hooped black powder barrels arranged under organ bronze pipes, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-13",
+      "unlock_node": "B2-04",
+      "source_chapter": 67,
+      "title": "从伊芙琳手中夺回的半卷大陆暗河主图",
+      "category": "核心战略孤本",
+      "key_numbers": {
+        "map_scroll_integrity_ratio": 0.5,
+        "blind_lag_exploited_breaths": 4,
+        "roland_rib_scar_shape": "半月形"
+      },
+      "summary": "古钟楼百尺巨型齿轮间的死斗中，罗兰以燃烧镁磷引信狠狠刺痛白鸦伊芙琳极地雪盲后遗症的四息视野盲区，右肋虽遭冷锻飞刀划开一道半月深创，却成功从其怀中硬生生夺回标注了北四邦雪原、索伦废城水系及黑帆海沟地下联通暗河主脉的半卷帝国秘图。",
+      "forensic_conclusion": "这半卷染血羊皮图指明了圣座如何把全大陆银毒废料顺暗河倾倒入海，也锁定了罗兰第三卷北上铁脊矿区的唯一战略方向。",
+      "flux_card_prompt_en": "torn half-scroll of heavy aged parchment stained with fresh dark crimson blood drops, revealing hand-drawn crimson subterranean river arteries linking northern snowy mountain ranges across the continent down to a coastal abyss trench, lying atop bronze clocktower gears, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-14",
+      "unlock_node": "S2-07",
+      "source_chapter": 70,
+      "title": "薇薇安四六分成3,000银马克不记名金票与焦尸殉职证明",
+      "category": "结算凭证与假死档案",
+      "key_numbers": {
+        "vault_credit_before_offset_marks": 6000,
+        "offset_arms_and_bounty_marks": 3000,
+        "net_bearer_notes_marks": 3000,
+        "note_count": 6,
+        "single_note_face_marks": 500
+      },
+      "summary": "黑鲨海堡焦土废墟中发现一具佩戴双狮赝表与残破审计袍的焦尸；薇薇安公事公办地核销了3000银马克官面清账与前期军械物料折抵，并将余下6张每张面额500银马克共计3000银马克（合150足金王冠）的美第奇不记名金票，连同一份销户殉职证明交予“已死”的罗兰。",
+      "forensic_conclusion": "圣座审计院档案里从此多了一位“光荣殉职”的七品忠臣罗兰·维恩，而黑夜里则多了一个毫无身份累赘的自由亡命客罗兰·巴德尔。",
+      "flux_card_prompt_en": "six crisp watermarked Medici bearer gold notes of 500 silver marks each spread next to a charred crimson-waxed Vatican death-in-service certificate declaring auditor Roland Wynne perished in sea-fortress flames, a small pewter ash tray on dark walnut desk, chiaroscuro oil painting"
+    },
+    {
+      "card_id": "EV-V2-15",
+      "unlock_node": "S2-08",
+      "source_chapter": 73,
+      "title": "2,500银马克地下硝化火药与重型破甲弹采购清单",
+      "category": "北上军火底单",
+      "key_numbers": {
+        "procurement_total_marks": 2500,
+        "nitroglycerin_dynamite_jin": 120,
+        "heavy_silver_ap_slugs": 200,
+        "final_remaining_note_marks": 500,
+        "final_chest_gold_crowns": 2,
+        "final_chest_silver_marks": 14
+      },
+      "summary": "向地下军火掮客独耳莫顿一口气拍出5张500面额金票共计2500银马克，打包采购120斤防水硝化炸药、200发重型破甲缚银独头弹以及火车夹层压舱物料；至此全队现金流精算至极点——仅剩最后1张500银马克金票加上箱底2金王冠14银马克，合554银马克全部身家北上。",
+      "forensic_conclusion": "所有的银钱几乎全部转化为炸药重量与重型穿甲弹当量，第二卷的资本积累已悉数铸成第三卷炸毁矿脉铁路的獠牙。",
+      "flux_card_prompt_en": "rough warehouse tally invoice signed for 2500 silver marks covering waxed crates of 120 jin nitroglycerin blasting sticks and 200 dull silver-jacketed heavy armor-piercing rifle slugs, a single surviving 500-mark Medici note tucked beside brass bullet molds, grimdark oil painting"
+    },
+    {
+      "card_id": "EV-V2-16",
+      "unlock_node": "S2-09",
+      "source_chapter": 74,
+      "title": "北四邦矿务局伪造押运文书与唐纳德酒桶一赔八盘口契",
+      "category": "假身份与伙伴入队凭证",
+      "key_numbers": {
+        "donald_weight_jin": 270,
+        "oak_barrel_weight_jin": 180,
+        "barrel_iron_hoops": 6,
+        "bounty_odds": "1赔8",
+        "broken_sword_year": 784,
+        "spine_silver_rivets": 3
+      },
+      "summary": "北四邦矿务局钢印伪造押运全套令符正式赋予罗兰·巴德尔合法乘车通行权；而花铜板在酒馆赌桌上保下的270斤胖师兄唐纳德·霍克，怀揣一赔八死局欠契，斜扛180斤6道铁箍大橡木酒桶——桶底夹层赫然藏着圣历784年帝国第七军团制式断剑，背脊更钉着3颗缚银抑毒大铆钉。",
+      "forensic_conclusion": "看似嗜酒躲债的滑稽胖子，实为从第七军团尸山血海里爬出且体内压着38%银蚀的铁壁狂战士，也是罗兰北上矿区最稳的后背。",
+      "flux_card_prompt_en": "forged blue-stamped Northern Four-States Mining Bureau cargo escort pass resting under a torn wooden tavern betting chit marked 1-to-8 odds, beside an oiled sketch of a 180-lb six-hoop oak rum barrel split open to reveal a hidden 784 Seventh Legion broken broadsword and three silver spine rivets, grimdark oil painting"
+    }
+  ]
+}

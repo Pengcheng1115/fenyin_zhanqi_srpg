@@ -1,0 +1,177 @@
+schema_version: fenyin-srpg-v1.0
+roadmap_title: 《焚银》全八卷 310 章战棋 SRPG 总编年路线图
+design_paradigm: 玩法优先（Gameplay-first）书页式章节 + 三明治混合演出（Veo 3.1 空镜/切入 + 4K 绘景差分立绘 + 交互式账本证物面板）
+totals:
+  total_volumes: 8
+  total_chapters: 310
+  total_story_nodes: 70
+  total_main_tactical_stages: 24
+  total_workshop_intermissions: 24
+  total_optional_skirmishes: 4
+  estimated_veo_3_1_clips_total: 190
+  estimated_veo_narrative_clips: 120
+  estimated_veo_combat_cutins: 70
+  gameplay_ratio_calculation:
+    story_nodes_minutes_mid: 70 * 4.0 = 280 分钟（4.67 小时，区间 210–350 分钟）
+    tactical_stages_minutes_mid: 24 * 32.5 = 780 分钟（13.0 小时，区间 600–960 分钟）
+    workshop_intermissions_minutes_mid: 24 * 3.0 = 72 分钟（1.2 小时，区间 48–96 分钟）
+    gameplay_ratio_excluding_workshop: 780 / (280 + 780) = 73.6%
+    gameplay_ratio_including_workshop: (780 + 72) / (280 + 780 + 72) = 852 / 1132 = 75.3%
+    consecutive_story_cap_rule: 任意两场战斗（含主线战术关或可选 Skirmish）之间，连续剧情节严格 <= 3 节（<= 15 分钟）
+volumes:
+  - volume_no: 1
+    volume_id: vol_01_grey_tower
+    title: 第一卷：灰塔与腐骨
+    timeline: 圣历 792 年 10 月 — 793 年 5 月
+    roland_age: 19–20 岁
+    chapter_range:
+      - 1
+      - 36
+    chapter_count: 36
+    main_stage: 圣城索伦（圣三一修道院 + 下城区黑街 + 古墓排水迷宫）
+    story_nodes_count: 10
+    tactical_stages_count: 4
+    workshop_intermissions_count: 3
+    optional_skirmishes:
+      - Skirmish-01
+    tactical_stage_highlights:
+      - B1-01：演武场三号木棚（第 6 章，12x10，加尔文重剑破三盾）
+      - B1-02：硝皮窄巷（第 16 章，14x12，罗兰单骑十息反杀歪鼻巴克五人）
+      - B1-03：古排水蓄水池（第 20–21 章，16x14，镁粉灯致盲与二阶觉醒斩科林）
+      - B1-04：慈悲堂火海（第 27 章，13x11，老巴德尔 82% 银蚀燃尽阻克劳斯）
+    intermission_and_skirmish_notes: 含 W1-01、W1-02、W1-03 三次幕间整备；卷末 S1-10 后挂接 Skirmish-01（风暴海护航缓冲演习战，即 vol02_prelude_skirmish），防止跨卷衔接超过 3 个剧情节。
+  - volume_no: 2
+    volume_id: vol_02_black_sail_bride
+    title: 第二卷：黑帆新娘
+    timeline: 圣历 793 年 6 月 — 794 年 11 月
+    roland_age: 20–21 岁
+    chapter_range:
+      - 37
+      - 76
+    chapter_count: 40
+    main_stage: 风暴自由海 · 黑帆港（三岛铁索城、总督海堡、古钟楼）
+    story_nodes_count: 10
+    tactical_stages_count: 4
+    workshop_intermissions_count: 4
+    optional_skirmishes:
+      - Skirmish-02
+    tactical_stage_highlights:
+      - B2-01：红礁走私船坞海上黑吃黑（第 44 章，起获 500 斤掺油银锭）
+      - B2-02：潮汐溶洞大潮夜潜与拦尸铁网（第 52–54 章，揭开第一重反转与老杰克独子铜牌）
+      - B2-03：火海海堡四方混战大撤离（第 64–65 章，塞西莉亚引爆礼堂、同窗折损）
+      - B2-04：古钟楼齿轮阵 1v1 宿命死斗伊芙琳（第 66–68 章，一枪一刺破窗坠海）
+    intermission_and_skirmish_notes: 含 W2-01..W2-04；卷末加设 Skirmish-02 缓冲跨卷北上蒸汽货车长段文戏。
+  - volume_no: 3
+    volume_id: vol_03_broken_sword_train
+    title: 第三卷：断剑列车
+    timeline: 圣历 795 年春 — 796 年冬
+    roland_age: 22–23 岁
+    chapter_range:
+      - 77
+      - 114
+    chapter_count: 38
+    main_stage: 南北重轨蒸汽铁道 + 叹息壁垒第 7 关灰鸦堡
+    story_nodes_count: 9
+    tactical_stages_count: 3
+    workshop_intermissions_count: 3
+    optional_skirmishes:
+      - Skirmish-03
+    tactical_stage_highlights:
+      - B3-01：冰原暴风雪劫死囚专列（唐纳德砸桶拔断剑护加尔文，加尔文银蚀飙至 48%）
+      - B3-02：灰鸦堡收服马贼（罗兰晋入三阶觉醒【无垢截脉】，托比量产纸壳定装弹）
+      - B3-03：灰鸦堡血战抗背后教廷黑炮突围（独眼亨利托孤 400 遗孤，800 黑旗杀入北境）
+    intermission_and_skirmish_notes: 含 W3-01..W3-03 与可选 Skirmish-03 灰鸦堡黑市走私护卫战。
+  - volume_no: 4
+    volume_id: vol_04_girl_without_fireworks
+    title: 第四卷：不见烟花的少女
+    timeline: 圣历 797 年春 — 798 年秋
+    roland_age: 24–25 岁
+    chapter_range:
+      - 115
+      - 156
+    chapter_count: 42
+    main_stage: 壁垒以北八百里冰原 · 半地下地热蒸汽王都凛冬城
+    story_nodes_count: 9
+    tactical_stages_count: 2
+    workshop_intermissions_count: 3
+    optional_skirmishes:
+      - Skirmish-04
+    tactical_stage_highlights:
+      - B4-01：凛冬城白银高塔夺取高压蒸汽线膛炮图纸突围（阿芙拉熔炉献祭前后，揭开第二重反转）
+      - B4-02：叹息壁垒世纪撤退战（62 岁铁公爵奥托四阶临渊单骑身中十七枪站立战死）
+    intermission_and_skirmish_notes: 含 W4-01..W4-03 及 Skirmish-04 冰原极光前哨清剿战，确保单段文戏不超时。
+  - volume_no: 5
+    volume_id: vol_05_nine_kings_bills
+    title: 第五卷：九王银票
+    timeline: 圣历 799 年 — 801 年冬
+    roland_age: 26–28 岁
+    chapter_range:
+      - 157
+      - 196
+    chapter_count: 40
+    main_stage: 莱茵九大选帝侯诸邦 + 圣城外围白河平原
+    story_nodes_count: 8
+    tactical_stages_count: 3
+    workshop_intermissions_count: 3
+    optional_skirmishes: []
+    tactical_stage_highlights:
+      - B5-01：金融交割护卫与南五邦兵工厂拔点战（配合做空腓特烈三大银庄）
+      - B5-02：白河平原会战（线膛排枪 + 12 磅开花炮埋葬 3,000 重甲圣殿骑士团）
+      - B5-03：圣历 801 年冬三路合围攻克圣城索伦（恢复罗兰·维恩真名、迎娶海伦娜）
+    intermission_and_skirmish_notes: 含 W5-01..W5-03（军工转型、线膛炮配装与银票杠杆整备）。
+  - volume_no: 6
+    volume_id: vol_06_rainy_daybreak
+    title: 第六卷：雨夜白昼
+    timeline: 圣历 802 年全年
+    roland_age: 29 岁
+    chapter_range:
+      - 197
+      - 238
+    chapter_count: 42
+    main_stage: 圣城万丈地渊 + 圣三一修道院中庭回廊
+    story_nodes_count: 9
+    tactical_stages_count: 2
+    workshop_intermissions_count: 3
+    optional_skirmishes: []
+    tactical_stage_highlights:
+      - B6-01：万丈地渊第六座焦黑神龛攻防战（揭开第三重反转：2400 万血脉锁死与 3,000 吨纯银死局）
+      - B6-02：圣三一修道院暴雨夜双雄百招死斗（接圣剑“白昼”99 招、怀表挡刃、【无垢截脉】熄剑 3 秒生擒亚瑟、轰塌 500 吨纯银圣母像自封护国公）
+    intermission_and_skirmish_notes: 含 W6-01..W6-03（地渊探测、3,000 吨纯银总账筹备与决战兵器校调）。
+  - volume_no: 7
+    volume_id: vol_07_five_year_long_night
+    title: 第七卷：五年长夜
+    timeline: 圣历 803 年 — 807 年冬
+    roland_age: 30–34 岁
+    chapter_range:
+      - 239
+      - 280
+    chapter_count: 42
+    main_stage: 全大陆军管总体战沙盘 + 北境防线 + 万米死雾海沟
+    story_nodes_count: 9
+    tactical_stages_count: 4
+    workshop_intermissions_count: 3
+    optional_skirmishes: []
+    tactical_stage_highlights:
+      - B7-01：强征银币抄没金库反刺杀突围战（美第奇银团强征七成储备，与薇薇安彻底决裂）
+      - B7-02：圣历 805 年南五邦劫狱叛乱平叛战（亚瑟试图止战反被旧贵族背后乱枪射杀，海伦娜留戒入庵）
+      - B7-03：北境末日灰潮死守战（加尔文银蚀烧穿 92% 半身银化死战不退）
+      - B7-04：807 年死雾海沟合龙十二缚银塔终极海战（斩断母体主神经束，罗兰废右臂，伊芙琳替死瞎左眼，超凡归零）
+    intermission_and_skirmish_notes: 含 W7-01..W7-03（军管口粮券调配与十二缚银塔构件统筹）。
+  - volume_no: 8
+    volume_id: vol_08_clear_sky_sacrifice
+    title: 第八卷：晴空祭
+    timeline: 圣历 808 年春分 — 夏至
+    roland_age: 35 岁
+    chapter_range:
+      - 281
+      - 310
+    chapter_count: 30
+    main_stage: 晴空阳光下的圣城索伦 + 南境海岸葡萄园马车
+    story_nodes_count: 6
+    tactical_stages_count: 2
+    workshop_intermissions_count: 2
+    optional_skirmishes: []
+    tactical_stage_highlights:
+      - B8-01：圣历 808 年夏至第七次火刑台劫法场战役（加尔文、唐纳德、托比率 1,800 名红蓝碎花水手衫老兵推 36 磅青铜重臼炮轰塌火刑台）
+      - B8-02：圣桥断桥阻击与港湾扬帆引追兵终战（左手接过“丧钟”，随后南境运酒木轮马车与戴眼罩伊芙琳吃紫皮无花果收束全书）
+    intermission_and_skirmish_notes: 含 W8-01..W8-02（狱中交接与老兵劫法场炮兵阵位终局筹备）。

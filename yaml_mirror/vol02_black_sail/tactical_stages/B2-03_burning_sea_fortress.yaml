@@ -1,0 +1,668 @@
+schema_version: fenyin-srpg-v1.0
+stage_id: B2-03
+node_type: tactical_stage
+title: B2-03 火海海堡：四方混战与七八四名单劫焚
+source_chapters:
+  - 64
+  - 65
+timeline: "圣历794年10月15日 23:32 - 23:45（西礁黑帆婚宴礼堂与三号秘库）"
+location: 西礁黑鲨海堡礼堂 · 三号秘库 · 东侧悬索石廊桥
+est_play_minutes: 15
+next_node_id: B2-04
+stage_assets:
+  bg_4k_ids:
+    - bg_b2_03_burning_chapel_fortress_4k
+    - bg_b2_03_vault3_and_bridge_4k
+  bgm_id: bgm_b2_burning_sea_fortress_chaos
+  ambient_sfx:
+    - cathedral_organ_explosion_collapse
+    - raging_whale_oil_firestorm
+    - crossbow_bolt_smoke_hiss
+map_spec:
+  width: 18
+  height: 14
+  biome: burning_sea_fortress_chaos
+  ascii_rows:
+    - "##################"
+    - "#W#KKKK#..R.F..==#"
+    - "#W#KKKKD...FF..==#"
+    - "#W#KKKK#..R.F..==#"
+    - "#W###D##...FF..BE#"
+    - "#WW......FF..R.SS#"
+    - "#WW..FF..R...=.SS#"
+    - "#WW.FFF.....=..BB#"
+    - "#WW..F..R..=..BBB#"
+    - "#WWW....F..=.BBWW#"
+    - "#WWWW....R.=.BBWW#"
+    - "#WWWWW.....BBBBWW#"
+    - "#WWWWWWWWWWW...WW#"
+    - "##################"
+  legend:
+    "#":
+      name: 崩塌花岗岩堡墙
+      passable: false
+      cover_def: 3
+      move_cost: 99
+      destructible: false
+    W:
+      name: 三十丈峭壁惊涛海面
+      passable: false
+      cover_def: 0
+      move_cost: 99
+      destructible: false
+    K:
+      name: 三号秘库黑岩砖地
+      passable: true
+      cover_def: 1
+      move_cost: 1
+      destructible: false
+    D:
+      name: 酸液雷管蚀破铁门
+      passable: true
+      cover_def: 0
+      move_cost: 1
+      destructible: false
+    ".":
+      name: 坍塌礼堂焦黑石板
+      passable: true
+      cover_def: 0
+      move_cost: 1
+      destructible: false
+    R:
+      name: 燃火倾倒教堂橡木椅
+      passable: false
+      cover_def: 2
+      move_cost: 99
+      destructible: true
+      hp: 15
+    F:
+      name: 鲸油白磷烈焰蔓延带
+      passable: true
+      cover_def: 0
+      move_cost: 2
+      destructible: false
+    =:
+      name: 悬索桥花岗岩护栏
+      passable: false
+      cover_def: 3
+      move_cost: 99
+      destructible: false
+    S:
+      name: 砷艾毒烟连桥通道
+      passable: true
+      cover_def: 1
+      move_cost: 2
+      destructible: false
+    B:
+      name: 码头石阶栈桥
+      passable: true
+      cover_def: 1
+      move_cost: 1
+      elevation: 1
+      destructible: false
+    E:
+      name: 古钟楼方向崖桥出口
+      passable: true
+      cover_def: 1
+      move_cost: 1
+      elevation: 1
+      destructible: false
+  special_zones:
+    - zone_id: vault_three_ledger_room
+      name: 三号秘库核心案室
+      coords:
+        -
+          - 3
+          - 1
+        -
+          - 4
+          - 1
+        -
+          - 5
+          - 1
+        -
+          - 6
+          - 1
+        -
+          - 3
+          - 2
+        -
+          - 4
+          - 2
+        -
+          - 5
+          - 2
+        -
+          - 6
+          - 2
+        -
+          - 3
+          - 3
+        -
+          - 4
+          - 3
+        -
+          - 5
+          - 3
+        -
+          - 6
+          - 3
+      effect: 撕走《圣历784年白河谷第七北征军团绝密核销名单》，并以发烟王水混鲸油焚毁三卷《附卷七》原始卷宗
+    - zone_id: arsenic_bridge_corridor
+      name: 东侧连桥毒烟伏击段
+      coords:
+        -
+          - 15
+          - 5
+        -
+          - 16
+          - 5
+        -
+          - 16
+          - 6
+      effect: 白鸦刺客投掷三枚含砷与艾草毒烟弹封桥，射杀埃米尔与亨利克；加尔文自码头冲入连斩两名断后白鸦
+    - zone_id: clocktower_chase_exit
+      name: 通往港务博物馆古钟楼石阶
+      coords:
+        -
+          - 15
+          - 4
+        -
+          - 16
+          - 4
+      effect: 全军击溃四方截击并烧毁秘库账册后，沿此崖桥直追伊芙琳进入古钟楼（衔接 B2-04）
+units_player:
+  - id: roland_wynne
+    name: 罗兰
+    role: 三号秘库破局突击手
+    spawn:
+      - 4
+      - 2
+    stats:
+      hp: 64
+      atk: 22
+      def: 11
+      mov: 4
+      rng: 2
+      facing: east
+      silver_seal_tier: 2
+      initial_silver_erosion: 0
+      weapon: 【丧钟】双管霰弹枪 + 三十发纸壳定装霰弹 + 三尺花剑
+    skills:
+      - skill_id: sleeve_flintlock_shot
+        name: 纸壳定装四倍速连轰
+        type: active
+        range: 2
+        ammo: 6
+        effect: 使用托比改良的纸壳定装缚银霰弹，单回合装填速度提升四倍并生成火药浓烟掩体
+      - skill_id: deconstruct_eye_awakening
+        name: 解构之瞳 · 火线破防点杀
+        type: active
+        range: 2
+        cooldown_turns: 1
+        effect: 无视重甲卫兵护具与盾牌减伤，穿透焰烟直击要害死角
+  - id: toby_watt
+    name: 托比
+    role: 酸液雷管爆破与焚账工匠
+    spawn:
+      - 5
+      - 2
+    stats:
+      hp: 54
+      atk: 18
+      def: 10
+      mov: 4
+      rng: 2
+      facing: east
+      silver_seal_tier: 0
+      initial_silver_erosion: 0
+      weapon: 三枚玻璃延时酸液雷管 + 发烟王水鲸油罐 + 短火铳
+    skills:
+      - skill_id: crack_armor_barrage
+        name: 延时酸液雷管引爆
+        type: active
+        range: 2
+        ammo: 3
+        effect: 定向爆破铁栅与燃火路障，大幅震碎秘库重卫铜铁甲胄
+  - id: calvin_claudius
+    name: 加尔文
+    role: 码头突围狂战重剑手（26% 银蚀）
+    spawn:
+      - 13
+      - 12
+    stats:
+      hp: 80
+      atk: 26
+      def: 15
+      mov: 5
+      rng: 1
+      facing: north
+      silver_seal_tier: 2
+      initial_silver_erosion: 26
+      weapon: 五尺帝国无徽重剑 + 撕碎的水手红蓝花布衫
+    skills:
+      - skill_id: heavy_overhead_cleave
+        name: 暴怒断颈重劈
+        type: active
+        range: 1
+        cost_erosion: 2
+        effect: 目睹同窗中弩殉职后狂暴突进，两剑之内连斩白鸦断后精锐
+      - skill_id: crack_armor_force
+        name: 寒鸦重斩 · 破烟
+        type: active
+        range: 1
+        cost_erosion: 4
+        cooldown_turns: 2
+        effect: 剑风劈散砷艾毒烟并对甲胄敌军打出破甲重击
+units_enemy:
+  - id: vault_guard_left
+    name: 三号秘库灰瞳重卫（北）
+    role: 二阶秘库守门护卫
+    spawn:
+      - 8
+      - 1
+    stats:
+      hp: 44
+      atk: 18
+      def: 12
+      mov: 3
+      rng: 1
+      facing: west
+      silver_seal_tier: 2
+      initial_silver_erosion: 36
+      weapon: 冷钢宽刀与锁子重甲
+    skills:
+      - skill_id: vault_gate_lockdown
+        name: 死守秘库账门
+        type: active
+        range: 1
+        effect: 试图从外侧合拢酸液熔穿的秘库铁门阻截焚账小队
+  - id: vault_guard_right
+    name: 三号秘库灰瞳重卫（南）
+    role: 二阶秘库守门护卫
+    spawn:
+      - 8
+      - 3
+    stats:
+      hp: 44
+      atk: 18
+      def: 12
+      mov: 3
+      rng: 1
+      facing: west
+      silver_seal_tier: 2
+      initial_silver_erosion: 36
+      weapon: 冷钢宽刀与镶铁护臂
+    skills:
+      - skill_id: vault_flank_cut
+        name: 火道截杀
+        type: active
+        range: 1
+        effect: 借倒塌燃火长椅（R）夹击突围出秘库的敌人
+  - id: papal_envoy_guard_1
+    name: 教廷使团二阶卫兵（西）
+    role: 审判庭护教剑士
+    spawn:
+      - 7
+      - 6
+    stats:
+      hp: 42
+      atk: 17
+      def: 13
+      mov: 3
+      rng: 1
+      facing: south
+      silver_seal_tier: 2
+      initial_silver_erosion: 32
+      weapon: 镀银仪仗长剑与防渗锁甲
+    skills:
+      - skill_id: inquisition_purge_thrust
+        name: 异端肃正刺击
+        type: active
+        range: 1
+        effect: 礼堂崩塌后失控狂砍场内一切非审判庭人员
+  - id: papal_envoy_guard_2
+    name: 教廷使团二阶卫兵（中）
+    role: 审判庭重装弩卫
+    spawn:
+      - 8
+      - 7
+    stats:
+      hp: 40
+      atk: 17
+      def: 11
+      mov: 3
+      rng: 2
+      facing: south
+      silver_seal_tier: 2
+      initial_silver_erosion: 30
+      weapon: 钢臂手弩与镀银长刺
+    skills:
+      - skill_id: silver_bolt_suppress
+        name: 礼堂废墟交叉弩射
+        type: active
+        range: 2
+        effect: 无差别扫射火海边缘的博尔吉亚水匪与流亡者
+  - id: shark_harbor_enforcer
+    name: 老鲨鱼近卫刀手
+    role: 博尔吉亚海堡死士
+    spawn:
+      - 10
+      - 5
+    stats:
+      hp: 48
+      atk: 19
+      def: 11
+      mov: 4
+      rng: 1
+      facing: west
+      silver_seal_tier: 2
+      initial_silver_erosion: 44
+      weapon: 双股锯齿鲨刀
+    skills:
+      - skill_id: frenzied_shark_cleave
+        name: 失控银鳞乱砍
+        type: active
+        range: 1
+        effect: 血珍珠十二口母炉炸毁后失去主帅约束，在火廊发疯厮杀
+  - id: white_crow_rearguard_1
+    name: 白鸦断后死士（毒烟手）
+    role: 伊芙琳直属暗杀刺客
+    spawn:
+      - 15
+      - 5
+    stats:
+      hp: 46
+      atk: 20
+      def: 10
+      mov: 4
+      rng: 3
+      facing: south
+      silver_seal_tier: 2
+      initial_silver_erosion: 28
+      weapon: 五寸三棱缚银腕弩 + 三枚砷艾毒烟弹
+    skills:
+      - skill_id: poison_smoke_wrist_bolt
+        name: 毒烟伏击三棱弩
+        type: active
+        range: 3
+        effect: 向悬索连桥投掷毒烟并放五寸三棱缚银弩箭精准封喉
+  - id: white_crow_rearguard_2
+    name: 白鸦断后死士（短刃）
+    role: 伊芙琳直属暗杀刺客
+    spawn:
+      - 16
+      - 6
+    stats:
+      hp: 46
+      atk: 20
+      def: 10
+      mov: 4
+      rng: 2
+      facing: west
+      silver_seal_tier: 2
+      initial_silver_erosion: 28
+      weapon: 五寸缚银腕弩 + 黑漆短刃
+    skills:
+      - skill_id: rearguard_crossfire
+        name: 东桥口狙杀掩护
+        type: active
+        range: 2
+        effect: 卡死东桥毒烟口掩护首领白鸦携带暗河总图撤向古钟楼
+  - id: white_crow_vanguard
+    name: 白鸦护图先锋
+    role: 三阶极速断桥刺客
+    spawn:
+      - 15
+      - 4
+    stats:
+      hp: 52
+      atk: 21
+      def: 11
+      mov: 4
+      rng: 2
+      facing: south
+      silver_seal_tier: 3
+      initial_silver_erosion: 38
+      weapon: 缚银钢丝 + 三连袖弩
+    skills:
+      - skill_id: sleeve_bolt_burst
+        name: 桥头三连袖弩阻击
+        type: active
+        range: 2
+        effect: 阻挡加尔文踏过毒烟连桥追入港口博物馆古钟楼
+units_npc:
+  - id: cesare_borgia
+    name: “老鲨鱼”切萨雷·博尔吉亚
+    role: 三阶破百暴走领主（龙吟掀崖）
+    spawn:
+      - 3
+      - 7
+    stats:
+      hp: 110
+      atk: 32
+      def: 16
+      mov: 0
+      rng: 2
+      facing: west
+      silver_seal_tier: 3
+      initial_silver_erosion: 100
+      non_combatant_observer: true
+      status: 体表 100% 炸出六角白银鳞片，死死拖拽洛伦佐蒙席扑向三十丈西崖惊涛
+    skills: []
+  - id: arthur_leonhardt
+    name: 亚瑟
+    role: 码头外围撤离押阵护卫
+    spawn:
+      - 12
+      - 10
+    stats:
+      hp: 62
+      atk: 18
+      def: 14
+      mov: 0
+      rng: 1
+      facing: east
+      silver_seal_tier: 2
+      initial_silver_erosion: 16
+      non_combatant_observer: true
+      status: 持短弯刀与防暴盾卡住码头栈阶缺口，掩护同窗接应撤离
+    skills: []
+  - id: emil_klein
+    name: 埃米尔·克莱因
+    role: 索伦预备书记员同窗（21岁 · 战死剧目）
+    spawn:
+      - 14
+      - 6
+    stats:
+      hp: 18
+      atk: 8
+      def: 4
+      mov: 0
+      rng: 1
+      facing: east
+      silver_seal_tier: 0
+      non_combatant_observer: true
+      status: 怀揣给失明母亲买的黑帆珍珠，于东桥毒烟伏击中咽喉中五寸三棱缚银弩箭
+    skills: []
+  - id: henrik_linde
+    name: 亨利克·林德
+    role: 索伦同窗巡查员（20岁 · 战死剧目）
+    spawn:
+      - 14
+      - 7
+    stats:
+      hp: 18
+      atk: 8
+      def: 4
+      mov: 0
+      rng: 1
+      facing: east
+      silver_seal_tier: 0
+      non_combatant_observer: true
+      status: 提着风灯掩护前排退路，口袋揣着送给未婚妻玛尔塔的银手链与糖纸
+    skills: []
+battle_rules:
+  phases: 3
+  turn_limit: 12
+  victory_conditions:
+    - 突破三号秘库卫队夺取《圣历784年白河谷第七北征军团绝密核销名单》并焚毁三卷《附卷七》
+    - 由南码头杀上东侧悬索毒烟桥，击杀全部白鸦断后刺客，打开通往古钟楼（E）的追击路径
+  defeat_conditions:
+    - 罗兰、托比或加尔文任意一人阵亡
+    - 超过 12 回合礼堂穹顶彻底坍塌掩埋秘库与栈桥出口
+  silver_ammo_economy:
+    starting_silver_piercing_slugs: 6
+    paper_cartridge_shells: 30
+    delayed_acid_detonators: 3
+    note: 定装纸壳霰弹使【丧钟】装填提速 4 倍，可高频率破防点杀混战敌军
+map_gimmicks:
+  - gimmick_id: burning_whale_oil_spread
+    name: 礼堂崩塌鲸油火海蔓延
+    trigger: 每 2 回合礼堂烈焰（F）向邻格燃火长椅（R）蔓延
+    rule: 塞西莉亚的二十四音栓管风琴引爆六桶黑火药与六桶鲸油，踏入燃火石板（F）消耗 2 移动力并在回合末受火焰灼伤；射击爆裂长椅可制造临时烟火阻截追兵。
+  - gimmick_id: arsenic_wormwood_bridge_ambush
+    name: 东桥砷艾毒烟与同窗折损剧目
+    trigger: 玩家单位接近东桥中段或第 4 回合开始时
+    rule: 白鸦刺客投掷含砷与艾草的毒烟弹封锁连桥（S），埃米尔与亨利克在掩护退路时被五寸三棱缚银腕弩齐射穿喉阵亡，激发加尔文狂暴突击态势。
+  - gimmick_id: vault3_acid_ledger_burn
+    name: 发烟王水焚账与印章残角伏笔
+    trigger: 清理三号秘库门口重卫时
+    rule: 撕出《784名单》后以发烟王水混鲸油焚毁《附卷七》三卷底账；滚落火灰的一角铜制【R.V.】七等印残片将成为后续审判庭灰鼠科尔追缉线索。
+mid_battle_dialogue:
+  - trigger_id: turn_1_chapel_eruption
+    condition: 第1回合婚宴礼堂剧爆四方混战开启
+    lines:
+      - speaker_id: cesare_borgia
+        speaker_name: “老鲨鱼”切萨雷
+        text: 好女儿，二十四音栓管风琴引爆六桶鲸油！洛伦佐蒙席，陪我一起滚下三十丈西崖！
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 整座西堡地下十二口血珍珠母炉都在连环爆炸。托比，先撕三号秘库门锁！
+      - speaker_id: toby_watt
+        speaker_name: 托比
+        text: 三枚玻璃延时酸液雷管全数炸穿铁栓！发烟王水和鲸油罐已拧开盖子！
+      - speaker_id: papal_envoy_guard_1
+        speaker_name: 教廷使团卫兵
+        text: 瓦莱里乌斯主教被白鸦刺客抹喉了！陨铁银盒和《大陆暗河总图》被夺走了！
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 教廷、老鲨鱼、白鸦全撞在一块。把门外那两个二阶重卫先轰进火海！
+      - speaker_id: toby_watt
+        speaker_name: 托比
+        text: 三十发纸壳定装霰弹就在腰包里！四倍装填速度，今天把黑火药当水泼！
+  - trigger_id: vault3_784_list_burned
+    condition: 玩家击退秘库守卫并突破至走廊中部（x>=7）
+    lines:
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 《圣历七八四年白河谷第七北征军团绝密核销名单》——瓦尔德马与莫顿全在签字栏。
+      - speaker_id: toby_watt
+        speaker_name: 托比
+        text: 名单对折收进贴身防水袋。剩下这三卷《附卷七》旧友底账怎么办？
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 倒进发烟王水，再泼整桶鲸油烧成白灰。绝不能让审判庭拿着名册牵连北境旧部。
+      - speaker_id: toby_watt
+        speaker_name: 托比
+        text: 糟！桌角这枚黄铜【R.V.】七等稽核印被爆炸气浪崩掉一角，弹进灰沟里了！
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 火舌舔上书架了，没时间摸灰渣。去东侧排水铁栅出口和加尔文他们汇合！
+      - speaker_id: arthur_leonhardt
+        speaker_name: 亚瑟
+        text: 港口接应小舟已经在东礁下就位！注意！白鸦的毒烟往连桥那头飘过来了！
+  - trigger_id: east_bridge_emil_henrik_kia
+    condition: 第4回合或加尔文接近连桥南段（y<=9）触发同窗殉职剧目
+    lines:
+      - speaker_id: white_crow_rearguard_1
+        speaker_name: 白鸦断后死士
+        text: 三枚砷艾毒烟弹封死连桥视野。一个放哨的小鬼都别放过去！
+      - speaker_id: emil_klein
+        speaker_name: 埃米尔
+        text: 咳咳……这是砒霜毒烟！亨利克快压低风灯——呃……喉、喉咙……
+      - speaker_id: henrik_linde
+        speaker_name: 亨利克
+        text: 埃米尔！！我替你们挡住左翼弩口——呃啊！！
+      - speaker_id: arthur_leonhardt
+        speaker_name: 亚瑟
+        text: 五寸三棱缚银腕弩直接打穿气管！两个小伙子当场倒在石栏边没气了！
+      - speaker_id: calvin_claudius
+        speaker_name: 加尔文
+        text: 埃米尔！！亨利克！！
+      - speaker_id: white_crow_rearguard_2
+        speaker_name: 白鸦断后死士
+        text: 首领已携《暗河总图》退向古钟楼。处理掉这个冲上栈桥的疯子！
+  - trigger_id: calvin_slays_two_white_crows
+    condition: 加尔文攻击或击杀东桥白鸦断后刺客时
+    lines:
+      - speaker_id: calvin_claudius
+        speaker_name: 加尔文
+        text: 埃米尔怀里还揣着给瞎眼母亲带的黑帆珍珠！亨利克兜里还有给玛尔塔的银手链！
+      - speaker_id: white_crow_rearguard_1
+        speaker_name: 白鸦断后死士
+        text: 他拿五尺阔剑铁脊硬格三连腕弩！？二十六成银蚀的疯剑客冲破烟幕了！
+      - speaker_id: calvin_claudius
+        speaker_name: 加尔文
+        text: 第一剑，连面罩带鼻梁劈开！第二个——别想缩回钟楼！给我把头留下！
+      - speaker_id: white_crow_vanguard
+        speaker_name: 白鸦护图先锋
+        text: 断后二人两剑全灭！？快卡死崖桥石阶，别让他跟去港口博物馆古钟楼！
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 我们刚从东排水铁栅爬出！加尔文，别硬顶三阶毒烟，我用【丧钟】打掉他的腕弩！
+      - speaker_id: toby_watt
+        speaker_name: 托比
+        text: 二十尺内看我破甲弹轰碎这帮杂碎！绝不能让那两个同窗白白死在桥上！
+  - trigger_id: victory_chase_clocktower
+    condition: 消灭全部白鸦断后刺客取得胜利时
+    lines:
+      - speaker_id: arthur_leonhardt
+        speaker_name: 亚瑟
+        text: 我留在这里背起埃米尔和亨利克的遗体上船……亨利克掌心还攥着半张青柠糖纸。
+      - speaker_id: calvin_claudius
+        speaker_name: 加尔文
+        text: （合上两名同窗未瞑的双眼，反手拎起滴血的五尺重剑指向港务博物馆尖顶）
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 白鸦拿走的陨铁盒里装着《大陆暗河总图》。整座城只有古钟楼四层能藏身。
+      - speaker_id: calvin_claudius
+        speaker_name: 加尔文
+        text: 她在博物馆抄古卷那天，右手虎口的老茧就已经出卖了她。追过去，砍断她的腕。
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 托比，护好亚瑟退回小艇。加尔文从正门压楼梯，我走钟楼配重井暗道抢高位！
+      - speaker_id: toby_watt
+        speaker_name: 托比
+        text: 头儿，【丧钟】左右双管都换满纯银独头弹与二十四粒霰丸了——一定追回来！
+veo_cutin_slots:
+  - slot_id: veo_b2_03_shark_cliff_plunge
+    trigger_ref: turn_1_chapel_eruption
+    duration_sec: 10
+    format: 1080p24_av1_fullscreen
+    visual_prompt_en: "Catastrophic night explosion tearing apart the cliffside wedding chapel of West Reef Fortress: oxidized bronze 24-stop sea-cavern pipe organ blowing upward in blinding whale-oil orange flames and shattered granite rafters while 18-year-old blind bride Cecilia vanishes in billowing ash; on the crumbling western abyssal ledge, 60-year-old Cesare Borgia with 100 percent erupted hexagonal pale-silver scales sprouting through his charcoal greatcoat grabs plump Vatican envoy Monsignor Lorenzo by his purple velvet collar and hurls both of them backward off the 30-zhang sea cliff into white storm surf below, Rembrandt chiaroscuro oil painting"
+    sfx_notes: 管风琴走调崩毁的铜管轰鸣与六桶黑火药鲸油连环爆炸，重度银化鳞甲摩擦声，二人坠入三十丈海崖惊涛的闷响
+  - slot_id: veo_b2_03_emil_henrik_bridge
+    trigger_ref: east_bridge_emil_henrik_kia
+    duration_sec: 12
+    format: 1080p24_av1_fullscreen
+    visual_prompt_en: "Dense greenish-yellow arsenic-wormwood poison smoke choking a narrow granite suspension bridge in driving sea rain: 21-year-old clerk Emil Klein wearing cracked brass spectacles and 20-year-old Henrik Linde holding a swinging storm lantern fall hard against the parapet as three 5-inch three-edged binding-silver crossbow bolts pierce their throats; suddenly charging up from the dark dock stairs through the toxic fog in a torn red-and-blue floral shirt comes 21-year-old scarred knight Kalvin, roaring wildly as his plain imperial greatsword deflects sparks from wrist-crossbows and bisects two matte-black raven-masked assassins in two ferocious heavy overhead strokes, gritty gothic maritime oil painting"
+    sfx_notes: 三枚毒烟弹落地呲嘶喷雾，腕弩机簧弹出与三棱箭透喉闷响，大剑铁脊震飞铁箭与两剑斩断黑衣刺客的金属骨裂声
+  - slot_id: veo_b2_03_vault3_acid_burn
+    trigger_ref: vault3_784_list_burned
+    duration_sec: 8
+    format: 1080p24_av1_fullscreen
+    visual_prompt_en: "Inside smoke-filled Stone Vault Three of Black Shark Fortress: Toby Klein pouring fuming aqua regia and whale oil over three leather-bound ledgers titled Appendix VII while Roland Wayne tears out the crisp parchment 784 Seventh Legion Write-off List and tucks it into a waterproof oilskin pouch; a small broken brass corner stamped R.V. drops unseen into smoldering grey ash by the molten iron vault door as fiery embers swirl overhead, dark forensic chiaroscuro oil painting"
+    sfx_notes: 玻璃酸液雷管蚀断门锁的呲啦气泡声，发烟王水混鲸油轰燃纸卷的烈焰呼啸，黄铜残印落地滚入灰烬的叮当声
+rewards_and_mutations:
+  ledger_cards_unlocked: []
+  ledger_card_refs: []
+  state_mutations:
+    calvin_silver_erosion_pct: 26
+    flags_planted:
+      - b2_03_wedding_chapel_collapsed
+      - old_shark_plunged_with_lorenzo
+      - vault3_fu_juan_qi_burned
+      - list_784_seventh_legion_recovered
+      - emil_henrik_kia_crossbow
+      - rv_seal_corner_left_behind

@@ -1,0 +1,291 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "volume_id": "vol01_grey_tower",
+  "total_cards": 18,
+  "cards": [
+    {
+      "card_id": "EV-V1-01",
+      "unlock_node": "S1-01",
+      "source_chapter": 1,
+      "title": "第十二军团草料与死马虚报账",
+      "category": "审计账簿",
+      "key_numbers": {
+        "warhorses_claimed_lost": 410,
+        "silver_marks_reimbursed": 3280,
+        "forage_stopped_days_prior": 7
+      },
+      "summary": "圣历 792 年《战时军费决算》课例：北境第十二军团上季核销阵亡挽马 410 匹折银 3,280 银马克，但采购单倒推显示战马阵亡前 7 天已停发燕麦黑豆精料。",
+      "forensic_conclusion": "要么死马学会吃风，要么战马名额早进了私账空饷。",
+      "flux_card_prompt_en": "19th-century parchment military logistics ledger with neat ink tables, red wax margin checkmarks, goose quill and brass calipers on dark oak desk, gothic realistic UI prop illustration"
+    },
+    {
+      "card_id": "EV-V1-02",
+      "unlock_node": "S1-01",
+      "source_chapter": 1,
+      "title": "老马修指甲缝火漆屑与白乳香样本",
+      "category": "尸检物证",
+      "key_numbers": {
+        "spice_price_silver_marks_per_ounce": 4,
+        "myrrh_to_frankincense_ratio": "3:1"
+      },
+      "summary": "慈悲堂二号男尸（老书办马修）锁骨下动脉被硬化利爪撕裂；食指带苦槠果铁胆墨茧，拇指缝嵌【北XII-790】三号秘库松香朱砂云母火漆，创口残余 4 银马克/盎司的高阶神职熏香没药与白乳香。",
+      "forensic_conclusion": "死者并非码头苦力，而是接触圣城三号秘库档案并遭高阶银蚀生物撕碎的书办。",
+      "flux_card_prompt_en": "Macro forensic evidence card showing cracked dark red cinnabar-mica wax seal shard with partial stamp, glass vial of amber myrrh resin, iron-gall ink stain on linen sample, gothic medical tray"
+    },
+    {
+      "card_id": "EV-V1-03",
+      "unlock_node": "S1-01",
+      "source_chapter": 3,
+      "title": "海伦娜·莱昂哈特的干桂花书签",
+      "category": "人物信物",
+      "key_numbers": {
+        "helena_age": 16
+      },
+      "summary": "亚瑟借出《北四邦军粮漕运旧例》时滑落的素白杭绸书签，透明树胶下压着两小簇金黄干秋桂花，背面小字叮嘱兄长批阅军书勿忘添衣、慎饮冰水。",
+      "forensic_conclusion": "十九岁的罗兰首次见到的十六岁莱昂贵女字迹，埋下第五卷政治联姻与第七卷留戒入庵的长线伏笔。",
+      "flux_card_prompt_en": "Ivory silk ribbon bookmark preserving two clusters of dried golden autumn osmanthus flowers under clear resin with fine handwritten script, resting on leather-bound military grain ledger"
+    },
+    {
+      "card_id": "EV-V1-04",
+      "unlock_node": "S1-02",
+      "source_chapter": 5,
+      "title": "玛尔塔 96 银马克变 8 银马克假公文",
+      "category": "伪造公文",
+      "key_numbers": {
+        "actual_24_month_pension_silver_marks": 96,
+        "monthly_rate_silver_marks": 4,
+        "months": 24,
+        "fake_settlement_silver_marks": 8,
+        "forged_student_id": "西翼叁-四十七"
+      },
+      "summary": "阵亡骑士劳伦斯·韦伯遗孀玛尔塔应领 24 个月 * 4 银马克 = 96 银马克（严格覆写旧摘要误记的 60 银马克），却被灰鹫信局用石膏混羊油砖粉倒模假蜡印削成 8 银马克废单，且外柜卢卡斯盗填罗兰学号“西翼叁-四十七”顶缸。",
+      "forensic_conclusion": "灰鹫信局与抚恤司外柜合谋吃死人血钱，并企图拉罗兰背黑锅。",
+      "flux_card_prompt_en": "Yellowed coarse hemp official rejection document with smudged cracked brick-red plaster-cast wax seal and forged clerk signature block, gothic courtroom evidence flat-lay"
+    },
+    {
+      "card_id": "EV-V1-05",
+      "unlock_node": "S1-03",
+      "source_chapter": 9,
+      "title": "《北XII-790》888 张领条与 6 枚假指印",
+      "category": "法医账证",
+      "key_numbers": {
+        "total_receipts": 888,
+        "knights_count": 37,
+        "months_per_knight": 24,
+        "red_thumbprints_count": 696,
+        "illiterate_households": 29,
+        "duplicate_dead_thumbs_used": 6
+      },
+      "summary": "跨四邦 37 户遗属连续 24 期的 888 张领款回执（37 * 24 = 888），竟全使用圣城苦槠果铁胆墨水与三街廉价蓖麻油红土印泥；29 户不识字遗属的 696 枚红印实由 6 枚完全相同的月牙疤指模轮流按盖。",
+      "forensic_conclusion": "四邦遗属从未收到过钱，所有回执均在圣城下城区同一间密室内批量伪造。",
+      "flux_card_prompt_en": "Magnifying brass horn lens over stacked parchment pay receipts showing six identical crescent-scarred red thumbprints soaked with yellow castor oil halo, gothic audit desk"
+    },
+    {
+      "card_id": "EV-V1-06",
+      "unlock_node": "S1-03",
+      "source_chapter": 9,
+      "title": "37 名封圣骑士 4,292 银马克分赃清单",
+      "category": "审计账簿",
+      "key_numbers": {
+        "knights_count": 37,
+        "per_knight_total_silver_marks": 116,
+        "total_embezzled_silver_marks": 4292,
+        "inner_vault_80pct_silver_marks": 3434,
+        "outer_split_20pct_silver_marks": 858
+      },
+      "summary": "37 名封圣骑士每人 24 个月 * 4 银马克 + 20 银马克丧葬银 = 116 银马克，合计 37 * 116 = 4,292 银马克。经通源钱庄贴现洗白后，80%（3,434 银马克）转入马丁内斯私人控制的【内字-IV-04】专户，20%（858 银马克）留外柜与灰鹫信局分润。",
+      "forensic_conclusion": "学徒在 11 月 20 日化浆销毁前签字平账正是这笔赃款的最后一道洗白程序。",
+      "flux_card_prompt_en": "Double-entry gothic parchment balance sheet showing 4292 silver marks split 3434 to inner vault IV-04 and 858 to outer clerks, charcoal ink calculations and brass weight scale"
+    },
+    {
+      "card_id": "EV-V1-07",
+      "unlock_node": "S1-04",
+      "source_chapter": 12,
+      "title": "北门税关底单：37 口铅棺 19,610 斤",
+      "category": "官方底单",
+      "key_numbers": {
+        "coffins_count": 37,
+        "gross_weight_jin": 24710,
+        "empty_wagons_tare_jin": 5100,
+        "net_coffins_weight_jin": 19610,
+        "avg_weight_per_coffin_jin": 530,
+        "extra_lead_mortar_per_coffin_jin": 180
+      },
+      "summary": "圣历 790 年 11 月 26 日夜北门地秤实录：6 辆重车毛重 24,710 斤减空车皮重 5,100 斤，37 口铅棺净重 19,610 斤（平均 530 斤/口，比正常尸体加铅棺多灌 180 斤缚银生铅砂浆），且 007 与 031 号过秤时内部传出撞击声导致游锤跳动三次。",
+      "forensic_conclusion": "37 名骑士在 11 月 26 日抵城时尚未咽气，系被缚银铅浆活封镇压。",
+      "flux_card_prompt_en": "Heavy bound customs weighbridge logbook stamped North Gate 790 with handwritten column summing 19610 jin across 37 lead coffins, ink smudge beside entry 007 and 031, gothic archive room"
+    },
+    {
+      "card_id": "EV-V1-08",
+      "unlock_node": "S1-04",
+      "source_chapter": 12,
+      "title": "亚瑟的双狮镀银怀表",
+      "category": "人物信物",
+      "key_numbers": {
+        "arthur_birthday_age": 19,
+        "stop_time_later_vol6": "11:17"
+      },
+      "summary": "莱昂公国世子亚瑟在雪夜青石拱桥解下赠予罗兰的十九岁生日精工怀表，银壳浮雕双狮徽记，内盖镌刻【愿白昼常伴吾友 · A.L.】。",
+      "forensic_conclusion": "第 1 卷用来精准卡算墓园守卫 22 分钟换岗空档；第 6 卷暴雨夜同窗决裂死斗时替罗兰挡偏致命剑锋。",
+      "flux_card_prompt_en": "Finely crafted silver-plated double-cover pocket watch engraved with heraldic twin lions and Latin-style inscription inside lid, fine silver chain resting on dark wet cobblestones in snow"
+    },
+    {
+      "card_id": "EV-V1-09",
+      "unlock_node": "S1-04",
+      "source_chapter": 14,
+      "title": "007 号九指马库斯与 031 号科林破棺痕",
+      "category": "现场勘查",
+      "key_numbers": {
+        "coffin_007_claw_marks": 9,
+        "coffin_031_bottom_hole_chi": 2
+      },
+      "summary": "深夜潜入白银圣徒墓园撬棺实证：007 号“九指马库斯”棺盖内侧布满九道疯狂抓挠血痕（契合 784 年早断右手大拇指）；031 号科林·瓦尔铅棺为空棺，两寸厚铅底被内部巨力及腐蚀体液融穿两尺大洞直通地下排水迷宫。",
+      "forensic_conclusion": "彻底粉碎右手双箕斗假指印谎言，并锁定地下三层有活体逃脱的灰骸科林。",
+      "flux_card_prompt_en": "Opened thick lead coffin interior lit by dim lantern showing nine desperate bloody fingernail gouges under lead lid beside half a broken bronze Seventh Legion pegasus badge"
+    },
+    {
+      "card_id": "EV-V1-10",
+      "unlock_node": "B1-02",
+      "source_chapter": 16,
+      "title": "六截断指药酒罐与 128 银马克暗票",
+      "category": "战利品铁证",
+      "key_numbers": {
+        "severed_thumbs_in_jar": 6,
+        "promissory_note_silver_marks": 128,
+        "monthly_total_split": 148,
+        "buck_cut": 12,
+        "lucas_cut": 8
+      },
+      "summary": "硝皮巷反杀歪鼻巴克五人后缴获的玻璃药酒罐与贴现暗票：罐内泡着六截带月牙刀疤的死乞丐右手断指；128 银马克见票即付暗票系每月 148 银马克赃款之八成（另 12 马克归巴克、8 马克归卢卡斯），定时投进修道院西后巷枯井由哑巴执事转入【内字-IV-04】。",
+      "forensic_conclusion": "一举打通从下城区白手套到审计司内字四号专户的完整洗钱铁链。",
+      "flux_card_prompt_en": "Dark amber glass apothecary jar containing preserved pale severed thumbs beside folded 128-silver-mark bearer promissory draft and blood-stained eight-pound cleaver on cobblestone"
+    },
+    {
+      "card_id": "EV-V1-11",
+      "unlock_node": "S1-05",
+      "source_chapter": 19,
+      "title": "小伊恩 146 铜便士与科林后颈 6 处抽髓孔",
+      "category": "尸检与账目",
+      "key_numbers": {
+        "ian_saved_copper_pence": 146,
+        "ian_saved_equivalent_marks": 12,
+        "ian_saved_remainder_copper": 2,
+        "colin_neck_needle_holes": 6
+      },
+      "summary": "十四岁守灯童小伊恩两年捡煤渣攒下 146 枚铜便士（12 银马克零 2 文）想租独轮车带哥哥返乡；暗渠灯光下显露九尺银鳞灰骸科林后颈有 6 处近期刺入的新鲜空心银针抽髓孔与没药气息。",
+      "forensic_conclusion": "科林并非单纯漏网逃犯，而是近三个月反复被暗中抽髓做活体实验的容器。",
+      "flux_card_prompt_en": "Rusted small tin box holding 146 worn copper coins beside medical sketch of silver-scaled spine showing six fresh hollow-needle puncture ports at cervical-thoracic junction"
+    },
+    {
+      "card_id": "EV-V1-12",
+      "unlock_node": "S1-06",
+      "source_chapter": 23,
+      "title": "《封圣排尸密约》与莱昂 30 万银马克回扣账",
+      "category": "绝密国策",
+      "key_numbers": {
+        "leon_annual_rebate_silver_marks": 300000,
+        "knights_3yr_budget_silver_marks": 111000,
+        "fifty_fifty_share_silver_marks": 55500,
+        "northern_annual_runaway_knights": 1200
+      },
+      "summary": "康拉德伯爵向亚瑟摊开圣历 280 年《白河/封圣排尸密约》原册第 14 页：北境每年 1,200 名晚期失控骑士秘运回圣城排入暗河省下 240 万收容黑洞，37 人三年原列收容银 111,000 银马克由教廷与诸侯五五分账（各 55,500），莱昂公国每年实收 30 万银马克防务协济回扣置办冬衣火铳。",
+      "forensic_conclusion": "排尸是教廷与九大选帝侯的共同体面；想破局绝不能碰这条共犯线，只能专打马丁内斯吃独食。",
+      "flux_card_prompt_en": "Red-velvet lined embassy safe revealing antique treaty page 14 stamped with twin-lion royal wax seal and column recording 300000 silver marks annual defense rebate"
+    },
+    {
+      "card_id": "EV-V1-13",
+      "unlock_node": "S1-06",
+      "source_chapter": 24,
+      "title": "科林胃袋金麦药饵与深海灰琥珀肆号货签",
+      "category": "跨卷物证",
+      "key_numbers": {
+        "silver_needle_holes_thoracic": 7,
+        "cargo_barrels": 12
+      },
+      "summary": "罗兰夜探待焚库施“隐鳞切”读取白瓷密室碎影，并从科林胃袋幽门起获未消化的半块【枢机院三号炼金室特供·金麦催银药饵】，颈枷锯齿卡着防水货签：【西南外海·黑帆自由港·美第奇银团·深海灰琥珀肆号催化原液·索伦内字-IV-04 专收】。",
+      "forensic_conclusion": "彻底坐实马丁内斯私截黑钱走私海外违禁原液炼制四阶圣血，将线头直刺第二卷黑帆自由港。",
+      "flux_card_prompt_en": "Waterproof oilcloth shipping tag stamped Medici Syndicate Black Sail Port Deep-Sea Ambergris No.4 beside half-digested golden wheat medicinal pellet on surgical steel tray"
+    },
+    {
+      "card_id": "EV-V1-14",
+      "unlock_node": "S1-07",
+      "source_chapter": 26,
+      "title": "“丧钟”双管猎铳 A.V.·Anno 695 与放血刺剑",
+      "category": "传承兵器",
+      "key_numbers": {
+        "barrel_length_inches": 22,
+        "silver_slugs_count": 24,
+        "stiletto_length_chi": 3,
+        "ancestor_execution_year": 695
+      },
+      "summary": "老巴德尔诀别夜传授的双管折管大口径猎铳“丧钟”（22 寸大马士革扭纹钢重管、24 发十字刻痕缚银独头弹）与三尺窄脊乌钢放血刺剑；胡桃木枪托暗格内壁刻半枚倒置天平纹与古拉丁文【A.V. · Anno 695】。",
+      "forensic_conclusion": "第六次火刑犯奥古斯都·维恩的百年遗物，也是指引第二卷寻找黑帆港“守钟人”的密钥。",
+      "flux_card_prompt_en": "Antique break-action double-barrel Damascus steel heavy hunting shotgun etched A.V. Anno 695 and inverted scale inside walnut stock compartment beside narrow three-foot dark-steel stiletto and silver-bound slugs"
+    },
+    {
+      "card_id": "EV-V1-15",
+      "unlock_node": "S1-08",
+      "source_chapter": 29,
+      "title": "枪托暗格手札：18 老兵与 114,000+48,200 铁证",
+      "category": "绝密手札",
+      "key_numbers": {
+        "imprisoned_veterans_count": 18,
+        "medici_bearer_drafts_count": 7,
+        "medici_laundered_silver_marks": 114000,
+        "northern_subsidy_embezzled_silver_marks": 48200,
+        "attic_gold_crowns_paid": 10,
+        "attic_gold_crowns_returned": 9
+      },
+      "summary": "头七夜开启“丧钟”枪托暗格起获 4 枚金王冠与半本《暗部排尸与实验分账手札》：记录旧麻风堂盐窖活体囚禁 18 名北境老兵（汉斯什长等）抽髓、灰鹫信局与协济私吞 48,200 银马克、以及马丁内斯私截南五邦岁贡经美第奇 7 张汇票洗钱 114,000 银马克的完整底号。",
+      "forensic_conclusion": "足够一左一右分别递刀给北境铁公爵特使与枢机院政敌格雷沙姆的双向绝杀铁证。",
+      "flux_card_prompt_en": "Waterproof oilskin mini-notebook tucked beside four old gold crown coins inside hollow walnut gunstock showing neat list of 18 imprisoned veterans and 7 Medici bearer draft serial numbers"
+    },
+    {
+      "card_id": "EV-V1-16",
+      "unlock_node": "S1-09",
+      "source_chapter": 32,
+      "title": "黑牢画押：244,200 银马克总黑账结清状",
+      "category": "结案档案",
+      "key_numbers": {
+        "northern_winter_pay_arrears": 82000,
+        "northern_subsidy_and_pensions": 48200,
+        "south_medici_laundered": 114000,
+        "total_black_ledger_silver_marks": 244200,
+        "ssot_macro_annual_deficit_silver_marks": 3000000
+      },
+      "summary": "宗教裁判所黑牢甲字一号死牢画押交接的《私印交割与暗账合拢结清状》：核实 82,000 + 48,200 + 114,000 = 244,200 银马克三笔总黑账全部合拢（注：大纲旧稿马丁内斯台词提及每年差一百万银马克，SSOT 宏观北境暗部与国库净赤字定稿锁死为 3,000,000 银马克）。",
+      "forensic_conclusion": "马丁内斯倒台而【内字-IV-04】改名【内字-V-01】照旧运转，罗兰以十九岁之身彻底看清帝国算盘。",
+      "flux_card_prompt_en": "Heavy bronze seal box beside dark damp parchment settlement sheet totaling 244200 silver marks signed in black ink through rusted dungeon iron bars by candlelight"
+    },
+    {
+      "card_id": "EV-V1-17",
+      "unlock_node": "S1-10",
+      "source_chapter": 33,
+      "title": "熟铁拐箍与小伊恩黄铜旧哨",
+      "category": "跨卷信物",
+      "key_numbers": {
+        "whistle_signal_pattern": "两短一长"
+      },
+      "summary": "慈悲堂灰烬中唯一留存的老巴德尔梣木拐杖熟铁防滑圆箍（罗兰十五岁亲手包铁），以及加尔文赴北境寒鸦关前擦亮交还、穿三股熟牛筋黑绳的小伊恩第十二军团两短一长黄铜旧哨。",
+      "forensic_conclusion": "承载养父之命与孤儿之血的贴身信物，随罗兰直赴黑帆港与北境十年征途。",
+      "flux_card_prompt_en": "Heat-blackened wrought-iron prosthetic cane ferrule resting beside a polished worn brass military scout whistle strung on braided dark sinew cord over grey linen cloth"
+    },
+    {
+      "card_id": "EV-V1-18",
+      "unlock_node": "S1-10",
+      "source_chapter": 36,
+      "title": "黑帆暗礁海图与樟木箱 8 金王冠+32 银马克盘存",
+      "category": "跨卷盘存",
+      "key_numbers": {
+        "chest_gold_crowns": 8,
+        "chest_silver_marks": 32,
+        "total_equivalent_silver_marks": 192,
+        "target_recovery_silver_marks": 114000,
+        "target_recovery_silver_jin": 2000
+      },
+      "summary": "唐纳德月台送别的《黑帆自由港航道暗礁图》（红墨水标定钟楼街“守钟人”铺位）及《多情修女克拉拉·续集》（书脊暗藏第七军团海岸接头口令）；生铅暗格樟木箱内严密盘存 8 枚金王冠（160 银马克）+ 32 枚银马克 = 192 银马克（已留 1 枚金王冠于钟楼石阶谢唐纳德）。",
+      "forensic_conclusion": "第一卷三级账目 100% 闭合，罗兰与托比携全套装备驶过百尺石拱大桥，直通第二卷《黑帆新娘》。",
+      "flux_card_prompt_en": "Lead-lined camphorwood travel chest interior showing rolled nautical reef chart of Black Sail Port with red ink markings, leather pouch of 8 gold crowns and 32 silver marks, and concealed shotgun case"
+    }
+  ]
+}

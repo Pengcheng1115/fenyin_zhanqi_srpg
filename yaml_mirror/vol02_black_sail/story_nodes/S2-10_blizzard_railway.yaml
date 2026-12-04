@@ -1,0 +1,298 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S2-10
+node_type: story_node
+title: 风雪铁道线
+source_chapters:
+  - 76
+timeline: 圣历794年11月5日子夜 — 11月6日卯时初刻
+location: 勃兰登堡高原北疆风雪铁道 · 零九号运煤专列三号车厢
+est_play_minutes: 4.6
+next_node_id: vol03_prelude
+stage_assets:
+  backgrounds:
+    - bg_plateau_blizzard_steam_plow
+    - bg_coal_boxcar_lantern_workbench
+    - bg_frozen_river_bridge_blizzard
+  bgm_cue: bgm_iron_track_through_blizzard_finale
+  lighting_palette: glacier_slate_white_and_brass_spark
+veo_slots:
+  - slot_id: VEO-S2-10-01
+    trigger_at_line: 22
+    duration_sec: 12
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Twin-boiler steam locomotive fitted with heavy iron wedge snowplow smashing through roaring minus-eighteen-degree Brandenburg plateau whiteout at night, black coal smoke whipping backward beside frozen optical semaphore tower covered in thick icicles over gorge bridge, dark cinematic 24fps, zero dialogue
+    sfx_notes: 双锅炉破雪犁劈开积雪的咆哮声，冷铁桥冰碴崩裂脆响，每小时六十里狂风啸鸣
+  - slot_id: VEO-S2-10-02
+    trigger_at_line: 40
+    duration_sec: 14
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: "Extreme close-up under dim oil lamp inside frost-rimmed freight car: scarred hand holding an open twin-lion pocket watch reading 4:15 AM, slipping folded parchment map under bandage over three-inch crescent rib scar, sliding two heavy brass cross-slotted silver slugs into double-barrel shotgun engraved A.V. Anno 695 and snapping breech shut with crisp spark as blizzard snow lashes iron shutters, 24fps finale, zero dialogue"
+    sfx_notes: 双狮怀表表盖脆响，两发重型缚银独头弹入膛推平，丧钟钢质折管咬合咔哒，破雪汽笛撕裂风雪长鸣
+ledger_card_refs:
+  - EV-V2-15
+  - EV-V2-16
+state_mutations:
+  flags_set:
+    - volume_02_black_sail_completed
+    - coal_train_overtook_prison_train
+    - death_bell_cold_weather_tuned
+    - destination_grey_crow_fort_locked
+  inventory_add:
+    - death_bell_loaded_2x_cross_silver_slugs
+    - warmed_acid_detonator_sleeves_x3
+  inventory_consume: []
+  notes: 第二卷《黑帆新娘》全卷终章完结，全员全械就位直指第三卷断剑峡谷劫车破笼
+dialogue_lines:
+  - line_no: 1
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 圣历七九四年十一月五日子夜十一点二十分，勃兰登堡高原北疆骤降零下十八度狂暴风雪
+    sfx: blizzard_snowplow_roar
+    text: 子夜风雪扑上勃兰登堡高原，零下十八度的冰风裹着雪粒，被双锅炉铁犁狠狠撞碎。
+  - line_no: 2
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: soot_focused
+    stage_cue: 冻得通红的手指在油灯下收起细油石，最后测了一遍丧钟十五度鹤嘴撞针出针量
+    sfx: gunsmith_pin_click
+    text: 出针一点二厘，配双股发条大锤。哪怕夜里跌到零下三十度，黄铜底火也绝不哑火。
+  - line_no: 3
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 伸手试了试三只酸液雷管外面裹着的新鲜松节油生石灰保暖布套温度
+    text: 硫酸管套维持在二十五度恒温，进冷水也能十息准爆。这手低温改件值五十银马克。
+  - line_no: 4
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: exhausted_proud
+    stage_cue: 十九岁学徒哈出白雾搓热冻僵的双掌，抬眼瞄向罗兰揣着最后一张金票的内袋
+    text: 可别空头支票挂账。干完这票要是能囫囵下来，我要在北边搭三座水力落锤锻床。
+  - line_no: 5
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: warm_restrained
+    stage_cue: 拍响贴身布囊里仅余的那张五百银马克金票与两枚金王冠
+    text: 余下的五百五十四马克全给你建兵工厂。等安稳了，先批量冲五千发一寸铜壳弹。
+  - line_no: 6
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 角落六道铁箍大橡木桶上传来六枚黄铜转轮轻轻卡合的声响，桶心剑胚轻颤
+    sfx: brass_combination_dial
+    text: 箱角落里，唐纳德坐在酒桶顶上，粗指慢条斯理拨响了第三道铁箍上的六圈黄铜密码轮。
+  - line_no: 7
+    speaker_id: donald_hawke
+    speaker_name: 唐纳德·霍克
+    portrait_variant: solemn_veteran
+    stage_cue: 密码对准最后一位，桶壁传出一声被橡木捂住十年的厚重嗡鸣
+    text: 听见没，老伙计在里面闷了整十年。明天它出鞘的时候，专砍圣殿骑士那种铁罐头。
+  - line_no: 8
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: tactical_brief
+    stage_cue: 摊开两张粗草图比对蒸汽时速：运煤零九号切过东线石灰岩陡坡支线，已完成反超
+    ui_event: "show_card:EV-V2-15"
+    text: 看路线。两小时前我们已从东侧矿务陡坡抄近道，把那列四百二十吨铁犀牛甩在了后头。
+  - line_no: 9
+    speaker_id: donald_hawke
+    speaker_name: 唐纳德·霍克
+    portrait_variant: evaluating_grim
+    stage_cue: 凑近风灯眯眼核对Y字形铁道交汇点与前方三百里处标出的高危死地
+    text: 前面就是断剑峡谷，索伦以北三百二十里、距叹息壁垒整整三百里地的荒崖绝口。
+  - line_no: 10
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 炭笔重重钉住寒鸦峡单轨铁桥北侧两百步外的岩石死角
+    text: 寒鸦峡桥面结冰之后，四百二十吨铁疙瘩进弯道想刹都刹不住。明晚六点准时引爆头墩。
+  - line_no: 11
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 凌晨两点零九号货车隆隆碾过封冻的冷水河铁桥，桥头光学信号塔挂满三尺冰凌
+    sfx: ice_bridge_rumble
+    text: 列车碾过封冻的冷水河铁桥。值守信号塔的铜镜臂冻成一团白冰，整个北线再无驿报可通。
+  - line_no: 12
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: anxious_stubborn
+    stage_cue: 抱紧双膝蹲近烧得发暗的铁炉，问出天亮前后最实在的一个去路
+    text: 哥，救出加尔文爵爷以后，咱们去哪歇脚？回白鸥港海运线早被通缉封死了。
+  - line_no: 13
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: tactical_brief
+    stage_cue: 炭笔沿着冰原线继续向北延伸三百里，在叹息壁垒第七号边防棱堡旁画圈
+    text: 往北再跑三百里，进叹息壁垒第七号塞堡——灰鸦堡。
+  - line_no: 14
+    speaker_id: donald_hawke
+    speaker_name: 唐纳德·霍克
+    portrait_variant: solemn_veteran
+    stage_cue: 胖学长眉心微挑，接过话头说出那座帝国最烂军堡的实底
+    ui_event: "show_card:EV-V2-16"
+    text: 灰鸦堡？全帝国发配重刑犯、逃税流民和老残废的垃圾堆，编额两千实驻不到八百人。
+  - line_no: 15
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 将灰鸦堡的暗煤矿、粗硝盐池与教廷十五年未补粮饷的账本条目一一列齐
+    text: 守将是十五年没发过整饷的老卒独眼亨利，城里还靠私煤和硝池养着四百个战争孤儿。
+  - line_no: 16
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: soot_focused
+    stage_cue: 听见有现成煤矿和土硝池，学徒眼睛骤然亮起算起火药配方
+    text: 有煤、有粗硝，只要弄来硫磺和废铜锅，我就能在灰鸦堡原地架线造定装纸壳弹！
+  - line_no: 17
+    speaker_id: donald_hawke
+    speaker_name: 唐纳德·霍克
+    portrait_variant: bitter_veteran
+    stage_cue: 按住腰脊那截缠布老伤，嘴角微绷出一口老兵式的嘲讽
+    text: 正巧，第七军团残部在北境黑林子里还有几个老瞎子啃树皮。够给老家伙们发两发冷枪。
+  - line_no: 18
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: grim_resolved
+    stage_cue: 收拾起桌上的草图折进油纸封套，顺手替两人掖紧领口挡雪风
+    text: 教廷用银矿、圣血和欠饷喂肥自己，我们就拿废渣、黑火药和纸壳弹去那儿筑一张新桌子。
+  - line_no: 19
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 十一月六日凌晨四点十五分，车外大雪渐白，距下午四点半抵近寒鸦峡已不到半日
+    sfx: storm_wind_cabin_creak
+    text: 十一月六日卯时初刻。暴风雪白得不见天地边界，铁轮撞击声沉入漫漫白夜之中。
+  - line_no: 20
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_farewell
+    stage_cue: 罗兰拇指弹开双狮金怀表，内盖铭文“愿白昼常伴吾友·A.L.”在风灯下微亮
+    sfx: pocket_watch_snap
+    text: 四点十五分。距明晚六点伏击整整还有十三个时辰差一刻。
+  - line_no: 21
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 罗兰解开灰呢制服扣子，将那半卷油纸紧包的《大陆暗河总图》重新贴肉塞进右肋三寸弯月疤痕之下
+    text: 他解开衣襟，把半卷暗河主图死死贴进右肋伤疤；黑帆港的刀光与恩怨全合在了这道疤底。
+  - line_no: 22
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: quiet_thought
+    stage_cue: 右手缓步摸遍内袋六样信物：铁拐包头、小铜哨、双铜名牌、五百金票、未拆姜糖与怀表
+    text: 巴尔德的铁拐头、小伊恩铜哨、两块铭牌、埃米尔姜糖和五百金票……全都在这儿，一个没丢。
+  - line_no: 23
+    speaker_id: donald_hawke
+    speaker_name: 唐纳德·霍克
+    portrait_variant: solemn_veteran
+    stage_cue: 胖老汉抱紧面前漆黑橡木桶抬眼看去，只见青年右瞳在煤尘风灯下静如两枚铸成冷铁的铜钱
+    text: 巴德尔老弟，再眯两刻钟吧。下午拆箱子拌胶的时候，手稳比什么都金贵。
+  - line_no: 24
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 接过托比刚烫热的枪油布，抹净“丧钟”机匣上那行“A.V. · Anno 695”古篆刻痕
+    text: 睡不着，先把吃饭的家伙喂饱再说。
+  - line_no: 25
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 双拇指同时压开扳机护圈棘轮卡笋，九斤半双管猎枪在煤灰里顺滑地折成九十度直角
+    sfx: shotgun_break_open
+    text: 双联棘轮顺滑弹开。九斤半的古董双管折开一道寒光，暴露出两个黑洞洞的钢膛。
+  - line_no: 26
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_resolved
+    stage_cue: 自海豹皮弹带抽出两发黑漆底端、弹尖刻着十字血槽的一两二钱缚银重型独头弹
+    text: 一发留给铁犀牛驾驶室的司炉阀，一发留给押车的三阶大审讯官胸口正心。
+  - line_no: 27
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 两枚沉重黄铜纸壳弹依次推进冷膛，罗兰抬腕干脆利落一甩，合拢钢质枪身发出清脆“咔哒”声
+    sfx: shotgun_lock_clack
+    text: 两发血槽缚银独头弹稳稳压平推入，腕力一抖合拢折管——“咔哒”一声，咬死待击。
+  - line_no: 28
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: determined_apprentice
+    stage_cue: 十九岁学徒也摸出那把小工兵锤压紧帽檐，靠着硝化胶木箱静待下一道站牌
+    text: 百步以内破甲，五息之内炸桥。加尔文爵爷要是还没断气，咱们就带他一起去灰鸦堡。
+  - line_no: 29
+    speaker_id: donald_hawke
+    speaker_name: 唐纳德·霍克
+    portrait_variant: oath_cold
+    stage_cue: 老兵把那张带血七八四年羊皮书贴胸藏妥，手掌拍了拍沉甸甸的橡木箍桶
+    text: 断气了，老子也得劈开那四百二十吨铁皮匣子，把老将军儿子的全尸抱回雪地里。
+  - line_no: 30
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: grim_resolved
+    stage_cue: 扣合制服领口最后一颗黄铜风纪扣，坐回硝化炸药箱顶端平视前窗暴风雪
+    text: 索伦、黑帆港，每一张吃人的旧账单都在往北汇。该上去帮那帮大人物清清盘了。
+  - line_no: 31
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 天色在雪雾里转作冷铅青色，零九号运煤机车拉响长达十息的重音汽笛压过风暴
+    sfx: locomotive_horn_epic_blizzard
+    text: 长鸣的蒸汽汽笛划破茫茫白雪。黑色运煤列车贴着断壁峭崖向北急奔，离断剑峡谷不足百里。
+  - line_no: 32
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 南洋沉海的黑火药灰烬彻底散在风后，北方叹息壁垒的雪线在前方缓缓摊开
+    text: 前方三百里处，另一道滚滚黑烟正押着锁髓铁笼缓慢爬行。两列火车将在断剑峡谷口相逢。
+  - line_no: 33
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 收好枪身靠着震颤车壁闭目养神，呼吸调至与怀表秒针完全同频的一息一次
+    text: 三点半到崖顶，四点半埋雷，六点准时收网。加尔文，别睡死了，债马上到账。
+  - line_no: 34
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 镜头拉高俯瞰无边冰原：一条笔直黑铁轨如墨线划开雪白荒原，单列黑煤车如铁钉直刺极北
+    sfx: blizzard_fade_to_black
+    text: 第二卷《黑帆新娘》终。黑风、白雪与装满铁刺的账单，将在下一站断剑峡谷清算本息。
+  - line_no: 35
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 系统卷末结算提示：第三卷序章【断剑峡谷】及战场【铁犀牛截击战】待接入
+    text: 南方的火海彻底留在身后。铁犀牛专列将在寒鸦峡单轨桥前减速——下一卷，破笼讨债。
+  - line_no: 36
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: quiet_thought
+    stage_cue: 黑暗摇晃车厢里，年轻前税官把双狮怀表最后一次放回贴心旧口袋
+    text: 愿白昼常伴吾友。亚瑟，等我先在北境把第一枚铁钉撬下来。
+  - line_no: 37
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: practical_pack
+    stage_cue: 学徒熄灭油灯免得火苗摇晃震颤玻璃管，蜷进旧毛毯稳住弹药包
+    text: 油灯熄了。我靠着雷管箱再眯一小时，到峡谷前哨站叫醒我。
+  - line_no: 38
+    speaker_id: donald_hawke
+    speaker_name: 唐纳德·霍克
+    portrait_variant: rumble_calm
+    stage_cue: 大酒桶发出最后一声闷响落定，胖老兵翻开半块咸猪肉干慢慢啃咬
+    text: 都歇着。天亮以后，连风雪都要尝尝咱们手里这几杆老家伙的火气。
+  - line_no: 39
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 车窗外大雪无声覆盖冰原铁道，煤烟沿着白皑皑冷杉枝梢消散向天际尽头
+    text: 暴风雪吞没了机车尾灯。只有两根铁轨笔直伸向北方，像两道永远合不拢的铁算盘梁。
+  - line_no: 40
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 画面渐暗，仅余“丧钟”闭锁“咔哒”声与远处死囚列车沉重铁轮声隐隐重叠
+    sfx: train_heartbeat_segue
+    text: 第二卷《黑帆新娘》全卷终。全员状态锁定：五百五十四银马克、一百二十斤硝化炸药，北上。

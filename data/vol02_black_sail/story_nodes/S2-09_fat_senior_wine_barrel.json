@@ -1,0 +1,389 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S2-09",
+  "node_type": "story_node",
+  "title": "胖学长的大酒桶",
+  "source_chapters": [74, 75],
+  "timeline": "圣历794年11月3日申时 — 11月4日亥时",
+  "location": "灰岩矿区编组站 / 北上零九号运煤专列三号闷罐 / 白桦林水塔小站",
+  "est_play_minutes": 4.7,
+  "next_node_id": "S2-10",
+  "stage_assets": {
+    "backgrounds": [
+      "bg_limestone_freight_yard_dusk",
+      "bg_coal_boxcar_03_interior",
+      "bg_birch_water_tower_halt_night"
+    ],
+    "bgm_cue": "bgm_coal_train_rhythm_and_wine_cask",
+    "lighting_palette": "soot_lantern_amber_and_winter_iron_blue"
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S2-09-01",
+      "trigger_at_line": 7,
+      "duration_sec": 11,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Cold dusk stone railway freight siding, nervous mining officer holding up a small glass vial of pale yellow nitroglycerin oil inches from an open flame kerosene lantern held by a startled Inquisition railway inspector, heavy nailed wooden explosives crates inside dark coal boxcar behind him, grim wintry oil painting realism, 24fps, zero dialogue",
+      "sfx_notes": "蒸汽机车汽缸白气嘶鸣，铁钩滑轨咔嚓声，玻璃样品管差点磕碰提灯罩的惊呼与退步声"
+    },
+    {
+      "slot_id": "VEO-S2-09-02",
+      "trigger_at_line": 31,
+      "duration_sec": 13,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Snowy lantern-lit coal boxcar interior swaying through dark northern birch forest night, massive two-hundred-seventy-pound bearded veteran in grease-stained sheepskin rolling a five-chi six-iron-hoop oak wine barrel upright, golden kerosene light revealing a half-chiseled winged pegasus and broken sword legion emblem under the bottom wood stave beside a ten-year-old bloodstained parchment, 24fps realism, zero dialogue",
+      "sfx_notes": "铁轨接缝单调的哐当撞击声，数百斤橡木大酒桶砸落木地板闷响，羊皮血书翻折微声"
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V2-16"
+  ],
+  "state_mutations": {
+    "flags_set": [
+      "coal_train_09_checkpoint_bluffed",
+      "ambush_set_cold_crow_gorge_bridge",
+      "donald_hawke_joined_party",
+      "claudius_784_bloodletter_revealed"
+    ],
+    "inventory_add": [
+      "heavy_brass_ap_cartridges_x200",
+      "donald_oak_wine_barrel_heavy_sword",
+      "claudius_784_blood_parchment"
+    ],
+    "inventory_consume": [
+      "double_base_powder_and_200_ap_slugs"
+    ],
+    "notes": "200 发重型黄铜破甲全弹压制完成；270 斤胖学长唐纳德·霍克带着第七北伐军团旧剑与 784 血书上车"
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "十一月三日下午三点半，灰岩矿区编组站黑烟滚滚，零九号运煤专列三号闷罐正挂钩编组",
+      "sfx": "steam_locomotive_coupling",
+      "text": "三点半刚过，矿区铁皮闷罐车挂钩落锁。提着马灯的审判庭铁道稽查官直奔三号车门。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "inquisition_rail_inspector",
+      "speaker_name": "铁道稽查官",
+      "portrait_variant": "suspicious_official",
+      "stage_cue": "铁道哨举起烧得滚烫的明火煤油提灯往铅封箱缝里凑，手伸向撬棍",
+      "text": "零九号只报备了煤矸石，这十二口铅封木箱拉的什么？撬开一箱当场验货！"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "feigned_panic",
+      "stage_cue": "矿务局六品押爆官浑身猛抖，举起一根装满淡黄油脂的玻璃样品管凑到明火提灯三寸外",
+      "text": "长官千万别磕！全是一百二十斤冬季采冰用的硝化火油胶，见着明火整座站台一起飞天！"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "inquisition_rail_inspector",
+      "speaker_name": "铁道稽查官",
+      "portrait_variant": "startled_retreat",
+      "stage_cue": "稽查官猛听见硝化火油胶的名头，提灯哆嗦着倒退五大步一屁股坐进煤渣堆",
+      "text": "快把那玩意收回去！六品文书核过号了……赶紧关门滚蛋，别在这停着碍事！"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "罗兰面不改色插死车门铁栓，车轮喷出白雾轰然碾出灰岩编组站",
+      "sfx": "train_wheels_chug_north",
+      "text": "铁栓咬死，零九号运煤专列冲入索伦以北漫漫铅灰色冬云。从此往北，再无退路。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "soot_focused",
+      "stage_cue": "昏黄蜡烛下，十九岁学徒在颠簸煤尘里扳动便携杠杆压力机压装铜壳弹",
+      "sfx": "bullet_press_lever_clack",
+      "text": "罗兰哥，双基药量校准完了。明早天亮前能把这二百发一寸重型黄铜破甲全弹全压出来。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "解开灰呢制服重缠右肋三寸弯月粉红疤，手指碰了碰那处不再渗血的旧伤",
+      "text": "一刺换一枪，一顿早饭换三秒停顿，跟那个白鸦女人两清了。把半卷暗河图拿过来垫灯。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "罗兰用炭笔在半卷《大陆暗河总图》背面标出铁道坡度与高架单轨铁桥位置",
+      "text": "炭笔在草图北段狠狠画下一道死叉：索伦以北三百二十里，寒鸦峡单轨铁桥。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "tactical_brief",
+      "stage_cue": "手指沿二十五千分比爬坡折线点定断剑峡谷八十丈铁桥桥墩",
+      "text": "桥长八十丈，入峡是大弯道急上坡，铁犀牛到这必须减速。我们比它早到足足一个半时辰。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "alert_tense",
+      "stage_cue": "少年抹去脸颊煤灰，低头看清了那四百二十吨列车必停的地形死穴",
+      "text": "一个半时辰……足够咱们拆开火药罐把十二处主梁和铁轨接头全塞满硝化油胶了！"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "次日十一月四日深夜十点三刻，专列在索伦西北四十里白桦林水塔小站加水减速",
+      "sfx": "train_brake_squeal_snow",
+      "text": "次日亥时二刻，白桦林水塔小站雪花纷飞。列车放慢加水，昏暗站台突然响起走调小曲。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "greasy_grin",
+      "stage_cue": "二百七十斤胖汉裹着油渍破羊皮袄，单臂抱起五尺高六道铁箍大橡木酒桶踏进车门",
+      "sfx": "heavy_barrel_thud",
+      "text": "哎哟慢点儿！小师弟，这车煤味儿冲得慌，捎带个去北边送嫁妆的酒鬼顺便么？"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "丧钟短管不知何时已悄然贴上胖学长软肋，右瞳金环却猛地缩紧桶重",
+      "text": "桶壁厚半寸，实心沉得少说有一百八十斤。唐纳德学长，你带了一桶什么酒上火车？"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "jovial_bluff",
+      "stage_cue": "胖学长拍掉络腮胡上冰渣，反手拉合铁皮滑门挡住北风",
+      "text": "废话，当然是给死在路上的穷亲戚冲棺材板的烈麦酒！别拿那截烧火棍顶我肥膘。"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "surprised_alert",
+      "stage_cue": "托比把热茶碗往炉盖旁边让了让，打量着这个几乎挤满半节车厢的胖汉",
+      "text": "哥，这位就是信鸽……信鸦送完加尔文死讯的那位唐纳德先生？怎么亲自跟上来了？"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "greasy_grin",
+      "stage_cue": "一屁股坐垮一捆松木板，竖起一只油腻大拇指笑得满脸横肉颤动",
+      "text": "索伦黑街盘口开了一赔八！赌半年内绝没人敢去劫铁犀牛死囚专列！"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "jovial_bluff",
+      "stage_cue": "朝地上吐出一口带黑烟的陈年口水，扯开领口露出里头那件褪色旧羊皮背心",
+      "text": "胖爷我把攒了十年的棺材本全压了这手冷门，不跟着亲眼见血，万一庄家跑路找谁算账？"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "罗兰并未接笑话，挑起风灯往下挪了挪，照向胖学长脚边那只沉得离谱的大橡木桶底箍",
+      "ui_event": "show_card:EV-V2-16",
+      "text": "装满烈酒不会在挪桶时只向一侧偏心磕响。把桶底翻过来，我只看那块旧凿痕。"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "风灯昏黄火苗舔过橡木桶底铁箍边缘：刻意凿花毁掉的一半旧徽记露出残翅与断剑",
+      "text": "风灯照清桶底那片被利斧铲花过半的漆印：一双带翅天马，压着半截斜折战剑。"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "grave_respect",
+      "stage_cue": "罗兰瞳孔微微一敛，认出了黑帆港卷宗与小伊恩军牌外另一串最冷门的北境军徽",
+      "text": "天马折剑……圣历七八四年葬在白河谷风雪里的，帝国第七北伐军团。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "solemn_veteran",
+      "stage_cue": "肥胖大汉脸上那副油滑账房赌徒笑意瞬间干干净净褪去，腰背崩出一道沉稳铁影",
+      "text": "眼神真毒。算了，装了半辈子卖笑的醉鬼，到北边也没必要再捂着那点腐肉。"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "solemn_veteran",
+      "stage_cue": "自破羊皮内衬最贴心口处抽出一张折了十几层的血污陈年羊皮纸，摊在木板箱上",
+      "text": "先看这个。十年前老克劳狄乌斯伯爵在断粮夜前写的，六天前瞎眼老摩西才敢塞给我。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "发黑褐红血渍穿透圣历七八四年十二月十六日落款：老伯爵带着八百轻骑冲阵破围救人",
+      "text": "羊皮上密密麻麻尽是军法血印：当年老伯爵带八百轻骑违令冲阵，实为死捞第七军团前锋。"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "bitter_veteran",
+      "stage_cue": "老汉粗壮手指敲击末尾“净魂圣酒”四个黑字，声线低沉得压过铁轮摩擦声",
+      "text": "伯爵全家被瓦尔德马诱进黑松营毒杀，尸体还要再扣一口叛逃通敌的铁锅。这口锅背了整十年。"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "shocked_quiet",
+      "stage_cue": "十九岁学徒停下手里铜压杆，怔怔看着桶边那位胖大叔骤然拉平的肩线",
+      "text": "那……那唐纳德大叔你当年在第七军团前锋营里，也是被那场红麦催银毒水放倒的？"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "scarred_memory",
+      "stage_cue": "掀开后腰破烂棉衣一角：三枚黑铁镇骨钢钉沿脊椎旧伤深陷在肥厚脂肪层下",
+      "text": "那年老子十九岁，第三小队军士长。后腰被斩断打入三根锁银钉，硬从死人堆啃雪爬回来。"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "remorse_heavy",
+      "stage_cue": "胖老汉粗喘着垂下双手，指节捏碎半块冰硬麦饼",
+      "text": "我恨了克劳狄乌斯这个姓整整十年，连我爹理查德当年一起送命的账全算在他头上了。"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "指尖停在油桶第三道铁箍暗藏的六圈黄铜转环密码锁上",
+      "text": "所以大酒桶里根本没有一滴麦酒。桶芯里封着的，是你十年前拆开藏起来的那口战剑和甲。"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "solemn_veteran",
+      "stage_cue": "老兵裂嘴露出冷硬沉稳的一笑，顺手拍响橡木厚壁里金属颤动的嗡鸣",
+      "text": "桶里是一把七八四年宽刃旧战剑和半副护心重铠。那年死鬼的力气还留着一多半。"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "oath_cold",
+      "stage_cue": "盯着小炉火光里的黑煤渣，字字砸得比车轴铁撞声还要沉",
+      "text": "六天前拿到血书那天起，账目变了。我欠老将军八百轻骑一口公道，总得还给它小儿子。"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "evaluating",
+      "stage_cue": "把铁炉上煨热的铜壶提下来，倒出两只满扑扑的热加料朗姆酒铁杯，推过去一杯",
+      "sfx": "hot_rum_pour_tin_mug",
+      "text": "一赔八的盘口我接了。喝一口热朗姆酒暖腰，明天黑匣子炸开之后，这封血书你自己去递。"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "solemn_veteran",
+      "stage_cue": "接过滚烫锡铁杯一口闷掉大半，胡须滴下酒液与冰渣",
+      "text": "够烈！放心，加尔文那臭小子要是敢在冰天雪地里死在牢车上，老子亲手劈死他再埋。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "hopeful_tired",
+      "stage_cue": "少年递过半块炭火烤焦的黑面包给胖大汉，小声算起明晚三人分工",
+      "text": "唐纳德大叔上车后，外围牵制重弩手和砍铁链的人手总算不发虚了。"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "jovial_bluff",
+      "stage_cue": "接过面包三口吞尽，靠着自己二百多斤酒桶盘腿喘气",
+      "text": "那四挺蒸汽连弩留给我劈碎，那些黑甲刽子手也别想挨近牢笼门三步。你只管爆铁桥！"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "重新展开炭笔铁道路线，指点明天正午后如何切入东侧石灰岩矿道支线超越死囚重列",
+      "text": "明天午前我们拐东侧窄轨石灰岩岔道先走。重装甲专列吃重走外大弯，正午后就被我们甩开。"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "solemn_veteran",
+      "stage_cue": "伸出粗壮掌心抵住半卷地图上的断剑峡谷标注，眼睛微眯",
+      "text": "寒鸦峡石崖风雪大得像刀子。但只要把那座八十丈铁桥头墩炸断，瓦尔德马的人也得下来走路。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "黑夜风雪裹着零九号货车喘息着爬升高原第一道坡道，三人各自在箱缝间合衣歇息",
+      "sfx": "blizzard_train_climb",
+      "text": "小站水塔甩在茫茫夜雪之后。十二罐硝化炸药、二百发重弹与一只大酒桶一起爬上北境高原。"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "quiet_thought",
+      "stage_cue": "贴着冷铁壁掏出小半张那页被揉软的旧姜糖锡纸，放在掌心看了两眼又揣回",
+      "text": "加尔文……但愿你那三十八成的铁骨头，能硬扛着这股寒风撑到明天黄昏六点。"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "rumble_calm",
+      "stage_cue": "胖学长翻身压住打滚的小酒桶，发出雷声般闷哼闭目养神",
+      "text": "睡吧小老弟，省着点精神。明晚在断剑峡谷砍碎锁链的时候，有的是力气要耗。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "蒸汽机头撞碎白桦林外第一道厚雪墙，向着黎明前真正的暴风雪铁道疾驰而去",
+      "sfx": "locomotive_whistle_blizzard",
+      "text": "零九号车头劈开初雪，沿着帝国最荒寒的铁道线直扑北方暴风雪深处。"
+    }
+  ]
+}

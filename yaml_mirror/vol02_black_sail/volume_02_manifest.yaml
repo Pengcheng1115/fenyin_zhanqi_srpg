@@ -1,0 +1,266 @@
+schema_version: fenyin-srpg-v1.0
+volume_id: vol02_black_sail
+volume_no: 2
+title: 第二卷：黑帆新娘
+subtitle: 三岛铁索下的水路博弈与黑帆圣婚屠局
+timeline: 圣历 793 年 6 月 — 794 年 11 月
+chapters_covered:
+  - 37
+  - 76
+estimated_total_minutes: 185
+pacing_rules:
+  max_consecutive_story_nodes: 3
+  require_tactical_or_workshop_break: true
+  note: 除开局S2-01至S2-02双剧情起手、中期S2-05至S2-06潜战前夜、以及卷末S2-08至S2-10北上铁路收束（恰好连续3节）外，始终维持剧战与工坊穿插节奏。
+path_sequence:
+  - S2-01
+  - S2-02
+  - B2-01
+  - S2-03
+  - W2-01
+  - S2-04
+  - B2-02
+  - W2-02
+  - S2-05
+  - S2-06
+  - B2-03
+  - B2-04
+  - S2-07
+  - W2-03
+  - S2-08
+  - S2-09
+  - S2-10
+  - Skirmish-02
+file_mapping:
+  S2-01: story_nodes/S2-01_three_islands_widow.json
+  S2-02: story_nodes/S2-02_clocktower_primer.json
+  S2-03: story_nodes/S2-03_discounted_silver_notes.json
+  S2-04: story_nodes/S2-04_blood_pearl_trench.json
+  S2-05: story_nodes/S2-05_copper_dogtag_rift.json
+  S2-06: story_nodes/S2-06_paper_shells_requiem.json
+  S2-07: story_nodes/S2-07_vivian_ticket_parting.json
+  S2-08: story_nodes/S2-08_unbalanced_conscience.json
+  S2-09: story_nodes/S2-09_fat_senior_wine_barrel.json
+  S2-10: story_nodes/S2-10_blizzard_railway.json
+  B2-01: tactical_stages/B2-01_red_reef_shipyard.json
+  B2-02: tactical_stages/B2-02_tidal_cavern_net.json
+  B2-03: tactical_stages/B2-03_burning_sea_fortress.json
+  B2-04: tactical_stages/B2-04_clocktower_gears_duel.json
+nodes:
+  - node_id: S2-01
+    node_type: story_node
+    title: 第1章(节)：三岛铁索与黑丝绒寡妇
+    source_chapters:
+      - 37
+      - 38
+      - 39
+    file_path: story_nodes/S2-01_three_islands_widow.json
+    est_play_minutes: 14
+    ledger_card_refs:
+      - EV-V2-01
+      - EV-V2-02
+    next_node_id: S2-02
+  - node_id: S2-02
+    node_type: story_node
+    title: 第2章(节)：古钟楼拓片与十马克铜壳底火
+    source_chapters:
+      - 40
+      - 41
+      - 42
+      - 43
+    file_path: story_nodes/S2-02_clocktower_primer.json
+    est_play_minutes: 15
+    ledger_card_refs:
+      - EV-V2-03
+      - EV-V2-04
+    next_node_id: B2-01
+  - node_id: B2-01
+    node_type: tactical_stage
+    title: 战役 I：红礁走私船坞夜袭战
+    source_chapters:
+      - 44
+    file_path: tactical_stages/B2-01_red_reef_shipyard.json
+    map_size:
+      - 15
+      - 12
+    est_play_minutes: 18
+    unlocks_ledger_cards:
+      - EV-V2-05
+    next_node_id: S2-03
+  - node_id: S2-03
+    node_type: story_node
+    title: 第3章(节)：远期贴现银票与双簧劫账
+    source_chapters:
+      - 45
+      - 46
+    file_path: story_nodes/S2-03_discounted_silver_notes.json
+    est_play_minutes: 11
+    ledger_card_refs:
+      - EV-V2-06
+    next_node_id: W2-01
+  - node_id: W2-01
+    node_type: workshop_intermission
+    title: 工坊整备 I：沉船铜壳底火与暗海黑市
+    source_chapters: []
+    est_play_minutes: 6
+    workshop_actions:
+      - 核对美第奇金库分赃入账（200斤掺脂银锭折5000银马克加1000银票分红）
+      - 消耗铜壳底火样本改良“丧钟”防潮击发机构并探听血珍珠黑市
+    next_node_id: S2-04
+  - node_id: S2-04
+    node_type: story_node
+    title: 第4章(节)：白狮重逢、血珍珠与死雾海沟
+    source_chapters:
+      - 47
+      - 48
+      - 49
+      - 50
+      - 51
+    file_path: story_nodes/S2-04_blood_pearl_trench.json
+    est_play_minutes: 16
+    ledger_card_refs:
+      - EV-V2-07
+      - EV-V2-08
+    next_node_id: B2-02
+  - node_id: B2-02
+    node_type: tactical_stage
+    title: 战役 II：潮汐水窟双翼围猎
+    source_chapters:
+      - 52
+      - 53
+    file_path: tactical_stages/B2-02_tidal_cavern_net.json
+    map_size:
+      - 16
+      - 12
+    est_play_minutes: 18
+    next_node_id: W2-02
+  - node_id: W2-02
+    node_type: workshop_intermission
+    title: 工坊整备 II：纸壳定装缚银霰弹与延时酸液雷管
+    source_chapters: []
+    est_play_minutes: 6
+    workshop_actions:
+      - 托比赶制30发防水纸壳定装缚银霰弹（全队装填提速4倍）
+      - 装配3枚玻璃管延时腐蚀酸液雷管并校对古墓铜铭牌拓片
+    next_node_id: S2-05
+  - node_id: S2-05
+    node_type: story_node
+    title: 第5章(节)：第十二军团铜铭牌与决裂前夜
+    source_chapters:
+      - 53
+      - 54
+      - 55
+      - 56
+      - 57
+      - 58
+    file_path: story_nodes/S2-05_copper_dogtag_rift.json
+    est_play_minutes: 16
+    ledger_card_refs:
+      - EV-V2-09
+      - EV-V2-10
+    next_node_id: S2-06
+  - node_id: S2-06
+    node_type: story_node
+    title: 第6章(节)：假母液血案与纸壳定装挽歌
+    source_chapters:
+      - 59
+      - 60
+      - 61
+      - 62
+      - 63
+    file_path: story_nodes/S2-06_paper_shells_requiem.json
+    est_play_minutes: 15
+    ledger_card_refs:
+      - EV-V2-11
+      - EV-V2-12
+    next_node_id: B2-03
+  - node_id: B2-03
+    node_type: tactical_stage
+    title: 战役 III：火海黑鲨海堡突围战
+    source_chapters:
+      - 64
+      - 65
+    file_path: tactical_stages/B2-03_burning_sea_fortress.json
+    map_size:
+      - 18
+      - 14
+    est_play_minutes: 20
+    next_node_id: B2-04
+  - node_id: B2-04
+    node_type: tactical_stage
+    title: 战役 IV：古钟楼齿轮与白鸦死斗
+    source_chapters:
+      - 66
+      - 67
+      - 68
+    file_path: tactical_stages/B2-04_clocktower_gears_duel.json
+    map_size:
+      - 10
+      - 10
+    est_play_minutes: 16
+    unlocks_ledger_cards:
+      - EV-V2-13
+    next_node_id: S2-07
+  - node_id: S2-07
+    node_type: story_node
+    title: 第7章(节)：三千金票、假死证明与桥头分路
+    source_chapters:
+      - 69
+      - 70
+      - 71
+    file_path: story_nodes/S2-07_vivian_ticket_parting.json
+    est_play_minutes: 12
+    ledger_card_refs:
+      - EV-V2-14
+    next_node_id: W2-03
+  - node_id: W2-03
+    node_type: workshop_intermission
+    title: 工坊整备 III：重型破甲弹采购与改名脱壳
+    source_chapters: []
+    est_play_minutes: 5
+    workshop_actions:
+      - 向独耳莫顿全额拨付2500银马克（购入120斤硝化炸药、200发重型破甲弹与假通行证）
+      - 注销“罗兰·维恩”焦尸身份，启用“罗兰·巴德尔”北上货运总单
+    next_node_id: S2-08
+  - node_id: S2-08
+    node_type: story_node
+    title: 第8章(节)：不平的良心与独耳莫顿军火单
+    source_chapters:
+      - 72
+      - 73
+    file_path: story_nodes/S2-08_unbalanced_conscience.json
+    est_play_minutes: 10
+    ledger_card_refs:
+      - EV-V2-15
+    next_node_id: S2-09
+  - node_id: S2-09
+    node_type: story_node
+    title: 第9章(节)：背酒桶的胖师兄与一赔八盘口
+    source_chapters:
+      - 74
+      - 75
+    file_path: story_nodes/S2-09_fat_senior_wine_barrel.json
+    est_play_minutes: 10
+    ledger_card_refs:
+      - EV-V2-16
+    next_node_id: S2-10
+  - node_id: S2-10
+    node_type: story_node
+    title: 第10章(节)：七九四年十一月风雪铁道线
+    source_chapters:
+      - 76
+    file_path: story_nodes/S2-10_blizzard_railway.json
+    est_play_minutes: 10
+    ledger_card_refs:
+      - EV-V2-15
+      - EV-V2-16
+    next_node_id: Skirmish-02
+  - node_id: Skirmish-02
+    alias_id: vol03_prelude
+    node_type: optional_skirmish
+    optional: true
+    title: 北境前哨战：雪夜铁轨押运遭遇战（第3卷过渡预留）
+    source_chapters: []
+    est_play_minutes: 12
+    purpose: 承接圣历 794 年 11 月北方矿业铁路雪夜启程与第 3 卷《断剑列车》过渡的可选清剿节点。
+    next_node_id: vol03_prelude

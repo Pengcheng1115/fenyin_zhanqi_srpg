@@ -1,0 +1,398 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S2-02",
+  "node_type": "story_node",
+  "title": "古钟楼、底火铜壳与四六分赃",
+  "source_chapters": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "timeline": "圣历793年6月12日 - 6月24日",
+  "location": "中礁古钟楼四层、老格雷格后院铁匠铺、黑石乱礁滩、咸鱼骨客栈角房",
+  "est_play_minutes": 5.0,
+  "next_node_id": "B2-01",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_CLOCKTOWER_ARCHIVE_4F",
+      "BG_BLACK_REEF_STORM_TEST",
+      "BG_SALTED_FISH_INN_ATTIC"
+    ],
+    "bgm_id": "BGM_ESCAPEMENT_TICK_AND_PRIMER",
+    "ambient_sfx": [
+      "SFX_GIANT_CLOCK_ESCAPEMENT",
+      "SFX_LATHE_AND_ANVIL_SPARK",
+      "SFX_RAIN_STORM_WINDOW_KNOCK"
+    ]
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S2-02-A",
+      "trigger_at_line": 6,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Atmospheric close-up inside fourth-floor coastal stone clocktower archive lit by dusty afternoon shaft and warm oil lamp, nineteen-year-old pale parchment restorer Evelyn sliding an inked rubbing marked A.V. Anno 695 beside giant rotating bronze clockwork gears, subtle camera tilt down to reveal thick pale steel-bowstring calluses across her right thumb-web as fingers lift a porcelain teacup, gritty 19th-century dark realism.",
+      "sfx_notes": "Heavy antique bronze clock escapement tick echoing through stone tower, crisp dry parchment rustle."
+    },
+    {
+      "slot_id": "VEO-S2-02-B",
+      "trigger_at_line": 27,
+      "duration_sec": 11,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Torrential night storm on jagged Black Reef beach, nineteen-year-old smith Toby loading gleaming waterproof brass-base waxed-paper centerfire shells into double-barrel break-action shotgun Death Knell, Roland firing into pounding rain, muzzle flash illuminating iron target plate punched clean alongside splintered three-inch ironwood plank in under three seconds reload, high contrast wet steel and amber flash.",
+      "sfx_notes": "Roaring storm surf, twin thunderous breech-loaded shotgun blasts, sharp metallic brass casing ejection clink."
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V2-03",
+    "EV-V2-04"
+  ],
+  "state_mutations": {
+    "purse_note": "研发底火铜壳拨付托比10银马克(3化学药水/4七三黄铜硬铅/3炉床租金)；樟木箱余8金王冠14银马克；约分赃四六开。",
+    "flags_planted": [
+      "evelyn_crossbow_callus_spotted",
+      "mutual_fishing_bait_planted",
+      "centerfire_copper_primer_tested",
+      "vivian_40_60_red_reef_pact"
+    ],
+    "flags_resolved": []
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "brass_loupe_scribe",
+      "stage_cue": "六月十二日巳时，港务博物馆古钟楼四层，十九岁古卷师挽起七寸鲸骨发簪。",
+      "sfx": "SFX_GIANT_CLOCK_ESCAPEMENT",
+      "text": "霍恩比师傅七九一年冬受寒病故，十二箱旧海图按市政厅公文移存钟楼四层。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "罗兰站在散落着深海海图的修复台前，指尖隔着铜尺按住拉丁海图注记。",
+      "text": "钟楼街西三号锁着霍恩比铺子，他名下最后一张海图刚好标着西南深海海沟。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "calm_appraisal",
+      "stage_cue": "伊芙琳推了推无框黄铜放大镜，取过白瓷碟替他斟上苦橙叶茶。",
+      "text": "审计大人查船税账本，怎么也关心百年前沉船拉丁海图上标错的暗礁水深？"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "testing_probe",
+      "stage_cue": "罗兰抽出一张压着半枚倒置天平水印的拓纸，字迹写着A.V.695，平推到她茶杯旁。",
+      "sfx": "SFX_PARCHMENT_SLIDE",
+      "text": "前任莫里斯遗物里夹着这张拓片，不知伊芙琳小姐认不认得上面六个拉丁字母？"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "composed_mask",
+      "stage_cue": "伊芙琳指节稳稳托住瓷耳，目光停留在拓片边缘，嗓音没有半点迟疑。",
+      "text": "六九五年银岸度量公会验讫印记，意思是核验工匠，旧海图上常拿它标正朔。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "deconstruct_eye",
+      "stage_cue": "茶匙落盏刹那，罗兰视线掠过她右侧颈脉半拍停顿与右手虎口厚茧。",
+      "text": "吐字分毫不差，可颈动脉在报出年份时停了半拍，虎口老茧更是钢弩弓弦磨出来的。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "gentle_facade",
+      "stage_cue": "罗兰收回拓片合入公文包，面色如常地掏出一叠受潮发霉的边界契书。",
+      "text": "果然行家。这几卷莫里斯遗留的潮湿海界税契，今后每周五下午有劳小姐修补了。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "white_crow_night",
+      "stage_cue": "入夜，伊芙琳卸下亚麻围裙换紧身夜行衣，跃上三楼擒纵梁撬开铁桦木暗匣。",
+      "sfx": "SFX_CLOCK_GEAR_GRIND",
+      "text": "半枚倒置天平居然能拼上霍恩比暗匣。可惜这双雪盲旧伤，黑夜对焦还是慢三秒。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "old_raven_quint",
+      "speaker_name": "老渡鸦·坤特",
+      "portrait_variant": "one_eyed_oilman",
+      "stage_cue": "北极星鲸油铺后堂，独眼接头人熄灭防风灯，接过火漆竹管。",
+      "text": "圣城来的小算盘主动递出六九五拓片，白鸦，他莫非拿咱们当饵吊黑鲨？"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "evelyn_nightcarol",
+      "speaker_name": "伊芙琳·夜歌",
+      "portrait_variant": "white_crow_cold",
+      "stage_cue": "伊芙琳指尖摩挲袖中七寸三棱短刺，黑眸在暗处静得吓人。",
+      "text": "各取所需罢了。把盯死他的命令发下去，我倒要看这只狐狸想往哪口缸里钻。"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "forging_ink",
+      "stage_cue": "同一深夜客栈灯下，罗兰用鱼胶水润湿三页旧纸，反手伪造莫里斯四月手记。",
+      "ui_event": "show_card:EV-V2-03",
+      "text": "写清初一大潮黑船在深渊海口卸铅盒。两枚鱼钩各自落水，看谁先啃断钢线。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "excited_soot",
+      "stage_cue": "六月十五日清晨，托比抱个沾满藤壶的西海铁甲沉船黄铜匣冲进客栈。",
+      "sfx": "SFX_BRASS_CASINGS_CLINK",
+      "text": "罗兰哥！花六十文从老格雷格铺角淘到宝贝了！三十六枚整压黄铜底火壳加半截撞针！"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "examining_clue",
+      "stage_cue": "罗兰拈起小玻璃罐里半干的灰白雷酸水银结晶，嗅了嗅干燥度。",
+      "text": "西海舰队淘汰的早期中心底火试验品，居然真能从黑水沉船舱里淘出整批货。"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "earnest_mechanic",
+      "stage_cue": "托比掰着黑乎乎的手指报出一串清单，目光灼热盯着樟木箱。",
+      "text": "三马克买硝酸水银制底火，四马克吃七三黄铜硬铅，三马克租焦炭炉车床三天！"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calculating_grim",
+      "stage_cue": "罗兰拧开樟木箱双层铜锁，从生铅隔层里数出十枚足重银马克排在桌面。",
+      "sfx": "SFX_SILVER_COIN_STACK",
+      "text": "统共十枚银马克，箱底只剩八金王冠零十四银马克。我要能泡水哑不了火的定装弹。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "determined_grin",
+      "stage_cue": "托比两手抓起银币与铜壳，冲回老格雷格后院火炉旁连续拉了三天风箱。",
+      "sfx": "SFX_BELLOWS_AND_LATHE",
+      "text": "把丧钟击锤改焊双撞针，铜底配浸蜡三层重麻纸筒，掉进海里捞出来照样炸！"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "old_greg",
+      "speaker_name": "“铁砧”老格雷格",
+      "portrait_variant": "impressed_smith",
+      "stage_cue": "第三天黄昏，老格雷格独臂拎起刚车好的十六发亮铜底定装弹端详底火帽。",
+      "text": "好小子！这底火帽压得比北境军械局官造火帽还齐整，快带去礁滩暴雨里试一枪！"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "coat_rain",
+      "stage_cue": "六月十八日戌时，黑石乱礁滩狂风骤雨，两人把两发定装弹浸入咸水洼。",
+      "sfx": "SFX_SEA_WAVES_CRASH",
+      "text": "默数二十息捞出装膛，三十步外立一块一分半熟铁板，背后抵三寸厚铁木船板。"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "nervous_count",
+      "stage_cue": "托比双手捂耳缩在黑岩后，紧盯罗兰抬平的双管猎铳枪身。",
+      "text": "二十息到了！海风这么大，火药纸壳真不会被海水沤散架吧？"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "firing_calm",
+      "stage_cue": "罗兰拇指扳开保险扣动双连扳机，紧接着折管退壳塞入新弹再合拢。",
+      "sfx": "SFX_SHOTGUN_DOUBLE_BLAST",
+      "text": "浸水哑火率为零，一分半熟铁带三寸铁木全穿。折管重装只要两息半。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "overjoyed_mechanic",
+      "stage_cue": "托比扑过去摸着冒青烟的铁板孔洞，又狂喜搓着手看向罗兰。",
+      "ui_event": "show_card:EV-V2-04",
+      "text": "整整快了四倍！以后老鲨鱼近身扑脸的时候，咱们绝不再被前装通条卡死在半道上！"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "alert_stare",
+      "stage_cue": "回客栈巷口，一名举银鸢尾风灯的美第奇女仆冒雨欠身递上蜡封急信。",
+      "text": "才第十天就撑不住了？回去禀报你们家主，账期未到十六夜，我按字约等她。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "rain_soaked_cloak",
+      "stage_cue": "六月二十四日夜十一点半，暴雨倾盆，薇薇安携独眼管家马泰奥爬外挂木梯翻入东侧角房。",
+      "sfx": "SFX_RAIN_STORM_WINDOW_KNOCK",
+      "text": "外面热那亚银团压着两万八千远期银票明早砸盘，你算的第十六天一天不差。"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "罗兰将茶壶架上炭炉，并未起身，指尖点着台面上早铺好的纸笔。",
+      "text": "地库现银还剩一万一千三百八十枚，热那亚人逼你三折割肉？"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "desperate_pride",
+      "stage_cue": "薇薇安甩掉黑丝绒兜帽上的雨水，坐上木凳盯着罗兰眼睛。",
+      "text": "马泰奥带了十二名私卫守在楼下。开出你的条件吧，只要保住美第奇八十年招牌。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_inquiry",
+      "stage_cue": "罗兰将茶盏推向这位狼狈却依旧挺直腰背的寡妇家主。",
+      "text": "先对第一笔死账。去年十一万四千汇票扣五厘水头，十万八千三百现银究竟交给了谁？"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "bitter_confession",
+      "stage_cue": "薇薇安攥紧裙摆，终于吐出被掩盖了整整八个月的真账。",
+      "text": "九成五折成的十万八千三百，全被博尔吉亚与洛伦佐蒙席拿去折抵深海灰琥珀与海防款！"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calculating_grim",
+      "stage_cue": "罗兰迅速记录数值，笔锋一顿，直逼另一项黑洞。",
+      "text": "那你账上写被总督强征的两千斤军用缚银呢？老鲨鱼自己银蚀七成八，吞不下那么多。"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "fierce_resolve",
+      "stage_cue": "薇薇安从贴身暗袋取出一份手绘海湾草图，重重拍在桌面。",
+      "sfx": "SFX_MAP_UNROLL",
+      "text": "那老畜生私吞了一千五百斤去换圣药，剩下五百斤军用缚银大锭，三天前刚偷运走！"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "examining_clue",
+      "stage_cue": "罗兰借着灯光紧盯图纸红叉：东礁红礁走私船坞三号暗仓趸船。",
+      "text": "五百斤缚银足值一万两千五百银马克，足够填穿明早的挤兑窟窿。谁在看船？"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "calculating_widow",
+      "stage_cue": "薇薇安目光冷冽，直白抛出黑帆港走私船坞的战力明账。",
+      "text": "二阶打手头目独眼鳗巴勃罗带二十五名水鬼守着。我出船只牵制外围，你我二八分。"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "罗兰不急不忙拿过桌角算盘，指节抵住四档梁珠轻轻往前一推。",
+      "sfx": "SFX_ABACUS_SLIDE",
+      "text": "巴勃罗我亲手宰，缚银我押运进场，再附送审计印信与三天平挤兑的三策，四六分。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "shocked_angry",
+      "stage_cue": "薇薇安指节扣死紫檀桌沿，声音骤然冷了三分。",
+      "text": "四六？五百斤缚银四成就是整整两百斤、五千银马克！你还真是啃人不吐骨头！"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "flat_glasses",
+      "stage_cue": "罗兰拨回算珠，抬眼看向窗外明早就要开闸讨债的街道。",
+      "text": "不肯四六，明天午时美第奇银号便被热那亚人三折抄家，你连一成零头都剩不下。"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "black_velvet_widow",
+      "stage_cue": "雨点砸在窗棂噼啪作响，沉默三息后，黑衣寡妇终于抓起桌上红印泥盒。",
+      "sfx": "SFX_INK_STAMP_THUD",
+      "text": "成交！你四我六！五百斤大锭运回翡翠拱廊那一刻，两百斤缚银记进甲字暗库你名下！"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "tactical_calm",
+      "stage_cue": "罗兰同样蘸朱砂按下大拇指印，反身打开包铁樟木箱取出双管猎铳。",
+      "sfx": "SFX_SHOTGUN_BREAK_ACTION",
+      "text": "明夜子时二刻趁退潮雾浓，托比跟我顺栈桥切进三号趸船，马泰奥在百步外接应。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "ready_gunsmith",
+      "stage_cue": "托比将十六发新铸黄铜底火定装弹全部插上牛皮武装带。",
+      "text": "两支猎铳加十六发浸蜡底火弹全备齐了，红礁那帮水鬼今晚正好拿来试枪膛！"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "vivian_medici",
+      "speaker_name": "薇薇安·美第奇",
+      "portrait_variant": "poised_ledger",
+      "stage_cue": "薇薇安披上黑兜帽转身推窗，临下木梯前最后回望了一眼中年般的少年背影。",
+      "text": "罗兰·维恩，别死在独眼鳗手底下——我的三百斤压舱银锭还在暗仓里等你押回来。"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "罗兰将两发浸蜡粗铅弹稳稳推进枪膛，“咔哒”合拢双管机括。",
+      "text": "放心。杀完海盗抢完银子，后天一早我还得去替美第奇夫人撑银号大门。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calculating_grim",
+      "stage_cue": "夜雨渐歇，罗兰把红礁走私船坞手绘草图摊在油灯下。",
+      "text": "六月二十五日子夜，第一笔五千银马克的本钱，该从红礁泥水里捞上岸了。"
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "stage_id": "B1-03",
+  "node_type": "tactical_stage",
+  "title": "古排水蓄水池：破境解构之瞳",
+  "source_chapters": [
+    20,
+    21
+  ],
+  "timeline": "圣历792年11月3日（周日）21:30 - 22:30",
+  "location": "圣三一修道院地下三层·古帝国排水迷宫三号蓄水池",
+  "est_play_minutes": 35,
+  "next_node_id": "W1-02",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "bg_underground_aqueduct_cistern3_4k",
+      "bg_east_cast_iron_sluice_gate_4k"
+    ],
+    "bgm_id": "bgm_cistern_awakening_tragedy",
+    "ambient_sfx": [
+      "dark_water_wading_splashes",
+      "white_phosphorus_hiss",
+      "magnesium_flash_bang",
+      "heavy_winch_crossbow_volley"
+    ]
+  },
+  "map_spec": {
+    "width": 30,
+    "height": 20,
+    "biome": "underground_flooded_aqueduct_cistern",
+    "ascii_rows": [
+      "##############################",
+      "#.CCCCCCCCCCCCCCCCCCCCCCCCCC.#",
+      "#==CCCCCCCC==C===CCCCCCCC==C=#",
+      "#.....=========......W.......#",
+      "#..=..=========..~~..=..AAAA.#",
+      "#.....WWWWWWWWW.P..P.W.......#",
+      "#..=..WWWWWWWWW......W.AAAA=.#",
+      "#.....WWWWWWWWW......W.....==#",
+      "X....====B..FF.......W.A...==S",
+      "X....=====..FF.......=.....==S",
+      "X....=====..FF.......=.....==S",
+      "X....====B..FF.......W.A...==S",
+      "#.....WWWWWWWWW......W.....==#",
+      "#..=..WWWWWWWWW......W.AAAA=.#",
+      "#.....WWWWWWWWW.P..P.W..~~~..#",
+      "#..=..=========..~~..=..AAAA.#",
+      "#.....=========......W.......#",
+      "#==CCCCCCCC==C===CCCCCCCC==C=#",
+      "#.CCCCCCCCCCCCCCCCCCCCCCCCCC.#",
+      "##############################"
+    ],
+    "legend": {
+      "#": {
+        "name": "玄武岩蓄水池承重壁",
+        "passable": false,
+        "cover_def": 5,
+        "destructible": false
+      },
+      "X": {
+        "name": "开战坍塌堵死的031号墓室退路",
+        "passable": false,
+        "cover_def": 5,
+        "destructible": false
+      },
+      "S": {
+        "name": "东侧万斤铸铁水闸（战后拉起）",
+        "passable": false,
+        "cover_def": 5,
+        "destructible": false
+      },
+      "=": {
+        "name": "拱券石桥、泄洪闸台与铁栈道阶梯",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      },
+      ".": {
+        "name": "湿滑玄武岩池台与中心祭台地面",
+        "passable": true,
+        "cover_def": 1,
+        "destructible": false,
+        "move_cost": 1
+      },
+      "~": {
+        "name": "齐踝黑水暗渠池（火药易受潮）",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      },
+      "W": {
+        "name": "毒水深沟与排污主槽",
+        "passable": false,
+        "cover_def": 0,
+        "destructible": false
+      },
+      "P": {
+        "name": "玄武岩承重石柱（掩体与顶墙柱）",
+        "passable": false,
+        "cover_def": 4,
+        "destructible": false
+      },
+      "A": {
+        "name": "东侧三十七口活埋铅棺阵祭台棺墩",
+        "passable": false,
+        "cover_def": 4,
+        "destructible": false
+      },
+      "B": {
+        "name": "撞断的三寸熟铁栅栏残骸",
+        "passable": true,
+        "cover_def": 1,
+        "destructible": true,
+        "hp": 20,
+        "move_cost": 2
+      },
+      "F": {
+        "name": "白磷猛火油燃火洼地",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 2
+      },
+      "C": {
+        "name": "南北检修铁栈道高台（海拔+2）",
+        "passable": true,
+        "cover_def": 2,
+        "elevation": 2,
+        "destructible": false,
+        "move_cost": 1
+      }
+    },
+    "special_zones": [
+      {
+        "zone_id": "collapsed_tomb_031_exit",
+        "name": "坍塌的031号墓室退路",
+        "coords": [
+          [0, 8],
+          [0, 9],
+          [0, 10],
+          [0, 11]
+        ],
+        "effect": "开战瞬间被科林撞断铁栅震落的数吨拱顶乱石封死，绝无西侧撤退路径"
+      },
+      {
+        "zone_id": "east_sluice_gate",
+        "name": "东侧万斤铸铁水闸泄洪闸台",
+        "coords": [
+          [27, 8],
+          [28, 8],
+          [27, 9],
+          [28, 9],
+          [27, 10],
+          [28, 10],
+          [27, 11],
+          [28, 11]
+        ],
+        "effect": "东侧泄洪闸台与铸铁水闸门框，战后第21章非交火过场被马丁内斯率二十名绞盘重弩执事强行拉起"
+      },
+      {
+        "zone_id": "damp_water_aqueduct",
+        "name": "潮湿水汽拱券石桥区",
+        "coords": [
+          [8, 9],
+          [9, 9],
+          [10, 9],
+          [11, 9],
+          [8, 10],
+          [9, 10],
+          [10, 10],
+          [11, 10]
+        ],
+        "effect": "水汽溅湿引药池与黑火药，导致前装燧发火铳首回合哑火或铅弹无效"
+      },
+      {
+        "zone_id": "thirty_seven_leaden_coffins_altar",
+        "name": "东侧37口活埋铅棺中心祭台",
+        "coords": [
+          [24, 8],
+          [25, 8],
+          [26, 8],
+          [24, 9],
+          [25, 9],
+          [26, 9],
+          [24, 10],
+          [25, 10],
+          [26, 10],
+          [24, 11],
+          [25, 11],
+          [26, 11]
+        ],
+        "effect": "圣徒墓室三十七口活埋铅棺环绕的中心祭台，见证北境第十二军团老兵秘辛"
+      }
+    ]
+  },
+  "units_player": [
+    {
+      "id": "roland_wynne",
+      "name": "罗兰·维恩",
+      "role": "逆银骨髓破境者 · 主角",
+      "spawn": [
+        4,
+        9
+      ],
+      "stats": {
+        "hp": 96,
+        "atk": 24,
+        "def": 12,
+        "mov": 5,
+        "rng": 1,
+        "silver_seal_tier": 1,
+        "post_awakening_tier": 2,
+        "initial_silver_erosion": 0,
+        "weapon": "单发短管燧发铳（潮湿哑火）+ 五寸窄脊解骨刺刀"
+      },
+      "skills": [
+        {
+          "skill_id": "damp_flintlock_attempt",
+          "name": "单发短铳试射",
+          "type": "active",
+          "range": 6,
+          "effect": "受地下三层暗渠水汽影响，首回合击发药池哑火，迫使小队切换近战护卫与强光破防"
+        },
+        {
+          "skill_id": "deconstruct_eye_awakening",
+          "name": "觉醒·解构之瞳",
+          "type": "active",
+          "trigger_condition": "科林被三钱镁粉强光灯致盲后自动觉醒晋入二阶",
+          "effect": "瞳仁外圈亮起银白几何刻度细纹，拆解六角银鳞拱券应力网格，显露【第三颈椎_3mm旧铅弹应力断层】"
+        },
+        {
+          "skill_id": "broadsword_leap_c3_execution",
+          "name": "踏剑跃刺·颈髓截断",
+          "type": "finisher",
+          "range": 2,
+          "effect": "借加尔文横举十一磅五尺乌钢阔剑垫脚跃起八尺，以 45 度仰角将五寸解骨刀顶入三毫米断层与旧铅弹斜面，一击瘫痪科林"
+        }
+      ]
+    },
+    {
+      "id": "arthur_leonhardt",
+      "name": "亚瑟·莱昂哈特",
+      "role": "莱昂世子 · 二阶护卫骑士",
+      "spawn": [
+        5,
+        9
+      ],
+      "stats": {
+        "hp": 135,
+        "atk": 24,
+        "def": 22,
+        "mov": 4,
+        "rng": 1,
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 12,
+        "weapon": "莱昂制式百炼精钢宽剑（30银马克）+ 狮子浮雕半身胸甲"
+      },
+      "skills": [
+        {
+          "skill_id": "lionheart_bastion",
+          "name": "二阶银印·狮心壁垒",
+          "type": "reaction_guard",
+          "range": 1,
+          "effect": "当科林扑杀相邻的托比时强制触发援护硬抗巨爪，挡下致死一击并触发左胸第四至第六根肋骨骨裂咯血"
+        },
+        {
+          "skill_id": "broken_blade_brace",
+          "name": "断剑撑地牵制",
+          "type": "active",
+          "range": 1,
+          "effect": "重伤状态下仍维持左翼战线，为加尔文与罗兰争取致盲垫步窗口"
+        }
+      ]
+    },
+    {
+      "id": "calvin_claudius",
+      "name": "加尔文·克劳狄乌斯",
+      "role": "东翼首席 · 二阶巅峰重剑手",
+      "spawn": [
+        5,
+        10
+      ],
+      "stats": {
+        "hp": 140,
+        "atk": 32,
+        "def": 18,
+        "mov": 5,
+        "rng": 1,
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 19,
+        "weapon": "十一磅五尺无锋百炼乌钢重阔剑"
+      },
+      "skills": [
+        {
+          "skill_id": "crack_armor_barrage",
+          "name": "二阶极限·裂甲劲连斩",
+          "type": "active",
+          "cost_erosion": 1,
+          "range": 1,
+          "effect": "连续三剑劈击科林右腕银鳞，压制其左翼攻势；硬劈胸甲会被拱券结构弹震反伤"
+        },
+        {
+          "skill_id": "horizontal_sword_step_assist",
+          "name": "横剑三尺垫步架台",
+          "type": "coop",
+          "range": 1,
+          "effect": "在科林邻格将十一磅五尺乌钢阔剑横架于三尺高半空并咬牙托举，使罗兰得以凌空发动【踏剑跃刺·颈髓截断】"
+        }
+      ]
+    },
+    {
+      "id": "toby_watt",
+      "name": "托比·瓦特",
+      "role": "军械学徒 · 强光装置操作手",
+      "spawn": [
+        3,
+        10
+      ],
+      "stats": {
+        "hp": 58,
+        "atk": 8,
+        "def": 6,
+        "mov": 4,
+        "rng": 4,
+        "silver_seal_tier": 0,
+        "initial_silver_erosion": 0,
+        "weapon": "双管短猎枪（受潮弱弹）+ 黄铜改装三钱镁粉强光灯"
+      },
+      "skills": [
+        {
+          "skill_id": "damp_shotgun_ping",
+          "name": "受潮双管短枪试射",
+          "type": "active",
+          "range": 4,
+          "effect": "受潮黑火药膛压不足，五钱圆铅弹打在六角银鳞上扁成铅饼无效，并吸引科林仇恨"
+        },
+        {
+          "skill_id": "magnesium_flash_lamp",
+          "name": "三钱镁粉强光灯",
+          "type": "active",
+          "cooldown_turns": 3,
+          "range": 5,
+          "effect": "高纯度镁粉混氯酸钾爆燃出数千烛光烈日强光，致盲科林 2 回合并迫其仰头半尺暴露下颌颈椎死穴"
+        }
+      ]
+    }
+  ],
+  "units_enemy": [
+    {
+      "id": "colin_warr",
+      "name": "九尺银鳞灰骸·科林·瓦尔",
+      "role": "准三阶高阶变异 Boss（圣字第零叁壹号）",
+      "spawn": [
+        16,
+        9
+      ],
+      "stats": {
+        "hp": 320,
+        "atk": 38,
+        "def": 28,
+        "mov": 5,
+        "rng": 1,
+        "silver_seal_tier": 3,
+        "weapon": "五寸银骨巨爪 + 哥特拱券六角银鳞甲壳"
+      },
+      "skills": [
+        {
+          "skill_id": "hex_silver_scale_arch",
+          "name": "哥特拱券六角银鳞",
+          "type": "passive",
+          "effect": "正面劈砍与铅弹冲击力顺拱券网格分散至全身，未致盲或未命中第三颈椎 3mm 断层时全伤害减免 75%"
+        },
+        {
+          "skill_id": "phosphorus_frenzy_claw",
+          "name": "磷火狂暴扑杀",
+          "type": "active",
+          "range": 1,
+          "effect": "受白磷猛火油灼痛刺激狂化，高机动踏水突袭脆皮或枪声来源目标"
+        },
+        {
+          "skill_id": "pillar_pin_bite",
+          "name": "巨力拍柱锁喉",
+          "type": "active",
+          "range": 1,
+          "effect": "将重剑近战者拍撞至玄武岩石柱并张口咬杀，为罗兰【解构之瞳】创造近距仰刺战机"
+        }
+      ]
+    }
+  ],
+  "units_npc": [
+    {
+      "id": "little_ian",
+      "name": "小伊恩",
+      "role": "14岁守灯孤儿（被磷火爆炸掀翻震晕于浅水石滩）",
+      "spawn": [
+        26,
+        14
+      ],
+      "stats": {
+        "hp": 20,
+        "atk": 0,
+        "def": 2,
+        "mov": 4,
+        "rng": 1,
+        "status": "stunned_in_shallow_water"
+      },
+      "skills": []
+    }
+  ],
+  "battle_rules": {
+    "phases": 1,
+    "turn_limit": 8,
+    "victory_conditions": [
+      "在单阶段激战中，借助镁粉强光灯致盲与横剑垫步一刀刺断科林第三颈椎 3mm 旧铅弹断层使其彻底瘫痪（或将其生命值降至 0）"
+    ],
+    "defeat_conditions": [
+      "罗兰、亚瑟、加尔文或托比任意一人阵亡",
+      "小伊恩在战斗结束前遭波及死亡"
+    ],
+    "silver_ammo_economy": {
+      "roland_flintlock_status": "misfire_due_to_damp_water",
+      "toby_shotgun_lead_ball_grams": 18,
+      "magnesium_flash_dose_qian": 3,
+      "ian_tin_box_copper": 146,
+      "ian_tin_box_equivalent": "12银马克零2铜便士",
+      "inquisition_post_battle_crossbows": 20,
+      "crossbow_draw_weight_pounds": 40
+    }
+  },
+  "map_gimmicks": [
+    {
+      "gimmick_id": "tomb031_collapse_lockdown",
+      "name": "031号墓室退路开战坍塌",
+      "trigger": "turn == 1",
+      "rule": "科林撞断三寸熟铁栅栏，数吨拱顶乱石轰然砸塌西侧竖井退路，全关严格锁定为单阶段死斗，绝无撤退出口"
+    },
+    {
+      "gimmick_id": "damp_flintlock_misfire",
+      "name": "暗渠水汽火铳哑火限制",
+      "trigger": "turn == 1",
+      "rule": "前装火铳因潮湿水汽哑火或膛压暴跌，五钱圆铅弹无法击穿六角银鳞，强制玩家使用护卫抗线与强光致盲战术"
+    },
+    {
+      "gimmick_id": "arthur_lionheart_intercept",
+      "name": "亚瑟狮心壁垒护托比断三肋",
+      "trigger": "on_colin_targets(toby)",
+      "rule": "亚瑟强制横身开【狮心壁垒】硬接科林右爪保住托比性命，左胸第四、五、六根肋骨骨裂咯血，触发持久重伤减益"
+    },
+    {
+      "gimmick_id": "magnesium_flash_and_deconstruct_eye",
+      "name": "强光致盲觉醒【解构之瞳】与横剑垫步斩首",
+      "trigger": "on_skill('magnesium_flash_lamp')",
+      "rule": "三钱镁粉强光迫使科林仰头半尺，罗兰破境进入二阶觉醒【解构之瞳】，看穿第三颈椎 3mm 旧铅弹应力断层；加尔文邻格横剑三尺垫步，罗兰一刀截断颈髓完结战斗"
+    },
+    {
+      "gimmick_id": "ch21_post_battle_non_combat_execution",
+      "name": "战后第21章非交火 Veo 处刑悲剧收束",
+      "trigger": "on_victory",
+      "rule": "战斗结束后自动进入非交火剧情与 Veo 过场：东侧水闸拉起、马丁内斯处决溅血铁面暗探、20具40磅重弩钉死科林与小伊恩、加尔文暗拾旧铜哨、罗兰敲亚瑟腰甲隐忍退场"
+    }
+  ],
+  "mid_battle_dialogue": [
+    {
+      "trigger_id": "trig_b1_03_turn1_collapse_misfire",
+      "condition": "turn == 1",
+      "lines": [
+        {
+          "speaker_id": "inquisition_agent_masked",
+          "speaker_name": "铁面暗探",
+          "text": "锁死它左肩！别让白磷猛火油烧坏脊髓里的原液！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "科林扯断绞盘撕碎了魁梧暗探！退路石门塌死，031墓室回不去了！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "铁面暗探往东边逃了！那九尺怪物撞碎熟铁栅栏冲过来了！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "开火，打它的嘴！……啧，水汽打湿药池，袖铳哑火了！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "我打响了一管！可受潮黑火药弹丸打在六角银鳞上压扁了！"
+        },
+        {
+          "speaker_id": "colin_warr",
+          "speaker_name": "科林",
+          "text": "吼————！！（满背绿火灼骨，踏碎水底青石板）"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "铅弹打不穿银鳞拱券，火药受潮废了，全员退守玄武岩石柱！"
+        },
+        {
+          "speaker_id": "arthur_leonhardt",
+          "speaker_name": "亚瑟",
+          "text": "小伊恩晕在浅水滩边……撑住，绝不能让怪物扑到那边去！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_03_arthur_lionheart",
+      "condition": "on_colin_targets_toby",
+      "lines": [
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "它、它冲石柱夹缝扑过来了！救命——！"
+        },
+        {
+          "speaker_id": "arthur_leonhardt",
+          "speaker_name": "亚瑟",
+          "text": "退后！！【狮心壁垒】——！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "百炼宽剑弯成弓了！亚瑟左胸甲被抓凹四道爪印，肋骨裂了三根！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "殿下！！您吐血了，快撑不住了——"
+        },
+        {
+          "speaker_id": "arthur_leonhardt",
+          "speaker_name": "亚瑟",
+          "text": "别管我……我死不了！加尔文！封它左翼！"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "给老子——滚开！！【裂甲劲】全开！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_03_flash_and_awakening",
+      "condition": "on_skill('magnesium_flash_lamp')",
+      "lines": [
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "五尺阔剑快咬断了……右腕顶在石柱上快撑不住三息！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "逆银骨髓沸腾了……瞳仁亮起银白刻度！所有应力全聚在一点！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "托比！开三钱镁粉强光灯，照它下巴正下方！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "拉绳扯到底，聚光罩掀开！数千烛光白焰吃这一记！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "仰头半尺了！第三颈椎横突嵌着五钱旧铅弹，留下三毫米断层！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "加尔文！！横剑三尺，给我垫脚——！！"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "起——！！（双臂托举十一磅五尺乌钢阔剑）"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "四十五度仰刺——五寸解骨刀顶入铅弹斜面，截断中枢颈髓！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_03_post_battle_ch21_execution",
+      "condition": "on_victory",
+      "mode": "non_combat_post_battle_cutscene",
+      "lines": [
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "text": "赢了？！……不对，东侧万斤铸铁水闸让人从外面拉起来了！"
+        },
+        {
+          "speaker_id": "bishop_martinez",
+          "speaker_name": "马丁内斯",
+          "text": "左肩溅了活血。按圣历七百二十年防疫铁律，凡受染者不得重返地面。"
+        },
+        {
+          "speaker_id": "inquisition_agent_masked",
+          "speaker_name": "铁面暗探",
+          "text": "主教大人饶——（颈骨咔嚓拧断，沉入排污深槽）"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "暗敲两下亚瑟后腰盔甲……别出声，四具四十磅重弩对着我们。"
+        },
+        {
+          "speaker_id": "little_ian",
+          "speaker_name": "小伊恩",
+          "text": "吹响染血旧铜哨……大人！我攒了十二银马克零两文全赔您！"
+        },
+        {
+          "speaker_id": "bishop_martinez",
+          "speaker_name": "马丁内斯",
+          "text": "科林两年前已荣登圣徒名录。愿白银宽恕他的苦役……放箭。"
+        },
+        {
+          "speaker_id": "little_ian",
+          "speaker_name": "小伊恩",
+          "text": "不————！！哥！！（第二十支重簇贯心钉死石壁）"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "借洗剑蹲身……将漂过靴边的染血旧铜哨悄然攥进暗袋。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "一百四十六枚铜便士……这笔独轮车血账，迟早连本带利结清。"
+        }
+      ]
+    }
+  ],
+  "veo_cutin_slots": [
+    {
+      "slot_id": "veo_cutin_B1_03_arthur_lionheart",
+      "trigger_ref": "trig_b1_03_arthur_lionheart",
+      "duration_sec": 8,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Anime-realistic dark gothic underground flooded stone aqueduct lit by dying green phosphorus flames, a fair-haired young noble knight in dark blue cloak raises a steel broadsword glowing with pale gold-silver aura to block a colossal 9-foot silver-scaled monster claw, steel blade bends violently under brutal impact, chest plate dents inward with four claw marks as black water erupts around his boots, chiaroscuro lighting, 24fps",
+      "sfx_notes": "steel_sword_bend_three_rib_fracture_crack_and_blood_splash"
+    },
+    {
+      "slot_id": "veo_cutin_B1_03_roland_deconstruct_eye",
+      "trigger_ref": "trig_b1_03_flash_and_awakening",
+      "duration_sec": 10,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Blinding white magnesium flash illuminates a dark flooded stone cistern, extreme close-up on a nineteen-year-old boy's grey-brown eyes igniting with rotating silver geometric clockwork rings as blood tears streak his cheeks, semi-transparent red muscle tension vectors highlight a 3mm fracture gap under the 9-foot silver monster's jaw; he sprints and leaps off a comrade's horizontal five-foot black steel broadsword held waist-high, driving a narrow five-inch boning stiletto upward at 45 degrees straight into the neck joint, precision slow-motion impact, 24fps",
+      "sfx_notes": "magnesium_flare_boom_clockwork_chime_and_precision_blade_pierce"
+    },
+    {
+      "slot_id": "veo_cutscene_B1_03_martinez_execution",
+      "trigger_ref": "trig_b1_03_post_battle_ch21_execution",
+      "duration_sec": 12,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Non-combat tragic gothic cutscene in the flooded stone cistern: the massive east cast-iron floodgate cranks upward, twenty black-armored inquisitors kneel in bloody ankle-deep water raising forty-pound winch heavy silver-tipped crossbows, an ascetic cardinal in patched grey linen robe under a black oilcloth umbrella quietly draws a cross sign as an injured fourteen-year-old boy drops a copper whistle and throws his arms around the fallen nine-foot monster; twenty bolts fly through torchlit mist pinning both together against black basalt rock, a rolling copper whistle drifts past a heavy iron boot into a gaunt knight's hidden hand, 24fps",
+      "sfx_notes": "iron_sluice_chains_twent_crossbows_volley_and_copper_whistle_clink"
+    }
+  ],
+  "rewards_and_mutations": {
+    "ledger_cards_unlocked": [],
+    "ledger_card_refs": [
+      "EV-V1-11"
+    ],
+    "state_mutations": {
+      "roland_silver_seal_tier": 2,
+      "roland_skill_unlocked": "deconstruct_eye",
+      "roland_silver_erosion_pct": 0,
+      "arthur_broken_ribs": [
+        4,
+        5,
+        6
+      ],
+      "calvin_silver_erosion_pct": 20,
+      "calvin_acquired_item": "ian_bloody_copper_whistle",
+      "colin_and_ian_status": "executed_by_inquisition_20_crossbows",
+      "flags_planted": [
+        "flag_roland_awakened_deconstruct_eye",
+        "flag_146_copper_debt_recorded"
+      ]
+    }
+  }
+}

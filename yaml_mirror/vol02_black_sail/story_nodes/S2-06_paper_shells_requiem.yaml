@@ -1,0 +1,360 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S2-06
+node_type: story_node
+title: 纸壳弹与安魂曲
+source_chapters:
+  - 59
+  - 60
+  - 61
+  - 62
+  - 63
+timeline: 圣历794年10月12日戌时 — 10月15日亥时
+location: 黑帆港·西礁黑鲨海堡 / 东礁咸鱼骨客栈 / 中礁古钟楼 / 西崖大礼拜堂
+est_play_minutes: 5.2
+next_node_id: B2-03
+stage_assets:
+  backgrounds:
+    - bg_blackshark_banquet_storm
+    - bg_salty_bone_basement_bench
+    - bg_clocktower_white_crow_4f
+    - bg_west_cliff_organ_chapel
+  bgm_cue: bgm_typhoon_organ_requiem
+  lighting_palette: storm_amber_and_gunpowder_crimson
+veo_slots:
+  - slot_id: VEO-S2-06-01
+    trigger_at_line: 17
+    duration_sec: 12
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Dim stone basement gunsmith bench under flickering whale-oil lamp, teenage mechanic hands pressing brass primer cup onto waxed red and black paper shotgun shells beside a double-barrel break-action shotgun and a sizzling glass vial of sulfuric acid in cold seawater, gritty gothic oil painting realism, dark bronze and crimson tones, 24fps film grain, zero dialogue
+    sfx_notes: 金属棘轮折管轻响，铜壳推弹咔哒声，冷水桶内锌片被硫酸蚀穿的嘶嘶冒泡声
+  - slot_id: VEO-S2-06-02
+    trigger_at_line: 46
+    duration_sec: 14
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Eighteen-year-old blind bride in torn white lace standing beneath lightning-lit Gothic rose windows at a colossal twenty-four-stop bronze pipe organ, serene faint smile as her left boot presses the lowest B-flat sub-bass pedal connected to flintlocks and six black powder barrels around basalt pillars, stone chapel tearing apart in blinding orange blast and storm spray, dark cinematic 24fps
+    sfx_notes: 二十四音栓管风琴震碎彩窗的低频嗡鸣，降B调踩到底的机括咔嚓，六桶黑火药轰然炸塌崖壁
+ledger_card_refs:
+  - EV-V2-11
+  - EV-V2-12
+state_mutations:
+  flags_set:
+    - cecilia_requiem_triggered
+    - vault_03_incinerated
+    - white_crow_chart_seized
+    - paper_cartridges_deployed
+  inventory_add:
+    - paper_binding_silver_buckshot_x18
+    - paper_ap_steel_slug_x12
+    - acid_delay_detonator_x3
+    - honeyed_ginger_candy_foil
+  inventory_consume:
+    - old_gregg_brass_scrap_and_zinc_foil
+  notes: 罗兰右肋第七至八肋间中白鸦三阶缚银短刺，退入西礁后失血高烧
+dialogue_lines:
+  - line_no: 1
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 黑鲨海堡码头狂风卷着盐雾，铁甲蒸汽舰放下等身胡桃木新郎偶人
+    sfx: steam_whistle_storm
+    text: 圣历七九四年十月十二日，教廷特使瓦莱里乌斯压境，送来的新郎是具白漆木偶。
+  - line_no: 2
+    speaker_id: valerius_bishop
+    speaker_name: 瓦莱里乌斯主教
+    portrait_variant: cold_prelate
+    stage_cue: 黑曜石权杖敲击地砖，随手抛出一支拇指粗的蓝晶铅封药瓶
+    text: 博尔吉亚老伯爵，这半滴零号纯净母液先替令嫒吊命，婚典后再请她入圣箱。
+  - line_no: 3
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 罗兰退居税收帐桌阴影中，右瞳金环微缩扫过蓝晶瓶与四口桃花心木箱
+    ui_event: "show_card:EV-V2-12"
+    text: 【解构之瞳】：废血珠混曼陀罗与鸦片酊。十月十五亥时一到，喝下半滴便会血管爆裂。
+  - line_no: 4
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 目光穿透四口嫁妆大箱：三寸铅壁、四肢钢箍、三十六根纯银导流管
+    text: 嫁妆是三寸铅衬活体铁棺。他们要把十八岁的瞎眼姑娘关进去，当十年活体滤芯。
+  - line_no: 5
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 罗兰借哑巴老军需官之手递出松动锚石暗槽图，当夜子时风眼沉寂
+    sfx: wind_howl_muffled
+    text: 夜半，七十八成侵蚀的老鲨鱼躲进风箱回音管夹壁，亲耳听见教廷与洛伦佐的算盘。
+  - line_no: 6
+    speaker_id: lorenzo_monsignor
+    speaker_name: 洛伦佐蒙席
+    portrait_variant: whisper_greed
+    stage_cue: 拍打倒鳞铁木匣中的半卷西南暗河总图与四十八颗血珠母册
+    text: 十年后那姑娘骨髓吸干正好封炉；明晚迎亲宴一过，老海盗自己也会爆体死在岸上。
+  - line_no: 7
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: furiously_desperate
+    stage_cue: 黑暗夹壁里博尔吉亚死咬左手虎口不发一言，鬓发一夜尽白
+    sfx: bone_creak_silence
+    text: （嚼碎满口铁锈血沫，喉间挤不出半声）好极了……既然都上桌，谁也别想活着下船。
+  - line_no: 8
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: bitter_father
+    stage_cue: 凌晨三点跪在西崖礼拜堂瞎女膝前，指节磨着冷地砖撒谎
+    text: 明夜乘佩德罗快船去吕宋山茶庄园，别回头。爸爸去把这几十年烂账一起炸平。
+  - line_no: 9
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: blind_serene
+    stage_cue: 盲女轻抚父亲一夜变白的粗发，指尖顺着风箱低音铜管停稳
+    text: 父亲，那几百斤火药我都听见了。但我不是您藏进庄园的小金丝雀。
+  - line_no: 10
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 镜头切至东礁咸鱼骨客栈半地下石室，红漆与黑漆纸壳弹排成方阵
+    sfx: lathe_ratchet_click
+    text: 十月十三日酉时末，十六个月熬坏四副钢模、炸裂十七根铁管后，托比停下了手。
+  - line_no: 11
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: soot_focused
+    stage_cue: 十九岁学徒拿起一枚一寸口径、三寸长涂蜡纸壳定装弹，底火用七三黄铜冲压
+    ui_event: "show_card:EV-V2-11"
+    text: 罗兰哥，三十发全齐！红漆十八发十二粒缚银霰弹，黑漆十二发一两二钱破甲独头。
+  - line_no: 12
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: evaluating
+    stage_cue: 扣动丧钟折管，双联棘轮弹簧顶杆咔哒一声将空壳向后弹出三尺
+    sfx: double_barrel_eject
+    text: 折管抛壳、推弹、闭锁共一息半。比老式前装散装弹快出四倍还不止。
+  - line_no: 13
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: exhausted_proud
+    stage_cue: 掀开油布，露出三只两斤半的厚铁皮圆罐，底端焊着铅封玻璃瓶
+    text: 另外三枚十五息酸液延时雷管也成了。三层二号纯锌箔，冷水下五息蚀穿一层。
+  - line_no: 14
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 托比把演示玻管浸入冰海水桶，罗兰拇指压开双狮怀表秒针
+    sfx: acid_hiss_flash
+    text: 不冒青烟、不见火星。怀表走满十五息，海水桶底轰然爆出一团两千度白炽白磷光。
+  - line_no: 15
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 将最后两金十四银备箱原封不动合上，拍了拍学徒沾满硝石灰的肩头
+    text: 这水下点得着，金库铜铁门内火油也照样点得着。明夜进三号库，不留半张纸。
+  - line_no: 16
+    speaker_id: old_gregg
+    speaker_name: 老格雷格
+    portrait_variant: veteran_scarred
+    stage_cue: 断右臂的第七军团老铁匠拎着两副十五格海豹皮防水弹带进门
+    text: 西崖潮汐排污管外栏被台风砸烂了，内栅只有两个黑袍守三号炼银房和核心库。
+  - line_no: 17
+    speaker_id: old_gregg
+    speaker_name: 老格雷格
+    portrait_variant: grim_warning
+    stage_cue: 袖口露出一角暗紫烙印 N-IV-31，压低沙哑嗓音
+    text: 教廷后夜要搬走二十年附卷七装船。那里面全是我和巴尔德老弟兄的卖命档案。
+  - line_no: 18
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_resolved
+    stage_cue: 把三枚延时酸液雷管和三十发纸壳弹逐格塞进防水海豹皮腰带
+    text: 十五号入夜你去东礁三号酒馆大声买醉，顺便把铺里的破黄铜全融了，别出面。
+  - line_no: 19
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 十四日子时，中礁港务博物馆古钟楼顶层，四把乌头毒弩钉着港口海图
+    sfx: clocktower_gear_tick
+    text: 与此同时，中礁古钟楼四楼灰尘里，五道哑暗影迹随垂挂绳索滑落齿轮之间。
+  - line_no: 20
+    speaker_id: kunth_old_raven
+    speaker_name: 老渡鸦·坤特
+    portrait_variant: one_eyed_liaison
+    stage_cue: 独眼老汉取出守望五城铁骨密管令箭，摊开【焚炉绝杀令】
+    text: 瓦莱里乌斯怀里有西南暗河总图。明晚亥时三号房爆破，截图灭口，不问旁人生死。
+  - line_no: 21
+    speaker_id: kunth_old_raven
+    speaker_name: 老渡鸦·坤特
+    portrait_variant: suspicious_cold
+    stage_cue: 灰白残指点向东礁客栈位置，目光扫过二十岁的女刺客
+    text: 白鸦头领，东礁那个会算账的教廷税官正带着铁匠学徒造新枪，要不要顺手清掉？
+  - line_no: 22
+    speaker_id: evelyn_nightcarol
+    speaker_name: 伊芙琳·夜歌
+    portrait_variant: stealth_hooded
+    stage_cue: 伊芙琳指尖停在七寸鲸骨发簪上，想起四月牡蛎汤与停电夜往前推了三寸的油灯
+    text: 四月雨夜他没揭穿我的雪盲，五月二号那条咸煎鱼也算两清。不挡路就不杀。
+  - line_no: 23
+    speaker_id: evelyn_nightcarol
+    speaker_name: 伊芙琳·夜歌
+    portrait_variant: cold_assassin
+    stage_cue: 鲨油哑光皮衣融入钟楼阴影，一百八十磅折叠手弩挂上臂甲
+    text: 若是他在西礁底下面挡住了暗河图的路，按守望五城的死令，格杀勿论。
+  - line_no: 24
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 同一夜丑时，咸鱼骨客栈二楼暗室，加尔文从冷鸦口归来，左颊多一道两寸淡疤
+    sfx: rain_on_shutter
+    text: 丑时油灯下，二十四成侵蚀在身的加尔文把三十八斤巨剑裹进油帆布，听完三路拆账。
+  - line_no: 25
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: armored_earnest
+    stage_cue: 亚瑟压低声线，礼服下贴着双层锁子甲，护心镜磨得毫无反光
+    text: 洛伦佐强迫埃米尔和亨利克出席当契约证人。我带二十亲卫护着他们坐东门退路旁。
+  - line_no: 26
+    speaker_id: calvin_claudius
+    speaker_name: 加尔文·克劳狄乌斯
+    portrait_variant: scarred_blade
+    stage_cue: 冷面骑士抖开那件红蓝碎花水手亚麻衫，胡茬间隐约浮现冷白银纹
+    text: 我和佩德罗的快舢板泊在下层乱石码。亥时二刻水门接应，谁误点自己游回来。
+  - line_no: 27
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 蘸墨在旧海图画下最后两道叉，抬头望向两位昔日学院同窗
+    text: 一旦管风琴曲调走音，或者地底传来闷震，亚瑟立刻带两个文弱蠢货往东走廊撤。
+  - line_no: 28
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 十月十五日酉时三刻，九级台风掀起三丈黑浪，西铁索吊桥在暴雨中摇晃
+    sfx: bridge_chain_groan
+    text: 十五日黄昏，台风撕开黑帆港夜幕。西铁索吊桥下，八十丈碎骨海峡浊浪翻天。
+  - line_no: 29
+    speaker_id: emiel_klein
+    speaker_name: 埃米尔·克莱因
+    portrait_variant: nervous_kind
+    stage_cue: 娃娃脸男生哆嗦着把锡纸包的蜜渍老姜糖塞进罗兰和亨利克手里
+    text: 含一颗暖身，罗兰。熬过今晚婚宴，明早中午我请你们在客栈喝波尔多新酒。
+  - line_no: 30
+    speaker_id: henrik_lind
+    speaker_name: 亨利克·林德
+    portrait_variant: bookish_steady
+    stage_cue: 瘦削账房学子扶正潮湿眼镜，把借契铜管死死护在怀里
+    text: 听罗兰的话就行。别离开亚瑟兄三尺之内，地上掉什么金叶子也别弯腰捡。
+  - line_no: 31
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_farewell
+    stage_cue: 罗兰把姜糖揣进贴身口袋，隔着布料碰了碰铁杖铁箍、铜哨与两枚铜名牌
+    text: 活过今晚再谈波尔多。别回头，现在跟亚瑟过桥进礼堂。
+  - line_no: 32
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 戌时初吊桥下五道折光潜行阴影贴链滑过，鲸骨大礼堂内薇薇安黑丝绒端坐南首
+    sfx: harbor_typhoon_roar
+    text: 暗流之下，黑绸长裙的薇薇安端坐礼堂南首；博尔吉亚用发油把白发全染回了黑。
+  - line_no: 33
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: velvet_detached
+    stage_cue: 美第奇女掌柜指尖摩挲冰凉香槟杯壁，微不可察扫了眼东排退路
+    text: 老鲨鱼手帕里刚咳出三十七缕银丝。好戏开场前，今晚这笔码头收购价我还能再压三成。
+  - line_no: 34
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 戌时三刻西崖潮汐暗渠，罗兰与托比涉过齐腰腐水，三息之内无声放倒两名黑袍哨兵
+    sfx: water_wade_muffled_blade
+    text: 潮汐暗渠齐腰冰冷，罗兰借解构之瞳三息放倒两哨兵，摸上三号炼银房高阶石梯。
+  - line_no: 35
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: whisper_tactical
+    stage_cue: 给丧钟装入一红一黑两发纸壳弹合拢折管，拔掉第一枚酸液雷管玻璃插销
+    sfx: gun_lock_acid_snap
+    text: 核心库铜门卡第一枚十五息雷管，火油桶底加两枚。跟我先穿风箱暗槽去上面看一眼。
+  - line_no: 36
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: alert_tense
+    stage_cue: 学徒背着防雨火把箱伏在管道铁梯边，头顶传来暴雨般管风琴序曲震颤
+    text: 头顶乐声开震了。罗兰哥，这风箱后面的铜网怎么还透着几道焦黑味？
+  - line_no: 37
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: shocked_analytical
+    stage_cue: 金瞳隔着铜网百叶窗穿透礼拜堂四根玄武岩承重柱：六只双鲸油大木桶密布引线
+    sfx: organ_chord_thunder
+    text: 一千二百斤上等军用黑火药！老海盗把炸药全接死在管风琴左首降B调低音踏板上！
+  - line_no: 38
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 二十四音栓风琴台后白纱漫卷，盲眼新娘突然压低右肩靠向罗兰所伏百叶窗
+    text: 风声骤起之间，琴台上十八岁的瞎眼新娘竟然听见了铜网后稳健的呼吸与怀表声。
+  - line_no: 39
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: blind_serene
+    stage_cue: 少女修长指节悬停在琴键上方，借琴音空隙朝铜网低不可闻地开口
+    text: 谢谢四个月前帮我重调那根降B调大铜管，维恩先生。那日回音里的一切我都听见了。
+  - line_no: 40
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: urgent_whisper
+    stage_cue: 五指死扣黄铜格栅，试图用短刺撬开风箱百叶窗带她跳水逃生
+    text: 别按踏板！你父亲留了暗绳和吕宋快船，三息后跟我从排污管道撤出西崖！
+  - line_no: 41
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: blind_faint_smile
+    stage_cue: 闪电劈亮三丈彩窗，少女浅笑摇头，双手一口气拽开全部二十四根铜音栓
+    sfx: all_organ_stops_pulled
+    text: 踏着父亲几十船人命独自活下去，太沉重了。这首安魂曲一共只有三分钟，快走，别回头。
+  - line_no: 42
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 《末日审判与白银安魂弥撒》狂啸压过九级台风，礼拜堂彩窗玻璃寸寸震裂
+    sfx: requiem_pipe_organ_forte
+    text: 圣座禁曲的宏大管音掀翻台风，主祭坛上那座白漆胡桃木偶当场震歪倒地。
+  - line_no: 43
+    speaker_id: cesare_borgia
+    speaker_name: 切萨雷·博尔吉亚
+    portrait_variant: furiously_desperate
+    stage_cue: 博尔吉亚听清了那个致命下行低音走势，掀翻银质高脚杯疯扑向琴台
+    text: 不……塞西莉亚！停手！！滚下琴台来！不许踩那个低音！！
+  - line_no: 44
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: command_urgent
+    stage_cue: 亚瑟一把拽起埃米尔与亨利克衣领，莱昂重盾兵排墙撞开东门走廊
+    text: 琴声不对！全员退向东门石廊！快撤，谁也不准回头！！
+  - line_no: 45
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: grim_resolved
+    stage_cue: 罗兰立正行了半秒极标准的学院抚胸礼，旋即转身拎起托比扑进三号库石拱盲区
+    text: 托比，护紧耳朵伏进石柱死角！三号库的十五息也到点了！
+  - line_no: 46
+    speaker_id: cecilia_borgia
+    speaker_name: 塞西莉亚·博尔吉亚
+    portrait_variant: blind_serene
+    stage_cue: 白纱被火药气浪提前掀起，瞎眼少女微笑着低语，左足干脆利落踩死降B调大踏板
+    text: 再见了，父亲。这一曲，总算不必再用别人当琴键了。
+  - line_no: 47
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 六桶黑火药与三枚硫酸延时雷管同瞬撕裂西礁花岗岩悬崖，火光吞没礼拜堂半壁
+    sfx: black_powder_chapel_collapse
+    text: 一千二百斤黑火药自地基爆开，整座西崖大礼拜堂与三号炼银核心库一同跌入火海。
+  - line_no: 48
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 浓烟翻滚中暗哨弩箭穿雾而至，断柱之间白鸦杀手与审判庭红黑甲卫围拢上来
+    sfx: crossbow_volley_smoke
+    text: 血战即刻打响——白鸦掠图、黑袍围杀、重伤突围，全挤在了这片将倾未倾的焦土之上。

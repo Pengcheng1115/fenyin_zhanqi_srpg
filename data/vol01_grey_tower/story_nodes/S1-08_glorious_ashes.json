@@ -1,0 +1,390 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S1-08",
+  "node_type": "story_node",
+  "title": "滴水不漏的哀荣与阁楼买路",
+  "source_chapters": [28, 29],
+  "timeline": "圣历792年11月7日夜22时20分至11月13日深夜",
+  "location": "慈悲堂火场废墟 -> 东郊乱葬岗无名木桩 -> 西钟楼六层瞭望阁楼",
+  "est_play_minutes": 4.1,
+  "next_node_id": "W1-03",
+  "stage_assets": {
+    "backgrounds": [
+      "bg_mercy_hall_charred_ruins",
+      "bg_pauper_hill_oak_night",
+      "bg_west_belltower_6f_attic"
+    ],
+    "bgm_cue": "bgm_frozen_ashes_and_crowns",
+    "lighting_palette": "charcoal_soot_and_cold_moon_silver"
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S1-08-01",
+      "trigger_at_line": 2,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Cold sleet falling on blackened ruins of a gothic stone morgue at night. Wet canvas tarps cover five charred bodies on frost-covered mud. A pale teen clerk kneels in slush clutching a cold bundle of lotus roast goose and hiding a twisted wrought-iron crutch ferrule smeared with soot and palm blood. Muted iron-grey palette, 35mm realistic film grain, no dialogue.",
+      "sfx_notes": "sleet pattering on embers, wet tarp drag, crisp boot crunch on slush"
+    },
+    {
+      "slot_id": "VEO-S1-08-02",
+      "trigger_at_line": 31,
+      "duration_sec": 12,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Shadowy sixth-floor attic of West Belltower overlooking snowy rooftops. A brass telescope points toward the distant cathedral. On a wooden crate under silver moonlight lie ten heavy Gold Crowns lined in a crisp ledger row before a scarred calloused hand slides nine coins back across the wood, leaving only one behind. High-contrast noir realism, no dialogue.",
+      "sfx_notes": "clockwork chime, ten gold coins sliding on dry timber, hollow winter wind"
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V1-15"
+  ],
+  "state_mutations": {
+    "flags_set": [
+      "balder_death_ruled_accidental_fire",
+      "iron_crutch_ferrule_recovered",
+      "sangzhong_buttstock_slot_opened",
+      "eighteen_live_veterans_counted",
+      "medici_114k_drafts_discovered",
+      "donald_hawke_alliance_forged"
+    ],
+    "inventory_add": [
+      "balder_wrought_iron_crutch_ferrule",
+      "balder_charred_secret_ledger_notebook",
+      "gold_crowns_9_kept_in_hand"
+    ],
+    "inventory_consume": [
+      "gold_crown_1_horse_feed_fee_to_donald"
+    ],
+    "currency_delta_silver_marks": 70,
+    "debt_owed_to_toby_coppers": 60
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "numb_suppressed",
+      "stage_cue": "廿二点四十分冲回火场，怀里紧抱着凉透的荷叶烤鹅，指甲死死抠进掌心渗出血珠。",
+      "sfx": "fire_hiss_rain",
+      "text": "全塌了……一滴眼泪都不能掉，灰瞳也不能亮。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "shock_suppressed",
+      "stage_cue": "死死盯着担架上被湿油布盖住的五具炭化残骸，手指掐得咯吱发白。",
+      "text": "六桶精炼鲸油烧透半个地基……里头明明有五个人的骨头架子。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "npc_bird_doctor",
+      "speaker_name": "鸟嘴大夫",
+      "portrait_variant": "grim_whisper",
+      "stage_cue": "裁判所首席验尸医掀开油布一角低声向主教汇报，声音压在雨雪声里。",
+      "text": "大人，克劳斯执事和三名二阶捕快全折在里头，四人均受近距离重霰弹与银蚀爆裂。"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "cold_bookkeeper",
+      "stage_cue": "面无表情摆手令卫兵压紧湿油布，掩住四名裁判所精锐的死状。",
+      "text": "对外只报慈悲堂走水，那四具焦尸按冻死街头的无名流浪汉造册掩埋。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "meek_mask",
+      "stage_cue": "膝盖狠狠砸进冰冷黑雪泥里，将烤鹅与黑麦酒推在身前，嗓音发颤自揽全责。",
+      "text": "主教大人，全都怪我！我出门时忘了关紧地窖炉膛风门！"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "meek_mask",
+      "stage_cue": "颤巍巍举起冻僵的黑泥双手，把柳树湾来回两小时的行程交代得密不透风。",
+      "text": "叔父差我去城南柳树湾买荷叶烤鹅和陈年黑麦酒……他定是醉后踢翻炭盆引燃了鲸油！"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "垂目俯视跪在泥水里的少年，示意鸟嘴大夫上前摸骨验血。",
+      "text": "按住他后颈第三节脊椎。我看这小子到底藏了几钱银骨。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "npc_bird_doctor",
+      "speaker_name": "鸟嘴大夫",
+      "portrait_variant": "grim_whisper",
+      "stage_cue": "冰凉铁钳般的拇指重重压过罗兰颈椎，探查毫无活性银脉后收手摇头。",
+      "text": "大人，脊髓冷硬枯涩，没有半分银印活性，只是个经络孱弱的普通凡人文书。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "masked_kindness",
+      "stage_cue": "沉默两息，顺坡借用这天衣无缝的事故口径给失踪的四名部下封口收场。",
+      "text": "节哀。巴德尔殉职按规抚恤十银马克，特免你一月夜班杂役，专心整理北境旧账。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "meek_mask",
+      "stage_cue": "磕头谢恩后直起身，袖口下掌心的指甲印已经重新干涸结痂。",
+      "text": "多谢大人体恤，卑职明日一早就回四楼按时交账。"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "十一月八日清晨赴司库领十枚银马克抚恤，抱回一个轻飘飘的松木骨灰盒。",
+      "sfx": "silver_coins_count",
+      "text": "十银马克买一条老命。这松木盒轻得连半根焦骨都没有，里头全是冷灶灰。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "numb_suppressed",
+      "stage_cue": "返回废墟门槛扒开未凉木炭灰，指尖抠出一块烧变形的铁环死死攥进掌心。",
+      "text": "他一辈子撑地的那条腿，最后只剩下门槛灰里这枚拧曲的熟铁圆箍。"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "grave_stern",
+      "stage_cue": "把松木灰盒埋进东郊乱葬岗土坑，插上一截没有任何刻字的白橡木桩。",
+      "text": "别立碑，活人记在心里比石碑管用。你埋好这步，剩下的账我来算。"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "meek_mask",
+      "stage_cue": "十一月八日至十二日，罗兰缩在四楼最阴暗墙角核对凭证，顺从到令盯梢麻木。",
+      "text": "第一天巷口三条暗哨，第三天剩两条，到第六天风雪夜终于全部撤净。"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "grave_stern",
+      "stage_cue": "十一月十三日头七夜，将四文钱劣质苦艾酒浇在无名白橡木桩前，放下冻硬的烤鹅。",
+      "sfx": "liquor_pour",
+      "text": "头七先喝四文钱的苦酒。等你门前那笔血债清完，我再倒十坛十年烧酒。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "扒开雷劈死橡树洞底潮土拎出油布箱，按巴德尔交代逆时针旋动第二透气孔。",
+      "sfx": "hidden_slot_click",
+      "text": "卡簧弹响了。胡桃木托暗腔里面，赫然刻着六九五年的逆转天平徽记。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "alert_focus",
+      "stage_cue": "从暗腔抽出四枚老版金王冠、十二发十字刻槽重弹与半本焦边油纸手札。",
+      "text": "四枚旧金王冠，十二发缚银独头弹，还有巴德尔记了半辈子的暗账手札。"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔（手札笔迹）",
+      "portrait_variant": "cold_veteran",
+      "stage_cue": "凑近防风灯翻开第一页，泛黄炭笔墨迹交代着维恩家的最后一条接应暗线。",
+      "text": "若启此格，老夫已殉火。奥古斯都·维恩另半枚铁章在黑帆港钟表街守钟人手里。"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔（手札笔迹）",
+      "portrait_variant": "cold_veteran",
+      "stage_cue": "手札中页逐月登记七九一年春以来的每具铅棺净重与出城抛尸数。",
+      "ui_event": "show_card:EV-V1-15",
+      "text": "七九一年春起入棺五十四具，暗河只出三十六具，尚余十八活兵锁在西北盐窖。"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "翻到焦边手札末页夹着的银团汇票抄单与密约分账草稿，眼神发冷。",
+      "text": "旧麻风病礼拜堂地底盐窖关着十八名二阶活兵，供马丁内斯抽髓炼药。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "在雪地里低声复核两笔巨额黑钱的来路与经手银团。",
+      "text": "七张美第奇见票即付汇票合计十一万四千银马克，外加北邦协济黑账四万八千二百。"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "把枪箱重新藏妥入夜赶回圣城，从怀里清点拼凑出来的全部流动黄金。",
+      "text": "巴德尔的五金、暗格四金，加上十马克抚恤与巴克零钱，再找托比借五银马克凑足十枚。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "廿二点推开西钟楼六层阁楼木门，将十枚金王冠一字排开在发黑的弹药箱盖上。",
+      "sfx": "coins_row_place",
+      "text": "十枚足金王冠，折整二百银马克，买霍克先生替我跑一趟夜路。"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "weary_cynic",
+      "stage_cue": "叼着旱烟袋从高倍黄铜单筒望远镜后转身，故意踹翻一只满是油污的破军靴。",
+      "text": "小文书深更半夜爬六楼送黄金？老子早不接刺杀神父的买卖了。"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_analytical",
+      "stage_cue": "目光落向墙角七八四年第七军团断刃铁牌，以及老兵后腰垫着絮棉的三枚凸起。",
+      "text": "我不买人命，只买递信的路。七八四年第七军团总参谋长理查德·霍克之子。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "dangerous_still",
+      "stage_cue": "旱烟火头在黑暗里骤亮，唐纳德右手瞬间抠住桌沿黑铁撬棍，杀气刺骨。",
+      "text": "小崽子，是谁教你查到这个死人名字头上的？"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_analytical",
+      "stage_cue": "立在原地纹丝不动，平稳点出老兵腰间忍了八年的暗伤与日常举止。",
+      "text": "你脊椎钉了三颗缚银铆钉，用黄铜望远镜盯死圣庭大殿整整八年。"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "迎着望远镜微弱的反光，直白亮出自己要做的精准外科切割方案。",
+      "text": "我不想挑动北邦和教廷大打出手。我只要马丁内斯独自扛下这口脱出密约的黑锅。"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "指尖轻轻划过桌面十枚金币，把两份情报的受众划得一清二楚。",
+      "text": "四万八千二百假账与盐窖十八个活兵喂给铁公爵特使；十一万四千密汇递给格雷沙姆。"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "guarded_sharp",
+      "stage_cue": "紧盯少年半晌，大拇指抹过那十枚亮澄澄的王冠面额，突然发力拍回九枚。",
+      "sfx": "nine_coins_slide",
+      "text": "这九枚滚回你口袋里！老子只收这一枚金王冠，权当给送信老马添斤草料。"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "alert_focus",
+      "stage_cue": "没有多余推让，利落抓起退回来的九枚金王冠收回内袋。",
+      "text": "那我就省下九金。信写给铁公爵的哪位特使？死信箱设在什么位置？"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "veteran_plotter",
+      "stage_cue": "磕尽烟斗里的冷灰，抬下巴点指脚下黑沉沉的钟楼旋梯底端。",
+      "text": "交给独眼龙冯·布吕歇尔将军。明晚廿点宵禁前塞进钟楼一楼第十二级石阶拐角空心砖缝。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "weary_cynic",
+      "stage_cue": "重新伏到黄铜单筒镜后方调整螺母，声音低沉沙哑。",
+      "text": "记住，用左手反写。只要能把那个老算盘从主席椅上拖进泥坑，这条道我替你压着。"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "走到狭窄旋转木梯口回头致意，眼里没有半丝犹豫。",
+      "text": "一楼第十二级石阶空心砖缝。二十点整之前，货到砖洞。"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "loyal_anxious",
+      "stage_cue": "午夜后回到四号石屋，托比正守着小炭盆发愁那五银马克凑得太急。",
+      "text": "少爷……您这深更半夜带回一箱子土腥气，那五银马克真够派上用场么？"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_analytical",
+      "stage_cue": "先把省回的九枚金王冠锁进床底夹板，摊开桑皮纸用左手夹住廉价鸭毛笔。",
+      "text": "很快连本带利还你十倍。把门栓压紧，明晚无论外面响什么铜哨都别出声。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "左手蘸满粗松烟墨水，稳稳写出第一笔镜像反书的账目数字。",
+      "text": "还剩九枚金王冠在手。明晚廿点一过，轮到马丁内斯主教替这本账坐牢了。"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "determined_quiet",
+      "stage_cue": "默默起身拿湿麻布把门缝漏出去的微弱烛光死死堵严。",
+      "text": "是，少爷。我守在火盆旁边替您烧掉写废的纸边。"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "把八万二、四万八千二与十一万四千三组数字反手写完吹干，收进双层火漆信封。",
+      "text": "三笔一共二十四万四千二百银马克，足够压塌四楼那张橡木书桌。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "拂灭油灯坐在黑暗里，指节轻轻叩击怀中巴德尔那枚歪扭的熟铁圆箍。",
+      "text": "天亮就递刀子。借北邦的铁锤，撬圣庭的锁。"
+    }
+  ]
+}

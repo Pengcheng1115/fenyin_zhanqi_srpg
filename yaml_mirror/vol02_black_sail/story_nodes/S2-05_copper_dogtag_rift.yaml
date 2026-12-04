@@ -1,0 +1,346 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S2-05
+node_type: story_node
+title: 两枚铜铭牌与谁也没戳破的清晨
+source_chapters:
+  - 53
+  - 54
+  - 55
+  - 56
+  - 57
+  - 58
+timeline: 圣历794年5月1日 - 9月28日
+location: 黑鲨海堡三号密室、咸鱼骨客栈石室、古钟楼四层阁楼、翡翠拱廊三号
+est_play_minutes: 6.0
+next_node_id: S2-06
+stage_assets:
+  bg_4k_ids:
+    - BG_CAULDRON_VAULT_THREE
+    - BG_SALTED_FISH_BASEMENT_FORGE
+    - BG_CLOCKTOWER_DAWN_BREAKFAST
+    - BG_MEDICI_AUTUMN_TERRACE
+  bgm_id: BGM_FISSURE_RIFT_AND_GREY_DAWN
+  ambient_sfx:
+    - SFX_ALCHEMY_CAULDRON_BOIL
+    - SFX_DOGTAG_CLINK_RAIN
+    - SFX_SKILLET_FISH_AND_CHIMES
+veo_slots:
+  - slot_id: VEO-S2-05-A
+    trigger_at_line: 4
+    duration_sec: 11
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Dim crimson-lit underground alchemy vault beneath Black Shark Fortress beside six steaming bronze marrow cauldrons, Roland cleanly slicing Appendix Seven out of leather Holy See ledger with a 5-inch surgical scalpel before cutting a half-silvered bronze dogtag reading Sam Jack from corpse net and tucking it into his wet left breast pocket beside an iron ferrule and brass whistle.
+    sfx_notes: Sharp scalpel leather slice, rushing underground seawater surge, faint brass dogtag clink against silver pocket watch.
+  - slot_id: VEO-S2-05-B
+    trigger_at_line: 31
+    duration_sec: 10
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Cold pale grey-blue dawn inside fourth-floor coastal clocktower loft, shifted white linen pillow revealing corner of waxed birch-vellum northern military blueprint marked White Crow 10.15 crimson crosshairs, bandaged hand smoothly sliding blueprint back unseen beneath pillow before sizzling golden yellow croakers pan-fry over iron stove while pale girl slices black rye bread nearby.
+    sfx_notes: Gentle clock pendulum tick, crackling iron skillet lard fry, rhythmic crisp breadknife slice through rye crust.
+ledger_card_refs:
+  - EV-V2-09
+  - EV-V2-10
+state_mutations:
+  purse_note: 结清美第奇甲字暗库6,000银马克：1,800折抵圣座公账，1,200采买军火原料(硝石/浓酸/陨铁砂)，净余3,000银马克(150金王冠)待兑无记名金票；随身樟木箱余2金王冠14银马克。
+  flags_planted:
+    - sacred_blood_same_source_poison_proven
+    - appendix_seven_stolen_exposure_risk
+    - sam_jack_dogtag_pocketed
+    - arthur_roland_ideological_split
+    - white_crow_10_15_blueprint_seen_unspoken
+    - vivian_escape_gray_gull_arranged
+  flags_resolved:
+    - mutual_fishing_bait_planted
+dialogue_lines:
+  - line_no: 1
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: deconstruct_eye
+    stage_cue: 五月一日丑时初，借加尔文压制铁闸哨兵之隙，罗兰闪入黑鲨海堡三号炼药密室六口铜鼎旁。
+    sfx: SFX_ALCHEMY_CAULDRON_BOIL
+    text: 附卷七总账写得再直白不过——本季截获四百一十二具成熟牧群，剥脊留存一百零七具。
+  - line_no: 2
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 罗兰目光钉在“大母炉第七十九号敕令”拉丁朱批上，用五寸解骨刀齐根切下附卷七账页。
+    sfx: SFX_SCALPEL_SLICE
+    text: 百分之三提炼血珍珠献给圣城，剩下九成七尸髓废浆加朱砂还原成一二阶恩赐圣血！同源慢毒！
+  - line_no: 3
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 账末赫然列出内卫核查黑名单：死档库老摩西、零号死婴旧档、老格雷格与理查·霍克。
+    ui_event: "show_card:EV-V2-09"
+    text: 让兵士活肉替菌株温养三年白银晶，再借暗河收割……摩西和格雷格的名字全挂在母卷死档里！
+  - line_no: 4
+    speaker_id: calvin_claudius
+    speaker_name: 加尔文·克劳狄乌斯
+    portrait_variant: horrified_rage
+    stage_cue: 返回溶洞，见哑仆正将师兄朱利安·万斯的遗体勾入熬髓铁钩，加尔文悲怒失控一拳碎石笋。
+    sfx: SFX_STONE_SMASH
+    text: 胡安那帮狗杂种把万斯师兄挂上熬油钩！这哪是升入圣徒殿，分明是拿人当肉猪涮锅！
+  - line_no: 5
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: tactical_calm
+    stage_cue: 警铃骤起，六名裁判所弩手举长叉刺破浑水！罗兰死捂加尔文嘴唇拽入铁网下暗流。
+    sfx: SFX_UNDERWATER_PLUNGE
+    text: 别出声！我用零号逆银压住你二成四银纹共鸣，等长叉从头顶划过去再切铭牌！
+  - line_no: 6
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 冲出排海洞前，罗兰顺手扯断十九岁独子萨姆·杰克与万斯颈间半银化黄铜铭牌。
+    sfx: SFX_DOGTAG_CLINK_RAIN
+    text: 老佩德罗黑船接住了。万斯的圣殿盾牌归你，萨姆·杰克这枚铜牌归我。
+  - line_no: 7
+    speaker_id: calvin_claudius
+    speaker_name: 加尔文·克劳狄乌斯
+    portrait_variant: weeping_silent
+    stage_cue: 加尔文双手捧住缺角的盾形铭牌抵在额前，黑篷渔舟在三点四十五分悄然靠回东礁烂泥湾。
+    ui_event: "show_card:EV-V2-10"
+    text: 北十二辎三营零四一九……铁砧桥瞎眼老杰克等了两年探亲假，等回来的只有半截蜂窝锁骨。
+  - line_no: 8
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 回到咸鱼骨客栈半地下石室，罗兰把萨姆铜牌塞进左胸内袋，紧挨铁杖箍与旧铜哨。
+    text: 人已死了。活人该做的事不是往火盆上撞，而是拿住这页附卷七跟两枚铭牌算总账。
+  - line_no: 9
+    speaker_id: calvin_claudius
+    speaker_name: 加尔文·克劳狄乌斯
+    portrait_variant: wrath_quiet
+    stage_cue: 加尔文抓起五尺重阔剑轰然起身，二阶沸血震得风灯火苗狂摇。
+    sfx: SFX_GREATSWORD_DRAW
+    text: 博尔吉亚银蚀七成八快烂透了！我现在就冲进黑鲨海堡剁下老鲨鱼狗头，连洛伦佐一并宰！
+  - line_no: 10
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: flat_glasses
+    stage_cue: 罗兰坐在炭炉边擦拭丧钟双管枪身，“咔哒”合拢折管机括头也不抬。
+    text: 坐下。四百亲卫加十二名三阶裁判所内卫和十八门重炮，你冲过去只够给人家添半锅骨汤。
+  - line_no: 11
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: determined_prince
+    stage_cue: 亚瑟手按双狮礼仪长剑跨上一步，右手重重压住桌面染血的附卷七原页。
+    text: 罗兰说得对，不可硬闯！我停在三号泊位的白昼之翼号上有二十名死忠近卫骑士！
+  - line_no: 12
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: fervent_idealist
+    stage_cue: 亚瑟金褐眼眸重新燃起孤勇火光，急切向二人摊开全盘计划。
+    text: 连夜控制博尔吉亚父女当人证，天亮起锚北返白石城，请九大选帝侯联名逼教皇召开宗教公审！
+  - line_no: 13
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: hopeful_apprentice
+    stage_cue: 楼梯口的托比屏住呼吸，两眼发亮地转向安静叠起鹿皮绒布的罗兰。
+    text: 罗兰哥，有铁证又有莱昂世子护送，九大选帝侯手里几十万兵马，难不成还怕几个红衣主教？
+  - line_no: 14
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰推了推细铜框眼镜，用两声低叩砧板的轻响彻底熄灭这团火。
+    text: 殿下先算第一笔账。五百金王冠一粒的天价血珍珠，一年流向黑市近百粒，究竟谁买走了？
+  - line_no: 15
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 亚瑟张口结舌卡住喉咙，罗兰盯着他的眼睛一字一句剥开血淋淋的买主名单。
+    text: 买得起一万银马克一粒秘药的，就是南北九邦那些六七十岁、银蚀近七成的选帝侯和铁公爵奥托！
+  - line_no: 16
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: pale_horror
+    stage_cue: 亚瑟浑身猛震——想起两年前老莱昂伯父病危时，康拉德伯爵连夜重金买回的那两只生铅小盒。
+    text: 胡说！铁公爵和我父亲绝不可能明知这是将士脊椎骨髓还拿去延寿！
+  - line_no: 17
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰毫不客气续上第二笔死账，指向去年十一月雪夜递给冯·布吕歇尔的密报。
+    text: 去年我为何删光五百年排尸密约只告马丁内斯贪墨军饷？因为抓个家贼，九邦才能讨回十万军费！
+  - line_no: 18
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: deconstruct_eye
+    stage_cue: 窗外惊雷劈裂暴雨夜空，罗兰双手撑台逼视这位金发世子。
+    text: 今天公开圣血即慢毒，三十万叹息壁垒驻军明早就会哗变砍光贵族和牧师。你父亲是公审，还是先灭我们的口？
+  - line_no: 19
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: bitter_rupture
+    stage_cue: 想起康拉德伯爵锁密约时的冷眼，亚瑟失血般苍白颤抖，却仍咬牙抬起头。
+    text: 就算各邦捂盖子……难道我们要把萨姆的铜牌锁死箱底，继续帮吃人世道挨个拨算盘数银子？！
+  - line_no: 20
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: flat_glasses
+    stage_cue: 罗兰将附卷七锁进樟木箱双层生铅暗底，轻敲枪匣盖板。
+    text: 为了攒够三千杆快枪和百门重炮，活到有本钱把整座圣城屋梁掀翻那天。加尔文，要走跟殿下走。
+  - line_no: 21
+    speaker_id: calvin_claudius
+    speaker_name: 加尔文·克劳狄乌斯
+    portrait_variant: cold_hatred
+    stage_cue: 加尔文低头摸向怀中师兄盾牌与臂上灰白血管，哑声对着旧日同窗吐出十年前血案。
+    text: 七八四年我父连送三封血书求公审救援，只换来联军手令一杯毒酒。我只信罗兰手里的火药和铁剑。
+  - line_no: 22
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: estranged_pride
+    stage_cue: 亚瑟拉起深蓝兜帽遮去湿发与泛红眼眶，一步步走上活板门石阶头也不回。
+    text: 道不同不相为谋。我绝不泄露你们半分，但塞西莉亚和海堡走私线，我按莱昂世子的规矩查封！
+  - line_no: 23
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: coat_rain
+    stage_cue: 凌晨一时十五分，罗兰独自顶着五级风暴走过剧烈摇晃的一号铁索吊桥，登上中礁古钟楼顶层。
+    sfx: SFX_HURRICANE_BRIDGE_CHAINS
+    text: 胸口那枚萨姆铜牌像冰块一样扎人。整座三岛城，竟然连能喘口气的屋檐都找不出几寸。
+  - line_no: 24
+    speaker_id: evelyn_nightcarol
+    speaker_name: 伊芙琳·夜歌
+    portrait_variant: night_gown_lamp
+    stage_cue: 一长一短叩响杉木门，十九岁少女披灰羊毛披肩拉开一尺门缝，目光掠过他满身血腥与海泥。
+    text: 外面风大，先进来把门插上。红泥炭炉上的热水刚烧开。
+  - line_no: 25
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: unmasked_tired
+    stage_cue: 少女半句未问去了何处，取漂白细布和樟脑药酒替他洗净伤口，在腕外系下十字节。
+    text: 这记单手三秒勒紧的十字止血锁扣，只有北境极寒冰原的斥候营才教得出来。
+  - line_no: 26
+    speaker_id: evelyn_nightcarol
+    speaker_name: 伊芙琳·夜歌
+    portrait_variant: quiet_vulnerability
+    stage_cue: 伊芙琳指尖略微发僵却没有拆结，紧接着万斤古铜大钟被雷风撞响，吹破窗栓熄灭油灯。
+    sfx: SFX_GREAT_BELL_AND_BLACKOUT
+    text: 包好了，这两天莫沾海水……别点灯！黑暗里我眼睛缓得慢……
+  - line_no: 27
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: quiet_mercy
+    stage_cue: 纯黑中他精准覆上少女微凉发紧的手背，顺势将因为雪盲而本能僵硬的人拉入怀中。
+    text: 不点灯了。今晚风浪太吵，让我靠一会儿，伊芙琳。
+  - line_no: 28
+    speaker_id: evelyn_nightcarol
+    speaker_name: 伊芙琳·夜歌
+    portrait_variant: unshielded_breath
+    stage_cue: 风声钟响吞没黑暗。少女双臂环住他颈间牙印旧哨，滚烫指腹摸过他心口铜牌，褪下素白睡袍。
+    text: 你左肩胸袋里的铁片硬得硌手……别问明天的账，就让钟摆多响这几息吧。
+  - line_no: 29
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: deconstruct_eye
+    stage_cue: 五月二日凌晨四点五十，青灰晨光落进阁楼。罗兰撑身下床，骤然看见偏斜白枕下露出半角浅黄蜡纸。
+    sfx: SFX_DAWN_SEAGULLS_DISTANT
+    text: 桦树皮纤维北境军用描图纸……黑鲨海堡排海溶洞三维剖面图，朱砂批着白鸦十月十五焚炉绝杀令！
+  - line_no: 30
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 注着不计附带伤亡的爆破准星近在咫尺。罗兰停顿三息，轻柔把图纸推回枕下并替她盖好毯角。
+    text: 原来大婚夜要把半个海港炸沉的绝杀令就押在你枕头底下。先煎好这顿早饭再说。
+  - line_no: 31
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: gentle_facade
+    stage_cue: 卯时二刻铁灶前滋啦冒烟。屏风后伊芙琳指尖微探枕底确认图纸安好，随即披着披肩端刀走近案台。
+    sfx: SFX_SKILLET_FISH_AND_CHIMES
+    text: 醒了？窗栓风吹断了我拿铜丝缠紧，锅里有两条小黄鱼煎好了配黑面包。
+  - line_no: 32
+    speaker_id: evelyn_nightcarol
+    speaker_name: 伊芙琳·夜歌
+    portrait_variant: dawn_soft_smile
+    stage_cue: 她右手虎口厚茧贴住柳叶裁纸刀背，精确切出每片四分之三寸的黑麦面包；罗兰替她掩窗遮光三十度。
+    text: 好，我来切黑面包吧。谢谢你把黄花鱼主刺和细刺全都挑干净了。
+  - line_no: 33
+    speaker_id: evelyn_nightcarol
+    speaker_name: 伊芙琳·夜歌
+    portrait_variant: bitter_warning
+    stage_cue: 吃尽最后一口雪白鱼肉，伊芙琳望向海雾中巡逻的特使快艇，生平头一次直呼其名。
+    text: 罗兰，海下水太脏了。马丁内斯的死账既已平了大半，趁五月中旬顺风船带托比回圣城吧。
+  - line_no: 34
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: flat_glasses
+    stage_cue: 罗兰拿亚麻巾拭净嘴角，把缠着她北境止血结的右手稳稳按在空陶碗沿上。
+    text: 账本上有半笔死账没平完，哪怕刮十二级台风我也绝不合算盘。托比这会儿也迷上了造铜壳。
+  - line_no: 35
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 走到四楼旋梯铜把手旁，罗兰停步背对她，语调平稳温和。
+    text: 锅里还温着半碗鱼汤。等入秋十月份海风寒，夜里开窗小心别伤眼睛，更别闪了左肩。
+  - line_no: 36
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: tactical_calm
+    stage_cue: 辰时二刻回到咸鱼骨半地下工坊，罗兰摔出“丧钟”双管猎铳横上工作台，眸光瞬间沉冷。
+    sfx: SFX_SHOTGUN_ON_BENCH
+    text: 北境和教廷十月十五全要在海堡掀桌子，老摩西和老格雷格的旧档案也在里头。全速升级弹药！
+  - line_no: 37
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: focused_craftsman
+    stage_cue: 十九岁小铁匠双眼布满血丝却透着狂喜，抱出陨铁砂与浓酸玻璃罐。
+    text: 三十发十二号高纯缚银破甲重弹加三枚延时蚀铁酸液雷管！十月十四天亮前我磨烂十指也交工！
+  - line_no: 38
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: morning_robe_abacus
+    stage_cue: 七九四年九月二十八日戌时（大婚前十七天），翡翠拱廊三楼，薇薇安合上甲字秘库账本拨停金算盘。
+    sfx: SFX_GOLD_ABACUS_CLACK
+    text: 分账六千扣除汇入圣城一千八与代购军火原料一千二，甲字暗库整整净存你三千枚银马克。
+  - line_no: 39
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calculating_grim
+    stage_cue: 罗兰铺开手绘《黑帆三岛船坞债务分布图》，用红铅笔在热那亚和金角银团画下大叉。
+    text: 再过十七天塞西莉亚婚礼夜，黑鲨海堡必定起火，老鲨鱼和洛伦佐谁都别想见到十月十六的太阳。
+  - line_no: 40
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: shocked_sharp
+    stage_cue: 薇薇安猛然倾身盯住红叉标记，指腹瞬间绷紧了雪白腕骨。
+    text: 热那亚和金角刚联合押六座深水船坞包销十二万大婚公债！海堡一炸，裁判所舰队十二时辰内封港！
+  - line_no: 41
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰将红笔点死在东礁西礁八座主力修船坞与南洋丁香航线上。
+    text: 提前蓄满四万五千活期现银，十月十六趁全港恐慌按三折地板价抄底，一举吞并博尔吉亚八成船坞！
+  - line_no: 42
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: calculating_widow
+    stage_cue: 血液狂涌耳根，这位无冕女王强抑震颤，当场掏出纯金双尾海马家主密印。
+    sfx: SFX_INK_STAMP_THUD
+    text: 送出三十万级吞并蓝图却不留一分干股，罗兰·维恩，你十月十五之后准备金蝉脱壳了？
+  - line_no: 43
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: flat_glasses
+    stage_cue: 罗兰伸出三根手指，不疾不徐报出三条严丝合缝的生路契约。
+    text: 第一启用你私宅双层夹壁和外科缝合药藏七天；第二调无旗浅水快船灰鸥号蹲守南端红树林暗湾。
+  - line_no: 44
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 罗兰指尖轻点《甲字秘库》小账本末尾，神色波澜不惊。
+    text: 第三，三千银马克全换一百五十枚不记名金票；再备一具焦尸塞进废墟，上报我黑鲨海堡大火殉职。
+  - line_no: 45
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: evening_amber_glass
+    stage_cue: 走到三楼海景露台饮三十年白兰地，薇薇安素手指向西方崖顶亮着孤灯的十八丈古钟楼。
+    sfx: SFX_WINE_POUR_GLASS
+    text: 大婚夜海堡三把火，第三把就藏在钟楼四楼吧？记住，北边冰原的鸟儿胸腔里没有心，别赔掉性命。
+  - line_no: 46
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_glasses
+    stage_cue: 戌时三刻钟声越雾而来，罗兰仰头饮尽琥珀烈酒，按住胸口那枚冰凉的士兵铜牌。
+    text: 老巴德尔教过我规矩——凡是押上性命的赌局，无论对手是谁，枪膛里永远留最后一颗子弹保本。

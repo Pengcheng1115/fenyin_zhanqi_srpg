@@ -1,0 +1,215 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S1-01
+node_type: story_node
+title: 十月煤价与老马修的火漆
+source_chapters:
+  - 1
+timeline: "圣历792年10月16日（周三）15:00 - 19:30"
+location: 圣三一修道院西翼三楼阶梯讲堂 / 西北角慈悲堂停尸房
+est_play_minutes: 3.5
+next_node_id: S1-02
+slice_next_node_id: B1-01
+stage_assets:
+  bg_4k_ids:
+    - BG_AUDIT_LECTURE_HALL
+    - BG_MERCY_HALL_MORTUARY
+  bgm_id: BGM_ASH_AND_LEDGER
+  ambient_sfx:
+    - SFX_AUTUMN_RAIN_STONE
+    - SFX_COAL_WAGON_CREAK
+    - SFX_WATER_DRIP_FILTER
+veo_slots:
+  - slot_id: VEO-S1-01-A
+    trigger_at_line: 0
+    duration_sec: 10
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Cold gothic mortuary stone room lit by dim tallow candles; a thin pale young scribe in ash-grey wool coat and copper-wire flat glasses holds a steel bone probe near a corpse hand under a brass magnifying lens, camera pushes slowly onto a tiny crimson wax fleck with golden mica specks trapped under the thumb nail, somber charcoal slate palette.
+    sfx_notes: Slow water filter drip into stoneware crock, faint wind through vaulted narrow slits.
+ledger_card_refs:
+  - EV-V1-01
+  - EV-V1-02
+state_mutations:
+  purse_note: 初始随身 3 文 + 老巴德尔周薪 6 文 + 煤价贴补 4 文 = 13 铜便士（B1-01 前累积至 38 文）
+  flags_planted:
+    - flag_12th_legion_oats_stopped_7days
+    - flag_matthew_no3_vault_crimson_wax
+    - flag_myrrh_frankincense_3_to_1
+    - flag_balder_80pct_left_amputation
+  flags_resolved: []
+dialogue_lines:
+  - line_no: 1
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 序幕 · 西翼阶梯讲堂
+    portrait_variant: none
+    bg_id: BG_AUDIT_LECTURE_HALL
+    transition_card: |-
+      圣历 792 年 10 月 16 日（周三）下午三点
+      圣三一修道院西翼三楼阶梯教室
+    text: 圣历七百九十二年的第一场霜早落半月，西翼三楼讲堂没点鲸油灯，四十名学徒哈着白气算冷账。
+  - line_no: 2
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 《战时军费决算》
+    portrait_variant: none
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 讲台老助教念出第十二军团季报：阵亡挽马四百一十匹，折补银三千二百八十马克，火铳按旧例核销。
+  - line_no: 3
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    speaker_subtitle: 罗兰·维恩 · 西翼审计院三年级学徒
+    portrait_variant: cold_glasses
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 账面算到了铜便士。可倒推三天草料单，这些战马断死前七天早停发了燕麦。
+  - line_no: 4
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 军粮死马案卷
+    portrait_variant: none
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 罗兰把短鹅毛笔插回牛皮套：要么北境战马学会吃风，要么折价早进了军官私账。
+    ui_event: "show_card:EV-V1-01"
+  - line_no: 5
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    speaker_subtitle: 托比·瓦特 · 北翼军械科学徒，罗兰同屋
+    portrait_variant: worried_eyebrow
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 罗、罗兰，下课我先不去领煤了。昨晚底火药受了潮，得趁炉火没熄赶紧烘烘。
+  - line_no: 6
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    speaker_subtitle: 托比·瓦特 · 北翼军械科学徒，罗兰同屋
+    portrait_variant: worried_eyebrow
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 刚听说下城区黑市烟煤涨到十八文一篓了，上礼拜才十四文！
+  - line_no: 7
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 十月煤价清单
+    portrait_variant: none
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 十八文折一枚半银马克，烧过一冬得花二十银马克，快赶上熟练铁匠两个半月里大半月净薪。
+  - line_no: 8
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    speaker_subtitle: 罗兰·维恩 · 西翼审计院三年级学徒
+    portrait_variant: flat_glasses
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 块煤太贵别买整篓。周末我去瓦砾巷买碎煤泥掺黄土团煤饼，十一文够撑五天。
+  - line_no: 9
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 二十四级青苔石阶
+    portrait_variant: none
+    bg_id: BG_AUDIT_LECTURE_HALL
+    text: 下课铜钟敲响四声。贵族中庭烧着无烟木炭盆，罗兰夹紧旧账，拐进向下的青苔石阶。
+  - line_no: 10
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 转入慈悲堂停尸房
+    portrait_variant: none
+    bg_id: BG_MERCY_HALL_MORTUARY
+    transition_card: |-
+      当日傍晚五点半
+      修道院西北角“慈悲堂”地下停尸房
+    text: 窄铁门推开铰链酸响，屋里飘着石炭酸与尸蜡冷气，墙角炭盆仅余两块残炭。
+  - line_no: 11
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    speaker_subtitle: 老巴德尔 · 慈悲堂验尸官，罗兰养父
+    portrait_variant: stern_coroner
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 把门带上，穿堂风一灌炭烧得快。这破天气冷得直往骨头缝里钻。
+  - line_no: 12
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 梣木假肢与死灰银晶
+    portrait_variant: none
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 老巴德尔右眼早年盲成白翳旧疤，左腿梣木假肢断口泛着八成银蚀死灰，正削着皮垫。
+  - line_no: 13
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    speaker_subtitle: 老巴德尔 · 慈悲堂验尸官，罗兰养父
+    portrait_variant: stern_coroner
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 治安署霍尔刚推来两具淹死鬼，塞了十文。把肠子缝拢，明早拉灰坑销账。
+  - line_no: 14
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    speaker_subtitle: 罗兰·维恩 · 西翼审计院三年级学徒
+    portrait_variant: cold_glasses
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 明白，先滤净井水再动刀。不过三遍木炭生石灰缸，您连一口都不许我沾。
+  - line_no: 15
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 青石解剖台
+    portrait_variant: none
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 罗兰戴上羊皮手套走进内间。第一具是码头苦力很快缝完；掀开第二具麻布时，他停住了手。
+  - line_no: 16
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    speaker_subtitle: 罗兰·维恩 · 西翼审计院三年级学徒
+    portrait_variant: examining_clue
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 掌心白净泡胀，左手两指带鹅毛笔茧……哪个码头苦力整天沾苦槠果铁胆墨？
+  - line_no: 17
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 左肩锁骨致命伤
+    portrait_variant: none
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 他挑起鲸油灯凑近死者左肩：三根肋间肌被带银晶边锋的利爪自上而下瞬间扯断。
+  - line_no: 18
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    speaker_subtitle: 罗兰·维恩 · 西翼审计院三年级学徒
+    portrait_variant: examining_clue
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 肺里半滴河水没有。碎骨缝沾着没药与白乳香——四银马克一盎司的大圣堂贡香。
+  - line_no: 19
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 三号密库火漆碎屑
+    portrait_variant: none
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 右拇指甲缝抠出掺云母金星的朱砂火漆，全城只有审计司本部三号密库用这配方。
+    ui_event: "show_card:EV-V1-02"
+  - line_no: 20
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    speaker_subtitle: 老巴德尔 · 慈悲堂验尸官，罗兰养父
+    portrait_variant: warning_glare
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 霍尔单子写失足溺亡，你的册子就得写失足溺亡。少替死人翻旧账，听清没有？
+  - line_no: 21
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    speaker_subtitle: 罗兰·维恩 · 西翼审计院三年级学徒
+    portrait_variant: deadpan_cold
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 知道。写无名男尸二具，码头溺亡，查无外伤，定于明早掩埋。
+  - line_no: 22
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 六文周薪与四文煤补
+    portrait_variant: none
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 罗兰借洗手把火漆裹入里衬暗袋。外间桌上放着六文周薪和四片啃过边角的薄铜币。
+  - line_no: 23
+    speaker_id: old_balder
+    speaker_name: 老巴德尔
+    speaker_subtitle: 老巴德尔 · 慈悲堂验尸官，罗兰养父
+    portrait_variant: gruff_care
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 煤涨四文，贴你四文。拿笔拿刀的手冻僵了都得抖，滚去买碎煤泥吧。
+  - line_no: 24
+    speaker_id: narrator
+    speaker_name: 旁白
+    speaker_subtitle: 王记煤栈粉笔新价
+    portrait_variant: none
+    bg_id: BG_MERCY_HALL_MORTUARY
+    text: 连兜里三枚旧钱，十三枚微凉铜币攥在巷口。煤栈黑板刚改成烟煤十九文，碎煤泥十一文。

@@ -1,0 +1,352 @@
+schema_version: fenyin-srpg-v1.0
+roster_scope: vol02_black_sail_ch37_to_ch76
+art_style_global_anchor_en: dark Victorian gothic maritime grimdark oil painting, Rembrandt chiaroscuro lighting, heavy impasto brushstrokes, wet salt fog, rusting wrought-iron sea chains, tarnished sterling silver reflections, desaturated charcoal grey and deep abyssal slate palette with crimson wax-seal and cold silver-blue accents, no anime style, no neon lighting, no glossy plastic texture
+characters:
+  - char_id: vivian_medici
+    name_zh: 薇薇安·美第奇
+    name_en: Vivian Medici
+    age_vol2: 26
+    role_vol2: 美第奇银团年轻寡妇家主 / 黑帆港航运盟友
+    faction: 美第奇银团（中立求生资本派）
+    silver_seal_tier: 无印（纯正商贾世家）
+    initial_silver_erosion_pct: 0.0
+    erosion_notes: 未刻录任何银印，体表无银蚀；但长期在20天现金流挤兑危机（日净流出3500至4200银马克）重压下靠浓黑咖啡与算盘强撑。
+    weapons_and_gear:
+      - 13档黑檀木嵌金算盘（可单手盲拨结账与暗扣防身）
+      - 黑丝绒丧服裙摆夹层防身细银针4枚
+      - 美第奇金鹰火漆印章与不记名金票本
+    exclusive_ability:
+      name_zh: 杠杆贴现
+      effect_desc: 战前与战后结算阶段启用：可使用二成现银撬动十倍商船信用额度，战利品按四六分成折现不记名金票，并隐藏我方人员身份印记。
+    visual_anchors_anti_lookalike:
+      height_build: 167cm，肩颈线条清瘦笔直，常保持优雅但戒备的坐姿
+      hair: 栗褐色长卷发，利落地盘成一丝不苟的高发髻，仅留两缕碎发垂在耳际
+      eyes: 琥珀色锐利眼眸，眼下因连续通宵核账带着极淡青影
+      face_marks: 冷白肤色，右耳垂一枚孤零零的黑曜石丧偶耳钉
+      outfit: 维多利亚式高领黑色天鹅绒寡妇长裙，领口与袖口缝着细密却不张扬的银灰滚边，腰悬成串黄铜金库钥匙
+      signature_props: 永远抱在怀里的黑色鎏金边皮革总账本与黑檀木算盘
+    flux_veo_prompt_prefix_en: 26-year-old sharp-eyed aristocrat widow Vivian Medici, chestnut hair pinned in a tight immaculate high chignon, single obsidian stud earring, cold porcelain skin with faint dark circles under amber eyes, high-collar black velvet Victorian mourning gown with silver-grey piping and brass vault keys at waist, hugging a heavy leather ledger and a 13-rod ebony-and-gold abacus, candlelit harbor counting room chiaroscuro, maritime oil painting
+    voice_and_speech_pattern: 语速沉稳带着冷冽的商业精准度，开口必定先把时间期限、利息、违约风险和分成比例算死，绝不说多余废话。
+  - char_id: cesare_borgia
+    name_zh: 切萨雷·博尔吉亚
+    name_en: Cesare Borgia (Old Shark)
+    age_vol2: 60
+    role_vol2: 黑帆港霸主“老鲨鱼” / 西礁黑鲨海堡领主 / 幕后枭雄
+    faction: 黑帆港博尔吉亚海盗贵族集团
+    silver_seal_tier: 三阶灰瞳境（濒临四阶反噬边缘）
+    initial_silver_erosion_pct: 78.0
+    erosion_notes: 全卷初期78%银蚀，强压于体表下；至第59章受毒银母液刺杀与圣婚逼宫双重反噬，一夜白头，银蚀攀升至79%，用手帕咯血时咳出37缕纯银细丝。
+    weapons_and_gear:
+      - 黑铁铸造沉重鲨头拐杖（内藏三棱破甲细刺与缚银配重）
+      - 左手半指小羊皮薄手套（遮掩指节银化钢刺）
+      - 绣满博尔吉亚黑帆徽记的白丝手帕
+    exclusive_ability:
+      name_zh: 深渊潮汐威压
+      effect_desc: 三阶灰瞳境爆发技：消耗10%自身生命或激发银蚀反噬，震荡半径4格内敌军与海水机关，使低阶银印单位强制失衡并显形。
+    visual_anchors_anti_lookalike:
+      height_build: 182cm，宽肩驼背微沉的雄狮老迈体态，肌肉虽枯槁仍极具压迫感
+      hair: 初期灰白杂黑的背梳狮鬃长发，后半卷骤然化为纯雪白银发
+      eyes: 左眼呈死鱼般的灰白色晶体浑浊瞳孔（三阶灰瞳标志），右眼深褐如深海暗礁
+      face_marks: 海风割裂的深重法令纹与左颧骨一道陈年鱼叉旧疤，皮肤泛冷锡灰
+      outfit: 墨黑色呢绒海上领主长呢大衣，肩披灰鼠皮披肩，领口别着一枚冷锻银鲨鱼徽章
+      signature_props: 铁拐杖叩击石阶的闷响，以及沾满银丝血迹的洁白丝绸手帕
+    flux_veo_prompt_prefix_en: 60-year-old ruthless pirate overlord Cesare Borgia nicknamed Old Shark, weathered lion-like physique, swept-back grey-streaked hair turning stark snow-white later, cloudy pale silver-grey left eye and piercing dark brown right eye, harpoon scar on cheekbone, heavy charcoal wool admiral greatcoat with grey fur collar, leaning on an iron-cast shark-head cane, pressing a white silk handkerchief stained with blood and 37 silver filaments to his lips, grimdark maritime oil painting
+    voice_and_speech_pattern: 嗓音像潮水退去时磨碎的鹅卵石，慢而低沉，喜欢用海上贸易、渔网与鲨鱼分食作喻，从不直接喊杀却步步勒紧绞索。
+  - char_id: cecilia_borgia
+    name_zh: 塞西莉亚·博尔吉亚
+    name_en: Cecilia Borgia
+    age_vol2: 18
+    role_vol2: “黑帆新娘” / 老鲨鱼独女 / 青铜海窟管风琴师
+    faction: 黑帆港（受制于博尔吉亚家与教廷联姻棋局）
+    silver_seal_tier: 无印（先天银毒共生体质）
+    initial_silver_erosion_pct: 42.0
+    erosion_notes: 出生即带先天母体银毒共生，血液脉搏呈淡银冷光但不诱发疯癫，靠青铜管风琴次声波与微量圣血结晶抑制。
+    weapons_and_gear:
+      - 青铜海窟24音栓360管巨型海啸管风琴
+      - 贴身藏匿的薄刃银发簪（实为自裁与破局工具）
+      - 调音音叉（可精准敲击辨别水下暗道共鸣）
+    exclusive_ability:
+      name_zh: 海窟次声共鸣
+      effect_desc: 通过青铜管风琴或音叉触发低频声波，侦测全图隐身【折光潜行】刺客位置，并暂时延缓友军单回合银蚀暴走。
+    visual_anchors_anti_lookalike:
+      height_build: 164cm，身姿纤细近乎透明，久居潮湿海窟导致脸色病态苍白
+      hair: 及腰的湿润乌黑长发，发梢微卷带着海盐水汽
+      eyes: 先天双目失明，始终蒙着一条繁复精致的白色手钩棉质蕾丝眼罩
+      face_marks: 颈侧动脉在情绪波动时会隐约透出细若游丝的银蓝色微光脉络
+      outfit: 礼祭级银灰与海藻白相间的丝绸嫁衣式长裙，裙摆常被洞窟潮水打湿，赤足或穿软底布鞋
+      signature_props: 白蕾丝蒙眼带、贴在管风琴象牙键上的苍白修长十指
+    flux_veo_prompt_prefix_en: 18-year-old congenitally blind noblewoman Cecilia Borgia, delicate translucent pale skin with subtle silver-blue pulse lines on her neck, long damp raven hair, intricate white handmade lace blindfold covering her eyes, antique sea-foam white and silver-grey silk bridal gown damp at the hem, slender fingers hovering over ivory keys of a towering oxidized bronze 24-stop sea-cavern pipe organ, cold moonlight through damp sea-cave arches, grimdark oil painting
+    voice_and_speech_pattern: 声线空灵平静得像潮间带的钟声，习惯先侧耳倾听别人脚步声、心跳和金属摩擦频率再开口，对死亡与嫁妆婚约毫无波澜。
+  - char_id: evelyn_nightcarol
+    name_zh: 伊芙琳·夜歌（第二卷双形态）
+    name_en: Evelyn Nightcarol / White Crow
+    age_vol2: 19
+    role_vol2: 日间：港务博物馆古卷抄录员 / 夜间：黑衣刺客“白鸦”
+    faction: 孤狼刺客 / 大陆暗河主图追索者（后阶段与罗兰产生立场碰撞）
+    silver_seal_tier: 三阶巅峰（【折光潜行】全开态）
+    initial_silver_erosion_pct: 15.0
+    erosion_notes: 长期控印极度克制，仅在极光折射潜行时表皮呈微弱灰雾膜；在极地受过重度雪盲症伤损，强暗转强光时存在三四息焦距滞后致命死角。
+    weapons_and_gear:
+      - 日间伪装：厚重黄铜扣古羊皮卷抄本与鹅毛笔盒
+      - 夜间【白鸦】武装：冷锻无声精钢飞刀3柄
+      - 高强细钢绞杀丝（缠于左手无名指银戒暗扣）
+      - 鸦喙哑光黑漆面罩与防水黑革夜行紧身衣
+    exclusive_ability:
+      name_zh: 折光潜行（雪盲滞后）
+      effect_desc: 三阶隐身技能：移动后进入折光光学潜行状态，免疫远程锁定；但若遭闪光火药、镁粉或强聚光照明弹直击，立刻显形且陷入1回合命中减半。
+    visual_anchors_anti_lookalike:
+      height_build: 169cm，极度精瘦灵活如猎隼，重心永远微前倾
+      hair: 日间扎成低垂的浅灰褐色麻花辫藏于头巾；夜间束紧成利落高马尾
+      eyes: 浅灰冰蓝色猫科动物般审视的瞳孔，强光直射下会不受控微眯流泪
+      face_marks: 右手虎口处有常年拉拽硬质弩弦与绞杀钢丝留下的厚实暗褐色老茧（古卷师人设的关键破绽）
+      outfit: 双形态：白昼穿素净米白亚麻修身长裙配细框黄铜圆眼镜；夜晚换涂蜡哑光黑革夜行衣、鸦喙面罩与软底猫爪靴
+      signature_props: 古钟楼 A.V. 695 拓片与深夜悬于钟楼齿轮间的绞杀钢丝
+    flux_veo_prompt_prefix_en: 19-year-old dual-form assassin Evelyn Nightsong alias White Crow, lean agile build, icy pale-grey eyes sensitive to bright flashes, distinctive thick dark callus on right thumb-web from crossbow cords; daytime disguise in off-white linen archivist dress with thin brass round spectacles holding A.V. 695 parchment rubbings; night combat mode in matte black waxed leather stealth suit, raven-beak black mask, silver garrote wire and three matte cold-forged throwing knives amid giant bronze clocktower gears, grimdark oil painting
+    voice_and_speech_pattern: 白昼扮演文员时声音柔和带一点港湾方言的怯意；夜间亮明“白鸦”身份后句式极短、冷硬无情绪起伏，问话直切大陆暗河原图下落。
+  - char_id: lorenzo_monsignor
+    name_zh: 洛伦佐蒙席
+    name_en: Monsignor Lorenzo
+    age_vol2: 50
+    role_vol2: 枢机院驻黑帆港常驻特使 / 港务清关与盐税扼喉者
+    faction: 圣座枢机院财政使团
+    silver_seal_tier: 无印（高级教会文官）
+    initial_silver_erosion_pct: 0.0
+    erosion_notes: 纯文官特使，不碰武器与缚银，依仗教廷文书盖印与港口巡逻舰队施压。
+    weapons_and_gear:
+      - 左手7枚各色宝石纯金戒指
+      - 教廷双头鹰港务扣押封条与海关盐税批文匣
+    exclusive_ability:
+      name_zh: 清关查封令
+      effect_desc: 非战斗政治压迫能力：可冻结商船离港许可与银行贴现配额，需用巨额红封或现银抵扣方能解封。
+    visual_anchors_anti_lookalike:
+      height_build: 173cm，体态微胖圆润，指节养尊处优略显浮肿
+      hair: 地中海式微秃，鬓角修剪得油光水滑
+      eyes: 眼袋深重、总带着虚伪笑意的深棕色小眼睛
+      face_marks: 双下巴与常年抹雪松香粉的红润面颊
+      outfit: 紫红色滚宽金边重磅天鹅绒主教常服，胸前悬沉甸甸的纯金镂空圣徽
+      signature_props: 左手一排反光的七枚宝石金戒、银制雪茄剪与特使委任卷轴
+    flux_veo_prompt_prefix_en: 50-year-old corrupt Vatican port envoy Monsignor Lorenzo, slightly plump soft physique, oiled receding dark hair, rosy powdered cheeks with heavy eye bags, purple velvet cassock with wide gold-brocade trim, heavy gold pectoral cross, seven gleaming jeweled gold rings on his plump left hand tapping a customs seal box, candlelit stone harbor office, maritime grimdark oil painting
+    voice_and_speech_pattern: 永远挂着祈福腔调说最市侩的勒索条件，习惯用“圣座怜悯世人”“按港口旧例”做开场白。
+  - char_id: valerius_bishop
+    name_zh: 瓦莱里乌斯主教
+    name_en: Bishop Valerius
+    age_vol2: 52
+    role_vol2: 圣座异端审判局副座 / 枢机联姻正使（黑帆婚礼主祭）
+    faction: 圣座异端审判局强硬派
+    silver_seal_tier: 三阶高阶（圣殿镇压银印）
+    initial_silver_erosion_pct: 48.0
+    erosion_notes: 身负高阶异端审判银印与圣血秘药抗性支撑，皮肤虽枯瘦灰冷但压制极稳。
+    weapons_and_gear:
+      - 黑曜石嵌纯银长权杖（内置重型缚银击锤核心）
+      - 柏木新郎替身傀儡偶
+      - 36管特制防渗厚铅灵柩
+    exclusive_ability:
+      name_zh: 铅棺镇压律令
+      effect_desc: 在战场上展开圣殿肃正结界，压制范围内银印爆发，并令异端审判庭随行骑士团提升防御。
+    visual_anchors_anti_lookalike:
+      height_build: 184cm，枯瘦笔直如石柱的禁欲派神职身躯
+      hair: 极短的铁灰色圆寸
+      eyes: 毫无怜悯的冷灰色深陷眼窝
+      face_marks: 眉心处有一道灼烧状交叉十字浅痕，下颌棱角如刀削
+      outfit: 绯红色镶金线重型圣礼仪式长袍，外罩防弹镶铁衬里的黑色披风
+      signature_props: 黑曜石嵌银权杖与背后抬行的柏木新郎偶及沉重铅棺
+    flux_veo_prompt_prefix_en: 52-year-old austere Inquisition Vice-Chief Bishop Valerius, tall gaunt upright frame, iron-grey buzzcut, sunken ruthless stone-grey eyes, faint cross-shaped brand between brows, crimson and gold-embroidered ceremonial vestments under a heavy black iron-lined cape, gripping an obsidian-and-silver crosier beside a carved cypress-wood groom effigy and a 36-tube lead coffin, grimdark oil painting
+    voice_and_speech_pattern: 声音像铁砧敲击教堂石壁，冷峻简练，将人口贩卖般的政治联姻和杀人越货统称为“主簿归档”。
+  - char_id: old_pedro
+    name_zh: 老佩德罗
+    name_en: Old Pedro
+    age_vol2: 62
+    role_vol2: 失语采珠老渔民向导 / 东礁暗流引水人
+    faction: 黑帆港底层采珠民 / 罗兰小队隐秘向导
+    silver_seal_tier: 无印（多年深潜银矿毒水导致肢端轻度斑染）
+    initial_silver_erosion_pct: 12.0
+    erosion_notes: 长期下潜死雾海沟边缘采集低质珍珠与沉船废铜，指节与小腿留有淡银灰色水毒斑，舌根被早期教会水警烧烙致哑。
+    weapons_and_gear:
+      - 黑桐油涂漆平底单桅舢板
+      - 鲨鱼皮防滑采珠护指套与生铁撬棍
+      - 带防水牛油火折的铜渔灯
+    exclusive_ability:
+      name_zh: 暗礁潮汐导航
+      effect_desc: 可操控舢板穿过浅礁水障，在B2-02潮汐水窟等水域关卡为我方标示隐藏干礁与沉船弹药箱位置。
+    visual_anchors_anti_lookalike:
+      height_build: 162cm，常年弯腰划桨导致的弓背瘦干水手体型
+      hair: 盐霜结块般的灰白乱发，额头勒着一条发黑粗麻绳
+      eyes: 被海水盐分泡红的白翳浑浊双眼，在夜雾里却极准
+      face_marks: 古铜近黑的皱皮脸庞，说话时只能发出沙哑漏风的“嗬嗬”气音
+      outfit: 洗得发白起毛边的红蓝碎花旧水手亚麻衫（按黑帆港规矩“血不显”）、卷到膝盖的粗麻裤与光脚
+      signature_props: 木桨、黑桐油舢板、装满沉船铜壳与生锈怀表的铁罐
+    flux_veo_prompt_prefix_en: 62-year-old mute veteran pearl-diver guide Old Pedro, hunched sinewy frame, salt-crusted matted grey hair tied with hemp twine, sun-blackened deeply wrinkled face, red-eyed squint, faded washed-out red-and-blue floral sailor linen shirt with rolled trousers and bare calloused feet, steering a black tung-oil wooden sampan with an iron crowbar and brass storm lantern in murky sea mist, maritime grimdark oil painting
+    voice_and_speech_pattern: 无法说话，只通过敲击船帮三下两短的手势、在掌心画潮水线和嘶哑喉音沟通。
+  - char_id: calvin_claudius
+    name_zh: 加尔文·克劳狄乌斯（第二卷成长态）
+    name_en: Calvin Claudius (Vol 2)
+    age_vol2: 21
+    role_vol2: 圣殿协理骑士 / 北境寒鸦山口幸存者
+    faction: 罗兰与第七军团余部核心战友
+    silver_seal_tier: 二阶（重压银印蓄势态）
+    initial_silver_erosion_pct: 24.0
+    erosion_notes: 较第一卷末18%进一步上升至24%；在寒鸦山口雪夜伏击战中左颊被流矢与雪片冻伤割裂，添一道3寸浅疤，右腿旧伤遇湿冷微跛。
+    weapons_and_gear:
+      - 无徽记旧制帝国骑士双手大剑
+      - 带干涸血渍的深灰羊皮军用斗篷
+    exclusive_ability:
+      name_zh: 寒鸦重斩
+      effect_desc: 二阶剑技进化态：以自身增加2%银蚀为代价，对护甲单位打出1.6倍破甲重劈并击退1格。
+    visual_anchors_anti_lookalike:
+      height_build: 183cm，退去贵族温室气息后骨架愈发硬朗消瘦，站姿如标枪
+      hair: 略显凌乱的浅金褐色齐耳短发，额发常沾着雪碴与灰尘
+      eyes: 深蓝灰色的眸子不再带有贵族优越感，只剩审视杀机的沉静
+      face_marks: 左颊新增一道横贯颧骨的三寸浅粉偏白斜疤
+      outfit: 换掉昔日镀金贵族骑士披挂，改穿耐磨深灰粗呢军大衣与擦花旧胸甲
+      signature_props: 斜插在背上的无纹章黑鞘重剑与一壶北境烈性麦酒
+    flux_veo_prompt_prefix_en: 21-year-old battle-hardened knight Calvin Claudius in harsh northern sleet and snow, taller leaner wolfish frame, unkempt sandy-brown short hair, cold slate-blue eyes, new 3-inch pale healed scar across his left cheek, weathered charcoal wool military greatcoat over scuffed plain steel breastplate, carrying an unadorned imperial greatsword in a worn leather scabbard, heavy maritime twilight, grimdark oil painting
+    voice_and_speech_pattern: 言语比第一卷更加简省冰冷，习惯用军伍报数口吻汇报追兵与伤亡，见到罗兰时只在递酒时停顿半秒。
+  - char_id: donald_hawke
+    name_zh: 唐纳德·霍克
+    name_en: Donald Hawke
+    age_vol2: 28
+    role_vol2: 第七军团重甲老兵 / 罗兰胖师兄 / “会走路的攻城锤”
+    faction: 罗兰北上新同伴 / 原帝国第七军团精锐
+    silver_seal_tier: 二阶巅峰（铁壁强体印）
+    initial_silver_erosion_pct: 38.0
+    erosion_notes: 体表下38%重度银蚀依靠惊人体魄与高脂酒肉压制，脊柱骨缝之间由随军铁匠硬生生钉入3颗缚银抑毒大铆钉。
+    weapons_and_gear:
+      - 180斤6道铁箍大橡木朗姆酒桶（平时作盾牌与砸击巨锤）
+      - 藏于酒桶双重底夹层中的784年制式第七军团宽刃断剑
+    exclusive_ability:
+      name_zh: 酒桶铁壁冲撞
+      effect_desc: 凭270斤体重与180斤橡木桶形成移动重掩体，为身后1格友军提供60%减伤掩护，冲撞可震碎木质路障。
+    visual_anchors_anti_lookalike:
+      height_build: 188cm，270斤（约135公斤）如巨熊般圆厚结实但毫不松垮的爆发型胖壮身形
+      hair: 乱蓬蓬的浅红褐色大胡子与短卷毛，总像刚从地窖翻出来
+      eyes: 看似眯成两条缝的绿褐色圆眼，真动杀心时瞳孔骤缩如狼
+      face_marks: 酒糟鼻、粗壮脖颈，若敞开旧皮甲可见后脊背突起的3颗青灰色缚银大铆钉头
+      outfit: 打满补丁的酱褐色水手皮背心、宽腰带挂着1赔8赌场欠条木牌，常年光脚踩裂纹牛皮短靴
+      signature_props: 斜扛在肩头晃荡作响的180斤六铁箍大橡木酒桶与藏在桶底夹层的断剑
+    flux_veo_prompt_prefix_en: 28-year-old colossal bear-like veteran soldier Donald Hawke, 188cm and 270 lbs of dense muscular bulk disguised as jovial fat, bushy reddish-brown beard and messy curls, squinting shrewd hazel eyes, red weathered nose, patched dark brown leather vest over linen shirt, three protruding dull silver suppression rivets barely visible along upper spine collar, lugging a massive 180-lb oak rum barrel bound with six iron hoops hiding a broken Seventh Legion broadsword inside, tavern snowfall dusk, grimdark oil painting
+    voice_and_speech_pattern: 整天嘿嘿傻笑抱怨欠债、酒钱和一赔八的赌场盘口，满口粗俗兵痞玩笑，可一旦拔出桶底断剑便半个字也不废话。
+  - char_id: roland_wynne
+    name_zh: 罗兰·维恩 / 罗兰·巴德尔（第二卷成长态）
+    name_en: Roland Wynne / Roland Bader (Vol 2)
+    age_vol2: 19
+    role_vol2: 圣座审计院从七品驻黑帆港核查专员 / 隐名“罗兰·巴德尔”
+    faction: 罗兰流亡小队 / 圣座审计院（表面职务）
+    silver_seal_tier: 二阶（左胸灰白十字疤 + 右肋半月刀疤）
+    initial_silver_erosion_pct: 14.0
+    erosion_notes: 由第一卷末稳步攀升至14%（第76章末），右肋受伊芙琳飞刀划出半月形新疤；卷末以焦尸假死脱壳，化名“罗兰·巴德尔”携半卷大陆暗河主图北上。
+    weapons_and_gear:
+      - 截短猎枪“丧钟”与三尺放血刺剑
+      - 袖口三寸纯银柳叶薄刃（伪装成审计院裁纸刀）
+      - 沉船铜壳撞针与30发纸壳定装缚银霰弹
+      - 贴身三信物：老巴德尔熟铁拐杖箍、小伊恩旧铜哨、亚瑟双狮镀银怀表
+      - 双层暗底生铅夹层樟木箱（护送圣血母液与无字黑铁筹码）
+    exclusive_ability:
+      name_zh: 纸壳定装齐射
+      effect_desc: S2-06解锁：换装托比改良的纸壳定装缚银霰弹，单回合装填速度提升4倍，配合截短猎枪“丧钟”近距打出破甲重击。
+    visual_anchors_anti_lookalike:
+      height_build: 176cm，肩背因长途护箱与格斗愈发沉稳厚实
+      hair: 海风吹乱的黑发，日间梳理整齐配官帽，夜间压于水手鸭舌帽下
+      eyes: 冷静如港务天平般的深灰眼瞳，白昼架着平光细铜框眼镜
+      face_marks: 日晒褪皮的下颌胡茬，右肋衣物下留有伊芙琳留下的半月形新疤
+      outfit: 双衣橱切换：公干时穿深灰色从七品核查专员官袍与白亚麻衬衫；夜间潜行换穿深炭防水帆布短夹克与红蓝碎花水手亚麻内衬
+      signature_props: 左胸马甲外露的一截双狮镀银怀表链、截短猎枪“丧钟”与生铅暗格樟木箱
+    flux_veo_prompt_prefix_en: 19-year-old sharp-eyed imperial auditor and marksman Roland Wynne alias Roland Bader, 176cm weathered lean-muscular frame, dark hair, cool calculating slate-grey eyes behind thin brass flat-lens spectacles by day, grey Grade-7-Lower auditor robe or charcoal waxed sailor jacket over a red-and-blue floral linen shirt, twin-lion silver pocket watch chain at chest, sawed-off shotgun Death Bell and heavy lead-lined camphor chest, grimdark maritime oil painting
+    voice_and_speech_pattern: 口吻更加冷峻务实，白昼满口圣座公章与勘合账目，夜间只算装填秒数、退潮时刻和现银缺口。
+  - char_id: toby_watt
+    name_zh: 托比·瓦特（第二卷工匠态）
+    name_en: Toby Watt (Vol 2)
+    age_vol2: 17
+    role_vol2: 军火机械师 / 沉船铜壳底火与纸壳定装霰弹发明人
+    faction: 罗兰流亡小队
+    silver_seal_tier: 无印（重度黑油与硝石熏染工匠）
+    initial_silver_erosion_pct: 0.0
+    erosion_notes: 无银印体征，仅因连日拆解沉船铜壳底火与试制纸壳定装霰弹导致十指被硫酸硝石染黄脱皮。
+    weapons_and_gear:
+      - 10银马克预算改造的沉船铜壳撞针步枪试验件
+      - 30发纸壳定装缚银霰弹（装填提速4倍）
+      - 3枚玻璃管延时腐蚀酸液雷管
+    exclusive_ability:
+      name_zh: 战场延时雷管
+      effect_desc: 战中可部署延时酸液雷管或为友军更换纸壳定装霰弹，令火器装填消耗降为原本四分之一。
+    visual_anchors_anti_lookalike:
+      height_build: 169cm，身形单薄却背着超重帆布工具箱，肩膀略歪
+      hair: 戴着带放大镜片旧铜护目镜压住的灰褐卷发
+      eyes: 盯紧引信刻度时泛光的琥珀色小圆眼
+      face_marks: 鼻梁与十指关节处总沾着硝粉、焊锡渍和玻璃划伤细痕
+      outfit: 烤焦多处的牛皮护胸围裙套在盐渍灰衬衫外，腰插各色黄铜卡尺与卷纸筒模
+      signature_props: 装满沉船铜壳底火与纸壳散弹的防潮铁弹药盒
+    flux_veo_prompt_prefix_en: 17-year-old ordnance craftsman Toby Watt, slender frame hunched over brass calipers, curly dusty-brown hair tucked under brass magnifying goggles pushed onto forehead, acid-stained fingers and sulfur smudges on nose, scorched thick leather apron over salt-stained grey shirt, holding rolled waterproof paper-cartridge silver shotgun shells and salvaged shipwreck brass primer caps in a candlelit harbor workshop, grimdark oil painting
+    voice_and_speech_pattern: 语速飞快满嘴公差、雷汞配比和装填秒数，碰到贵重火药和黄铜弹壳就心疼得直搓手。
+  - char_id: arthur_leonhardt
+    name_zh: 亚瑟·莱昂哈特（第二卷特使态）
+    name_en: Arthur Leonhardt (Vol 2)
+    age_vol2: 20
+    role_vol2: 莱昂公国世子 / “白狮号”特使暨南五邦海防协济军费督导官
+    faction: 莱昂公国近卫舰队（中立守序盟友，与罗兰路线在第55至71章分道扬镳）
+    silver_seal_tier: 二阶巅峰（双狮贵族剑术印）
+    initial_silver_erosion_pct: 16.0
+    erosion_notes: 银蚀微升至16%，经一年公国枢密院与南境军团历练，将贵族锐气收敛成深沉内敛的统御威仪。
+    weapons_and_gear:
+      - 双狮镶金近卫细剑与莱昂公国勘合公文匣
+      - “白狮号”海军特使旗印与四名精锐老近卫随行
+    exclusive_ability:
+      name_zh: 双狮督导阵型
+      effect_desc: 二阶指挥光环：令周围2格内我方及莱昂近卫单位命中率提升15%，并承担同窗与平民护送目标的协防掩护。
+    visual_anchors_anti_lookalike:
+      height_build: 182cm，经过海陆军务历练后身姿愈发挺拔威严
+      hair: 浅金色长发，一丝不苟地用一根深蓝色丝带束在脑后
+      eyes: 湛蓝眼眸褪去青涩冲动，转为上位者特有的沉稳冷峻，唯有看见怀表链时流露暖意
+      face_marks: 冷峻端正的贵族轮廓，海风日晒下略带微红肤色
+      outfit: 一袭深蓝色镶银边莱昂公国海军督导官礼服，肩披雪白狐皮披肩
+      signature_props: 腰佩双狮镶金细剑，以及曾送予罗兰同款的双狮家族纹章细节
+    flux_veo_prompt_prefix_en: 20-year-old heir of Leonhardt Principality Arthur Leonhardt, tall commanding posture, pale-gold long hair neatly tied back with a dark navy silk ribbon, calm resolute sapphire-blue eyes, wearing a tailored deep-navy silver-trimmed Leonhardt naval supervisor uniform draped with a white fox-fur shoulder cloak and carrying a twin-lion gold-inlaid rapier on the White Lion flagship deck, grimdark maritime oil painting
+    voice_and_speech_pattern: 语气温和清朗而自带上位者分寸感，即便遭遇两名审计院同窗埃米尔与亨利克阵亡的打击，仍坚持从体制内部改良烂规矩。
+  - char_id: pablo_eel
+    name_zh: 独眼鳗巴勃罗
+    name_en: Pablo the One-Eyed Eel
+    age_vol2: 48
+    role_vol2: 黑帆港东礁水下黑市“暗海”掌柜 / 血珍珠中间人
+    faction: 黑帆港地下黑市中间商
+    silver_seal_tier: 一阶（伪装低阶海盗印）
+    initial_silver_erosion_pct: 18.0
+    erosion_notes: 右臂有早年私运掺杂灰油脂银锭灼出的硬皮银斑。
+    weapons_and_gear:
+      - 黑市验银天平与强酸试金石
+      - 藏在鱼篓下的双管短火铳
+    exclusive_ability:
+      name_zh: 暗海黑市行话
+      effect_desc: 提供500金王冠级“血珍珠”禁忌情报与低价走私废铅渠道，但每句情报皆带两分真三分假。
+    visual_anchors_anti_lookalike:
+      height_build: 170cm，滑溜弯腰的水市商贩身材
+      hair: 油腻束起的花白发辫
+      eyes: 左眼罩着一块黑鲨鱼皮眼罩，右眼滴溜溜盘算货价
+      face_marks: 从右眉骨斜拉到嘴角的陈年弯刀疤
+      outfit: 沾满鱼鳞盐渍的厚油布风衣，腰悬生锈铁秤砣
+      signature_props: 装着活人脊髓结晶“血珍珠”的小铅盒与玻璃试酸管
+    flux_veo_prompt_prefix_en: 48-year-old shady underwater black-market broker Pablo the Eel, wiry hunched posture, greasy grey-streaked ponytail, black sharkskin eyepatch over left eye, diagonal cutlass scar across right cheek, salt-encrusted oilskin coat, weighing a luminous crimson Blood Pearl fragment beside acid bottles in a damp lantern-lit smugglers grotto, grimdark oil painting
+    voice_and_speech_pattern: 像讨价还价的鱼贩一样连珠炮似地报出500金王冠、1成抽头和黑市禁忌，见钱眼开却极其畏惧老鲨鱼。
+  - char_id: one_ear_morton
+    name_zh: 独耳莫顿
+    name_en: One-Ear Morton
+    age_vol2: 45
+    role_vol2: 黑帆港地下军火与假证件掮客
+    faction: 黑帆港军火黑市
+    silver_seal_tier: 无印（老炮手）
+    initial_silver_erosion_pct: 0.0
+    erosion_notes: 右耳早在早年高爆黑火药炸膛事故中掀掉，只剩一圈凹凸焦疤。
+    weapons_and_gear:
+      - 120斤防水油布裹硝化炸药包货栈
+      - 200发重型破甲缚银独头弹
+      - 北四邦矿务局伪造铜模钢印全套
+    exclusive_ability:
+      name_zh: 重火力黑市打包
+      effect_desc: 战前筹备期（S2-08）消耗2500银马克全套购入北上重型破甲弹药、炸药与伪造矿务押运通行证。
+    visual_anchors_anti_lookalike:
+      height_build: 175cm，干瘦精悍、指节缺半截小指
+      hair: 压低在左耳侧的破毡帽下乱发
+      eyes: 常年验火药养成的微眯鹰眼
+      face_marks: 缺掉右耳廓后留下的扭曲炸伤耳洞与火药黑斑
+      outfit: 涂腊帆布工装与挂着全套造假印章的皮围腰
+      signature_props: 沉重的硝化炸药板条箱、重铅弹箱与盖着蓝印的矿务局通行令
+    flux_veo_prompt_prefix_en: 45-year-old underground arms dealer One-Ear Morton, wiry scarred frame, missing right ear leaving a ragged blast scar, gunpowder-speckled jaw, squinting sharp eyes under a battered felt cap, waxed canvas work coat, stamping forged northern mining-bureau transit papers next to crates of waterproof nitroglycerin sticks and heavy silver-jacketed armor-piercing slugs, dim warehouse oil painting
+    voice_and_speech_pattern: 嗓门因半聋偏大，谈买卖只认现票和火药当量，顺嘴捎带一两句北境风雪阻路的免费情报。

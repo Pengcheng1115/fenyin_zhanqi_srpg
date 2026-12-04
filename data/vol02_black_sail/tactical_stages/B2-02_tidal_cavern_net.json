@@ -1,0 +1,682 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "stage_id": "B2-02",
+  "node_type": "tactical_stage",
+  "title": "B2-02 五月大潮夜潜：拦尸铁网与泄洪死逃",
+  "source_chapters": [
+    52,
+    53
+  ],
+  "timeline": "圣历794年5月1日 23:25 - 02:15（西礁黑鲨海堡水下潮汐溶洞）",
+  "location": "西礁黑鲨海堡“鲨鱼嘴”裂口 · 一线天石拱 · 三重拦尸铁网闸室",
+  "est_play_minutes": 14,
+  "next_node_id": "W2-02",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "bg_b2_02_tidal_cavern_arch_4k",
+      "bg_b2_02_corpse_net_sluice_4k"
+    ],
+    "bgm_id": "bgm_b2_tidal_cavern_stealth",
+    "ambient_sfx": [
+      "subterranean_spring_tide_roar",
+      "brass_capstan_chain_rattle",
+      "wet_corpse_net_creak"
+    ]
+  },
+  "map_spec": {
+    "width": 16,
+    "height": 12,
+    "biome": "tidal_sea_cavern_sluice",
+    "ascii_rows": [
+      "################",
+      "#~~~=#....=.GGM#",
+      "#==TT#.S..=.NNM#",
+      "#=TTT..T..=NNN.#",
+      "#=TTTTT...TNNN.#",
+      "#~~TT#..S.==NN.#",
+      "#~~==#.T....=..#",
+      "#~~~~=...S.....#",
+      "#~~~~~~T.T..==E#",
+      "#~~~~~~~T..T.EE#",
+      "#~~~~~~~~~~~TTE#",
+      "################"
+    ],
+    "legend": {
+      "#": {
+        "name": "潮汐海蚀岩壁",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      "~": {
+        "name": "奇偶潮汐潜游深水道",
+        "passable": true,
+        "cover_def": 0,
+        "move_cost": 2,
+        "destructible": false
+      },
+      "T": {
+        "name": "涨退潮露头滑礁（偶回合漫水）",
+        "passable": true,
+        "cover_def": 1,
+        "move_cost": 1,
+        "elevation": 1,
+        "destructible": false
+      },
+      "=": {
+        "name": "闸室青石拱墙",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      ".": {
+        "name": "海堡水牢青石栈道",
+        "passable": true,
+        "cover_def": 0,
+        "move_cost": 1,
+        "elevation": 1,
+        "destructible": false
+      },
+      "S": {
+        "name": "挂索铜铃警哨柱与脆弱钟乳石",
+        "passable": false,
+        "cover_def": 2,
+        "move_cost": 99,
+        "destructible": true,
+        "hp": 12
+      },
+      "N": {
+        "name": "三重倒刺拦尸铁网",
+        "passable": true,
+        "cover_def": 2,
+        "move_cost": 2,
+        "destructible": false
+      },
+      "G": {
+        "name": "青铜绞盘与三丈铁闸",
+        "passable": false,
+        "cover_def": 3,
+        "move_cost": 99,
+        "destructible": false
+      },
+      "M": {
+        "name": "沉尸淤泥泄洪道",
+        "passable": true,
+        "cover_def": 1,
+        "move_cost": 2,
+        "destructible": false
+      },
+      "E": {
+        "name": "潜泳出洞暗流水道",
+        "passable": true,
+        "cover_def": 1,
+        "move_cost": 1,
+        "destructible": false
+      }
+    },
+    "special_zones": [
+      {
+        "zone_id": "one_line_sky_arch",
+        "name": "一线天潜行石拱门",
+        "coords": [
+          [5, 3],
+          [5, 4],
+          [6, 2],
+          [6, 5]
+        ],
+        "effect": "左右两名一二阶【银骨】暗哨右腕与腰带挂四尺二寸及三尺八寸铜警报丝，须卡大潮浪响一息静音截杀"
+      },
+      {
+        "zone_id": "triple_barbed_corpse_net",
+        "name": "三重倒刺拦尸铁网",
+        "coords": [
+          [12, 2],
+          [13, 2],
+          [11, 3],
+          [12, 3],
+          [13, 3],
+          [11, 4],
+          [12, 4],
+          [13, 4],
+          [12, 5],
+          [13, 5]
+        ],
+        "effect": "网挂百余具半银化矿奴浮尸，可摸取北军【萨姆·杰克】与【朱利安·万斯】铜铭牌并切下三号公事房《附卷七》底页"
+      },
+      {
+        "zone_id": "sluice_flood_escape_trench",
+        "name": "三号闸泄洪暗道出口",
+        "coords": [
+          [14, 8],
+          [13, 9],
+          [14, 9],
+          [14, 10]
+        ],
+        "effect": "凌晨一点十五分闸门开启泄洪淹没全洞前，全员须取证并潜入东南方深水暗流口脱身"
+      }
+    ]
+  },
+  "units_player": [
+    {
+      "id": "roland_wynne",
+      "name": "罗兰",
+      "role": "无声潜行突击手兼取证官",
+      "spawn": [2, 3],
+      "stats": {
+        "hp": 60,
+        "atk": 21,
+        "def": 10,
+        "mov": 4,
+        "rng": 2,
+        "facing": "east",
+        "silver_seal_tier": 1,
+        "initial_silver_erosion": 0,
+        "weapon": "墨鱼汁涂黑鲨油潜泳衣 + 防水鲸尿泡【丧钟】 + 老巴德尔断杖铜箍"
+      },
+      "skills": [
+        {
+          "skill_id": "anatomical_dissection_strike",
+          "name": "潮汐卡拍无声抹喉",
+          "type": "active",
+          "range": 1,
+          "effect": "趁第三道涨潮巨浪撞岩掩声，从一线天石拱背刺暗哨颈椎，不触动铜丝警铃"
+        },
+        {
+          "skill_id": "deconstruct_eye_awakening",
+          "name": "解构之瞳 · 警报线识破",
+          "type": "active",
+          "range": 3,
+          "cooldown_turns": 1,
+          "effect": "识破四尺二寸警报铜丝与一丈二尺水下探尸铁矛死角，先手点杀破防"
+        }
+      ]
+    },
+    {
+      "id": "calvin_claudius",
+      "name": "加尔文",
+      "role": "二阶巅峰重剑护卫（24% 银蚀克制态）",
+      "spawn": [2, 4],
+      "stats": {
+        "hp": 72,
+        "atk": 24,
+        "def": 15,
+        "mov": 4,
+        "rng": 1,
+        "facing": "east",
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 24,
+        "weapon": "浸油布条裹刃五尺大剑 + 四爪铁钩"
+      },
+      "skills": [
+        {
+          "skill_id": "heavy_overhead_cleave",
+          "name": "裹布重剑沉劈",
+          "type": "active",
+          "range": 1,
+          "cost_erosion": 2,
+          "effect": "二阶 24% 银蚀重劈砸开铁锚绞链与持矛巡逻长官，暴走临界需罗兰压水抑印"
+        },
+        {
+          "skill_id": "crack_armor_force",
+          "name": "银骨硬撼 · 断矛",
+          "type": "active",
+          "range": 1,
+          "cost_erosion": 4,
+          "cooldown_turns": 2,
+          "effect": "硬吃一丈二尺探水铁矛反震斩断矛杆，无视 45% 正面防具减伤"
+        }
+      ]
+    },
+    {
+      "id": "old_pedro",
+      "name": "老佩德罗",
+      "role": "失语采珠向导（黑桐油舢板水手）",
+      "spawn": [1, 5],
+      "stats": {
+        "hp": 46,
+        "atk": 12,
+        "def": 8,
+        "mov": 5,
+        "rng": 1,
+        "facing": "east",
+        "silver_seal_tier": 0,
+        "initial_silver_erosion": 12,
+        "weapon": "油皮裹铁木桨 + 红蓝碎花旧渔衫 + 生铁撬棍"
+      },
+      "skills": [
+        {
+          "skill_id": "tidal_channel_oar_ferry",
+          "name": "黑舢板暗流稳桨",
+          "type": "active",
+          "range": 2,
+          "effect": "免疫深水与退潮滑礁额外移动惩罚，在沉水区域替全队标明避浪锚位"
+        }
+      ]
+    }
+  ],
+  "units_enemy": [
+    {
+      "id": "silver_bone_diver_left",
+      "name": "一线天左壁【银骨】暗哨",
+      "role": "二阶水窟潜哨",
+      "spawn": [6, 2],
+      "stats": {
+        "hp": 38,
+        "atk": 16,
+        "def": 10,
+        "mov": 3,
+        "rng": 1,
+        "facing": "west",
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 34,
+        "weapon": "分水短刺 + 右腕四尺二寸铜警线"
+      },
+      "skills": [
+        {
+          "skill_id": "alarm_tether_yank",
+          "name": "断腕拉铃",
+          "type": "active",
+          "range": 1,
+          "effect": "临死前试图猛拉四尺二寸黄铜警报丝，须在奇偶大潮哨隙一击毙命"
+        }
+      ]
+    },
+    {
+      "id": "silver_bone_diver_right",
+      "name": "一线天右壁【银骨】暗哨",
+      "role": "二阶水窟潜哨",
+      "spawn": [6, 5],
+      "stats": {
+        "hp": 38,
+        "atk": 16,
+        "def": 10,
+        "mov": 3,
+        "rng": 1,
+        "facing": "west",
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 34,
+        "weapon": "分水短刺 + 左腰三尺八寸铜警线"
+      },
+      "skills": [
+        {
+          "skill_id": "alarm_tether_yank",
+          "name": "腰带扯铃",
+          "type": "active",
+          "range": 1,
+          "effect": "若未在一回合内清除，将拉响挂满铜铃的警戒网引来全洞巡逻"
+        }
+      ]
+    },
+    {
+      "id": "sluice_crossbow_guard_1",
+      "name": "闸室上层铁弩手",
+      "role": "博尔吉亚水牢守卫",
+      "spawn": [9, 2],
+      "stats": {
+        "hp": 34,
+        "atk": 17,
+        "def": 9,
+        "mov": 3,
+        "rng": 3,
+        "facing": "west",
+        "silver_seal_tier": 1,
+        "initial_silver_erosion": 18,
+        "weapon": "防水涂油手摇硬弩"
+      },
+      "skills": [
+        {
+          "skill_id": "crossbow_water_bolt",
+          "name": "水窟强弩斜射",
+          "type": "active",
+          "range": 3,
+          "effect": "居高临下点射潜出水面的目标"
+        }
+      ]
+    },
+    {
+      "id": "sluice_crossbow_guard_2",
+      "name": "闸室南栈硬弩手",
+      "role": "博尔吉亚水牢守卫",
+      "spawn": [9, 5],
+      "stats": {
+        "hp": 34,
+        "atk": 17,
+        "def": 9,
+        "mov": 3,
+        "rng": 3,
+        "facing": "west",
+        "silver_seal_tier": 1,
+        "initial_silver_erosion": 18,
+        "weapon": "防水涂油手摇硬弩"
+      },
+      "skills": [
+        {
+          "skill_id": "crossbow_water_bolt",
+          "name": "礁顶压制箭雨",
+          "type": "active",
+          "range": 3,
+          "effect": "封锁通往拦尸铁网中段的礁台通道"
+        }
+      ]
+    },
+    {
+      "id": "sluice_patrol_officer",
+      "name": "长矛巡水卫队长",
+      "role": "一丈二尺探尸巡逻官",
+      "spawn": [10, 7],
+      "stats": {
+        "hp": 54,
+        "atk": 19,
+        "def": 12,
+        "mov": 3,
+        "rng": 2,
+        "facing": "west",
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 30,
+        "weapon": "一丈二尺探水铁长矛"
+      },
+      "skills": [
+        {
+          "skill_id": "long_probe_thrust",
+          "name": "丈二铁矛探水捅刺",
+          "type": "active",
+          "range": 2,
+          "effect": "持长矛沿淤泥水塘逐寸向下猛刺，防止潜泳者贴底躲藏"
+        }
+      ]
+    },
+    {
+      "id": "alchemy_deacon_juan",
+      "name": "“白手套”炼金执事胡安",
+      "role": "三号水牢熔银公事房督官",
+      "spawn": [14, 3],
+      "stats": {
+        "hp": 64,
+        "atk": 20,
+        "def": 11,
+        "mov": 3,
+        "rng": 2,
+        "facing": "west",
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 40,
+        "weapon": "防腐鸟嘴面罩 + 镀银手术锯 + 三十六粒血珍珠账册"
+      },
+      "skills": [
+        {
+          "skill_id": "corpse_drain_order",
+          "name": "拉闸放尸指令",
+          "type": "active",
+          "range": 2,
+          "effect": "清点拦尸网新捞起的 112 具半银化矿奴骸骨，并准备落闸放水冲刷淤泥"
+        }
+      ]
+    }
+  ],
+  "units_npc": [
+    {
+      "id": "mute_winch_slave",
+      "name": "纹身哑奴绞盘手",
+      "role": "青铜绞盘苦役见证者",
+      "spawn": [11, 1],
+      "stats": {
+        "hp": 20,
+        "atk": 0,
+        "def": 2,
+        "mov": 0,
+        "rng": 1,
+        "facing": "east",
+        "silver_seal_tier": 0,
+        "non_combatant_observer": true,
+        "status": "十六名哑奴正赤膊摇动四座三千斤青铜绞盘，眼睁睁看着生前同乡撞向铁网"
+      },
+      "skills": []
+    }
+  ],
+  "battle_rules": {
+    "phases": 2,
+    "turn_limit": 12,
+    "victory_conditions": [
+      "奇偶涨退潮下潜入闸室并清理警戒暗哨，于三重拦尸铁网（N）捞取双枚北军铜铭牌及《附卷七》底页",
+      "全员赶在闸门全面泄洪淹没全洞前潜入东南方暗流脱逃口（E）生还"
+    ],
+    "defeat_conditions": [
+      "罗兰、加尔文或老佩德罗任意一人战死或被泄洪急流困死在闸室",
+      "超过 12 回合三丈青铜水闸彻底锁死泄洪，全洞彻底灌满海啸潮水"
+    ],
+    "silver_ammo_economy": {
+      "starting_silver_piercing_slugs": 2,
+      "waterproof_whale_bladder_shells": 4,
+      "red_phosphorus_fire_oil_bottles": 4,
+      "note": "未到最后关头不得击发火铳或丢火油，需靠刀刃无声突破一线天石拱"
+    }
+  },
+  "map_gimmicks": [
+    {
+      "gimmick_id": "odd_even_tidal_shift",
+      "name": "奇偶回合五月大潮涨落",
+      "trigger": "每回合交替阶段",
+      "rule": "奇数回合为 01:15 退潮露礁期（T 格干爽，移动消耗 1）；偶数回合大潮倒灌淹水（T 格淹入齐腰海水，移动消耗 2，且重伤浮尸加速拍打拦尸铁网）。"
+    },
+    {
+      "gimmick_id": "stealth_wire_alert",
+      "name": "铜丝警报网与钟乳石破潜",
+      "trigger": "未静音击杀一线天暗哨或强行破开警哨柱（S）时",
+      "rule": "一线天石拱两名【银骨】暗哨吊着 4 尺 2 寸与 3 尺 8 寸细铜警报丝；一击未能秒杀或撞倒钟乳石，立刻惊动巡水卫队长携丈二铁矛全洞搜水。"
+    },
+    {
+      "gimmick_id": "sluice_gate_flood_countdown",
+      "name": "三千斤青铜铁闸泄洪倒计时",
+      "trigger": "进入第 7 回合或胡安下令拉闸后",
+      "rule": "三丈高青铜铁闸升起五尺，浑浊潮水裹挟一百三十八具与一百一十二具半银化矿奴浮尸冲过闸门，玩家须完成取证后沿第三道泄洪淤泥槽（M -> E）潜水逃出生天。"
+    }
+  ],
+  "mid_battle_dialogue": [
+    {
+      "trigger_id": "turn_1_tide_infiltration",
+      "condition": "第1回合开始潜入鲨鱼嘴石拱时",
+      "lines": [
+        {
+          "speaker_id": "old_pedro",
+          "speaker_name": "老佩德罗",
+          "text": "（三长两短敲击黑桐油舢板船帮，比出三指示意第三道大浪掩声）"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "一点十五分退潮一丈二尺。一线天两侧站着二阶银骨，腕上拴着铜丝。"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "五尺大剑已用浸油灰布缠死反光。左边那个交给我，不让铜铃响半声。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "三秒浪啸窗口内抹喉，再顺手托住他们往里垂的四尺铜丝。下水。"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "银蚀压在二十四成。记住，别让血水漂到里面去。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "sluice_open_corpse_net",
+      "condition": "玩家推进至闸室中部（x>=7）目睹青铜绞盘拉闸与浮尸撞网",
+      "lines": [
+        {
+          "speaker_id": "alchemy_deacon_juan",
+          "speaker_name": "“白手套”胡安",
+          "text": "三千斤青铜闸升够五尺就行！十六个哑奴看紧绞盘，清点这一批水下捞骨。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "一百一十二具，加上上月一百三十八具……半银化的黑脊髓全卡在第一道网！"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "看最东边那具缺左臂的尸身！麻袋口挂着一块索伦北十二军团铜铭牌！"
+        },
+        {
+          "speaker_id": "alchemy_deacon_juan",
+          "speaker_name": "“白手套”胡安",
+          "text": "记上四月账册：三百四十斤人骨髓，产三十六粒血珍珠与四千八百份缓毒圣血。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "老巴德尔、老格雷格、理查·霍克……连胡安的草纸底账里都有他们的编号。"
+        },
+        {
+          "speaker_id": "old_pedro",
+          "speaker_name": "老佩德罗",
+          "text": "（哑着嗓子指向二号铁网下露出的生锈怀表与半截麻衣角，浑身剧烈发抖）"
+        }
+      ]
+    },
+    {
+      "trigger_id": "stalactite_alert_calvin_flare",
+      "condition": "警哨柱（S）碎裂或第6回合巡水卫队长携丈二铁矛搜洞",
+      "lines": [
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "槽！踩滑摔碎了这根水下钟乳石！三号哨位拉响铁警铃了！"
+        },
+        {
+          "speaker_id": "sluice_patrol_officer",
+          "speaker_name": "长矛巡水卫队长",
+          "text": "水底有人！一丈二尺探水铁矛全给我扎进泥槽！刺死活口重赏！"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "左脸这道三寸旧疤在发烫……二十四成银蚀压不住了——"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "别开银印！死死抱住水底岩柱，用我的左胸逆银髓贴住你腕脉憋气！"
+        },
+        {
+          "speaker_id": "sluice_crossbow_guard_1",
+          "speaker_name": "闸室上层铁弩手",
+          "text": "水泡怎么断在铁网底下？胡安执事，要不要直接放完水冲进死雾海？"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "（借丈二铁矛拔起的空隙摸近铁网，咬牙用匕首一刀割断铭牌麻绳）"
+        }
+      ]
+    },
+    {
+      "trigger_id": "corpse_net_evidence_seized",
+      "condition": "抵达拦尸铁网区（x>=11）或击倒胡安取得《附卷七》底页",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "萨姆·杰克，北XII-辎三-0419；朱利安·万斯，S-III-089。两枚铜铭牌拿到了。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "顺手撕下案头《附卷七》最底一页与四月熔银总账，塞进防水羊皮筒。"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "纸上写着【老巴德尔 774】……老导师根本不是在灰塔后巷自然老死——"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "现在不是吊丧的时候。三号水闸铁栓已经全开了，千吨海水倒灌进来了！"
+        },
+        {
+          "speaker_id": "alchemy_deacon_juan",
+          "speaker_name": "“白手套”胡安",
+          "text": "水底下有盗账鬼！快放下绞盘！把三道铁网连人带尸统统搅碎！"
+        },
+        {
+          "speaker_id": "old_pedro",
+          "speaker_name": "老佩德罗",
+          "text": "（抓起生铁撬棍狂敲船沿指向东南方第三层铁网下方的沉尸淤泥泄洪口）"
+        }
+      ]
+    },
+    {
+      "trigger_id": "victory_dive_escape",
+      "condition": "全员抵达暗流脱逃口（E）或击破封锁达成胜利",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "第三道泄洪细铜网底部已被浮尸冲开二尺豁口！抓紧大剑刀鞘，跟着浪冲出去！"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "水下冰得像寒鸦山口！我垫后挥剑斩开这批纠缠腐尸——你们先钻出洞口！"
+        },
+        {
+          "speaker_id": "old_pedro",
+          "speaker_name": "老佩德罗",
+          "text": "（一口憋足深气，反手划断舢板缆绳，硬生生撑着船头顺着退潮暗流撞出洞口）"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "两枚铜铭牌还在胸口。胡安的三号熔炉、四月账册和三百四十斤人骨髓，全算账。"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "text": "等血水退干净……这笔七百七十四号的血账，我们得亲自烧到老鲨鱼主堡里。"
+        }
+      ]
+    }
+  ],
+  "veo_cutin_slots": [
+    {
+      "slot_id": "veo_b2_02_corpse_net_revelation",
+      "trigger_ref": "sluice_open_corpse_net",
+      "duration_sec": 12,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Subterranean sea cavern beneath Black Shark Fortress during midnight astronomical spring tide: massive 3-zhang oxidized bronze sluice gate groaning open as 16 tattooed mute slaves crank four bronze capstans; a foaming black deluge washes 112 half-silvered stiff corpses slamming hard against triple-layered barbed iron corpse nets; perched silently in deep ink-dark water clinging to wet stalactites are 19-year-old Roland in squid-inked sharkskin wetsuit, scarred 21-year-old knight Kalvin clutching a cloth-wrapped 5-ft broadsword, and 62-year-old mute diver Old Pedro wearing his washed-out red-blue floral shirt; in warm sulfur torchlight on the stone ledger platform above, beak-masked white-gloved Deacon Juan checks the ledger of 340-jin human bone marrow and 36 glowing Blood Pearls, bleak gothic maritime oil painting",
+      "sfx_notes": "三千斤青铜绞盘铁链嘎吱崩响，百具浮尸撞击倒刺铁网的沉闷钝音，水底憋气耳鸣与浪潮回荡"
+    },
+    {
+      "slot_id": "veo_b2_02_underwater_spear_escape",
+      "trigger_ref": "corpse_net_evidence_seized",
+      "duration_sec": 10,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Tense underwater chiaroscuro sequence inside the flooded corpse trench: heavy 1.2-zhang iron patrol probes thrust violently down into murky silt millimeters away from Roland and Kalvin pinned behind submerged boulders; faint cold silver-blue veins pulse along Kalvin's forearm under 24 percent silver erosion before Roland grabs his wrist and suppresses the flare; with a sharp dagger stroke Roland slices two tarnished military brass dog tags (Sam Jack and Julian Vance) off stiffened remains and snatches the torn bottom sheet of Appendix VII before diving headfirst through a ripped 2-chi gap beneath the third barbed silt net into open black ocean swell, dark maritime oil painting",
+      "sfx_notes": "探水铁矛扎入礁石水底的闷响，水下水泡翻涌，匕首割断麻绳拉扯铜牌的微颤声，冲破水网入海的轰然水花"
+    }
+  ],
+  "rewards_and_mutations": {
+    "ledger_cards_unlocked": [],
+    "ledger_card_refs": [],
+    "state_mutations": {
+      "calvin_silver_erosion_pct": 24,
+      "flags_planted": [
+        "b2_02_corpse_net_inspected",
+        "sam_jack_julian_dogtags_recovered",
+        "fu_juan_qi_bottom_page_torn",
+        "b2_02_cavern_escaped"
+      ],
+      "recovered_dogtags": [
+        "北XII-辎三-0419 萨姆·杰克",
+        "S-III-089 朱利安·万斯"
+      ]
+    }
+  }
+}

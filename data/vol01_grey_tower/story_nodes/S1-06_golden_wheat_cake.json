@@ -1,0 +1,419 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S1-06",
+  "node_type": "story_node",
+  "title": "善后笔录与胃袋里的金麦饼",
+  "source_chapters": [21, 22, 23, 24],
+  "timeline": "圣历792年11月3日深夜至11月5日凌晨2时45分",
+  "location": "圣城贫民窟暗渠口 -> 审计司四楼 -> 莱昂使馆与石桥 -> 慈悲堂内字四号隔间",
+  "est_play_minutes": 4.6,
+  "next_node_id": "S1-07",
+  "stage_assets": {
+    "backgrounds": [
+      "bg_slum_drain_night",
+      "bg_audit_4f_bare_room",
+      "bg_leon_embassy_hearth",
+      "bg_snow_stone_bridge",
+      "bg_mercy_hall_isolation_shed"
+    ],
+    "bgm_cue": "bgm_cold_abacus_strings",
+    "lighting_palette": "soot_indigo_and_tallow_amber"
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S1-06-01",
+      "trigger_at_line": 1,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Midnight flooded cobblestone alley under a gothic stone culvert in cold winter rain. Twenty dark-steel heavy crossbows catch faint amber lantern reflections around a silver-scaled knight corpse. A gloved hand discreetly picks up a bloodied old brass whistle beside a dropped silver flask in dark water. Low-key charcoal shadows, 35mm realistic cinematography, no text, no spoken dialogue.",
+      "sfx_notes": "heavy crossbow latches, dripping culvert water, faint metal clink"
+    },
+    {
+      "slot_id": "VEO-S1-06-02",
+      "trigger_at_line": 36,
+      "duration_sec": 12,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Dim candlelit stone autopsy shed interior. Fish-bladder gloved fingers guide a narrow five-inch willow scalpel beneath a silver-scaled cervical vertebra. Pale cold optical flash cuts briefly to twelve white porcelain tiles, three-inch silver prison bars, a hollow one-foot silver needle, and a waxed whale-skin cargo tag stamped Medici. Gothic cold realism, no text overlay, no spoken dialogue.",
+      "sfx_notes": "scalpel parting sinew, hollow heartbeat pulse, crackling beeswax"
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V1-12",
+    "EV-V1-13"
+  ],
+  "state_mutations": {
+    "flags_set": [
+      "transcript_signed_top10_merit",
+      "baihe_pact_500yr_revealed",
+      "colin_hidden_scale_autopsy_done",
+      "medici_ambergris_tag_acquired",
+      "golden_wheat_pellet_acquired"
+    ],
+    "inventory_add": [
+      "little_ian_brass_whistle_with_calvin",
+      "golden_wheat_silver_pellet_half",
+      "medici_whale_skin_cargo_tag_iv04"
+    ],
+    "evidence_hidden_in": "《北四邦军粮漕运旧例》牛皮书脊暗槽",
+    "silver_corrosion_pct": 0.0
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "restrained_pale",
+      "stage_cue": "暗渠水花未息，罗兰散去左眼灰白纹路，扶住肋骨断裂的亚瑟轻磕腰甲。",
+      "sfx": "crossbow_cocking",
+      "text": "别动，后墙架了二十张四十磅重弩，弩箭都蘸了纯银水。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "npc_sebastian",
+      "speaker_name": "塞巴斯蒂安",
+      "portrait_variant": "cold_zealot",
+      "stage_cue": "咔嚓扭断溅黑血的二阶斥候颈骨，甩手拂去黑皮袍水珠。",
+      "sfx": "neck_snap",
+      "text": "依七二零年《疫病处理条例》，感染银毒者视同失控，格杀勿论。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "stoic_shadow",
+      "stage_cue": "借扶起小酒壶弯腰入水，指节遮住黑水里滑到脚边的那枚沾血旧铜哨。",
+      "sfx": "water_splash_subtle",
+      "text": "这孩子临死吹了两短一长，是求救哨。"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "masked_kindness",
+      "stage_cue": "站在二十张重弩之后，温和垂目看向伏在科林身后的小伊恩尸体。",
+      "text": "可怜的拾荒儿，按圣城最高抚恤标准拨五枚银马克下葬。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "masked_kindness",
+      "stage_cue": "袖口微抬指向浸泡在污水中的四号银鳞尸身。",
+      "text": "将零三一号封入四号铅缸送慈悲堂，你们四个随我上楼喝姜茶。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "npc_sebastian",
+      "speaker_name": "塞巴斯蒂安",
+      "portrait_variant": "cold_zealot",
+      "stage_cue": "铁门前拦住罗兰与托比，手指按上腰间铁棘杖。",
+      "text": "这两个贫民区出身的见习文书不必进门，留在此处由裁判所清点。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_analytical",
+      "stage_cue": "不动声色将托比半步拽进门洞，与亚瑟同处于弓弩视线之下。",
+      "text": "大人若想问话，不如把我们四人的口供当面拼齐。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "injured_stern",
+      "stage_cue": "按住断了三根肋骨的左胸，剑柄重重磕在黑石门槛上。",
+      "text": "今晚要是少了一个人走进去，明早天亮我就回大使馆调兵查封这扇门。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "masked_kindness",
+      "stage_cue": "四楼简朴值班室烛火微摇，桌上摆着冷燕麦粥、滚烫红糖姜汤与铁胆墨水笔录。",
+      "text": "签下这份《联席追缉善后笔录》，你们便是拦截下城盗墓贼的头等功臣。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "meek_mask",
+      "stage_cue": "扫过甲等前十结业与血誓封口条款，立刻蘸墨写下西翼叁-四十七·罗兰·维恩。",
+      "sfx": "quill_scratch",
+      "text": "能护住圣城夜安是见习文书本分，我这就签字画押。"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "tense_compliant",
+      "stage_cue": "被罗兰铁钳般攥住手腕按进印泥，抖着手在旁压下一枚红指印。",
+      "text": "少、少爷……我也签，我都听审计司和长官的。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "furious_clenched",
+      "stage_cue": "一巴掌扫翻滚烫的红糖姜茶碗，瓷片四溅。",
+      "sfx": "ceramic_shatter",
+      "text": "盗墓贼？那零零七号马库斯四百斤铅棺上的九道抓痕怎么算！"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "furious_clenched",
+      "stage_cue": "抓起十一月三日家书拍在桌上，指节发白。",
+      "text": "零三一号科林是活生生逃出地窖的！四千二百九十二银马克的铅钱又进了谁的口袋？"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "cold_bookkeeper",
+      "stage_cue": "脸上慈和笑意瞬间褪尽，枯瘦手指叩响光滑木桌，语调像算盘冷珠。",
+      "text": "好，既然莱昂家少爷要听真账，我今天给你把底账摊开。"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "cold_bookkeeper",
+      "stage_cue": "竖起枯指在烛火前虚点一笔，吐出北境每年失控的精确人数。",
+      "text": "北境每年失控的一至三阶骑士约一千二百人，死锁纯银牢笼三寸壁厚。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "cold_bookkeeper",
+      "stage_cue": "语速沉冷如铁，逐项报出圣庭财政的真实缺口。",
+      "text": "建笼子配三千守军一年要二百四十万银马克，可十二军团冬饷还差八万。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "bishop_martinez",
+      "speaker_name": "马丁内斯",
+      "portrait_variant": "cold_bookkeeper",
+      "stage_cue": "掀开七九零年密函副本一角，露出冰冷的北四邦联合钢印。",
+      "ui_event": "show_card:EV-V1-12",
+      "text": "七九零年那批铅棺印着北四邦联合钢印，莱昂每年拿三十万银马克防务回扣。"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "shaken_stiff",
+      "stage_cue": "整个人钉在原地，胸口旧伤渗出的黑红血迹晕开在羊皮衫上。",
+      "text": "不可能……我父亲的双手雄狮印，怎么会签在那种排尸调令上……"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "stoic_shadow",
+      "stage_cue": "出楼门时帽檐压低遮住半张雪光下的脸，侧目低声提醒罗兰。",
+      "text": "别管他，明早他回使馆看到的旧档只会比今晚更脏。"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "踩在零下三度的雪水里，指腹摩挲袖中纸片边缘，算出其中违和。",
+      "text": "不对。若排尸真是官方分赃，他何必用灰鹫贪区区四千两百九十二银马克？"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "仰头看向黑沉沉的灰塔四楼窗框。",
+      "text": "而且零零七号死在纯银铅块里，零三一号科林却活着进了内字四号隔间。"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "npc_conrad",
+      "speaker_name": "康拉德伯爵",
+      "portrait_variant": "veteran_noble",
+      "stage_cue": "清晨六点橡木街大使馆，四十八岁的伯爵缺失半截左手无名指，戴黑玛瑙戒。",
+      "text": "这是十六岁海伦娜托人捎的雪貂皮背心和干秋桂，先换下湿衣再看账。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "tense_demanding",
+      "stage_cue": "将罗兰左手反抄的借条清单拍在壁炉旁矮桌上。",
+      "text": "叔父，七九零年那三十七副活体排尸铅棺，真是父亲盖的双头雄狮御印吗？"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "npc_conrad",
+      "speaker_name": "康拉德伯爵",
+      "portrait_variant": "veteran_noble",
+      "stage_cue": "拧开油画后暗锁，取出黑小牛皮密册翻至第十四页。",
+      "sfx": "safe_lock_click",
+      "text": "圣历二百八十年《白河密约》起就这样，七九零年十一月廿四日又续了这页。"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "npc_conrad",
+      "speaker_name": "康拉德伯爵",
+      "portrait_variant": "cold_pragmatic",
+      "stage_cue": "修长缺指划过密册上的三年期合计数字与印章。",
+      "text": "三十七名失控骑士三年预算十一万一千银马克，圣城与北邦五五分摊各出五万五千五。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "npc_conrad",
+      "speaker_name": "康拉德伯爵",
+      "portrait_variant": "cold_pragmatic",
+      "stage_cue": "顺手翻出一张十二月回单，夹起火钳将罗兰的反抄纸页丢进炭火。",
+      "sfx": "paper_burn",
+      "text": "那三十万银马克回扣买了一万二千件羊皮袄和四千支燧发枪，你点过货。"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "npc_conrad",
+      "speaker_name": "康拉德伯爵",
+      "portrait_variant": "grave_stern",
+      "stage_cue": "直视亚瑟发白的眼眸，指出圣城暗渠最终流向的所在。",
+      "text": "暗河往北流六百里出叹息壁垒黑冰大裂谷，年轻骑士猎杀先驱熬脊骨银髓晋升三阶。"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "hollow_despair",
+      "stage_cue": "夜里十一点一刻风雪石桥，亚瑟靠着冰冷栏杆盯住桥下乌黑河面。",
+      "text": "我们流血守住的城墙，地底下流的却是前辈被切碎的骨髓和黑血。"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "从怀里摸出一块硬面包啃了一口，用十五至二十息短促开启眼瞳测试极限后闭目。",
+      "text": "公账归公账，私赃是私赃，别把两笔账混成一锅乱炖。"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "指尖敲打桥栏结霜的石面，语声干脆。",
+      "text": "铺子一年真亏一百万，大掌柜却在后院地窖藏私房金条，这才是内字四号。"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "alert_focus",
+      "stage_cue": "抬起失神的双眼，手掌按向胸口护胸内袋的怀表。",
+      "text": "你是说马丁内斯截留零三一号，根本不在北境和教廷的那份密约里？"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "整好黑呢衣领转身踏入深夜风雪，朝慈悲堂方向独行。",
+      "text": "回使馆装病休养三天，天亮前我去慈悲堂看看那张没交出去的底牌。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "old_balder",
+      "speaker_name": "老巴德尔",
+      "portrait_variant": "sleeping_pain",
+      "stage_cue": "凌晨一点半值班室，胡桃木假肢解放在床头，空苦艾酒瓶旁放着罂粟滴剂。",
+      "text": "呃……左腿像有铁锯拉扯，把酒递过来……"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "stealth_focused",
+      "stage_cue": "替老人掩好粗麻毯，拿三棱骨针探入排水孔，不碰克劳斯火漆便挑开双簧铁锁。",
+      "sfx": "lockpick_double_spring",
+      "text": "老头子今晚睡死过去正好，火漆不能碎，一分一毫都得原样归位。"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "stealth_focused",
+      "stage_cue": "跨入贴着【内字-IV-04·严禁启封】的冰冷隔间，戴上鱼鳔手套抓起五寸柳叶刀。",
+      "text": "第三节颈椎正后方六角银鳞……这是老头子教过却绝不准碰的隐鳞切。"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "解构之瞳_active",
+      "stage_cue": "左瞳灰白纹路缓缓转动，脱去右手鱼鳔，裸指轻触半银化视神经与脊髓膜。",
+      "sfx": "marrow_hum",
+      "text": "让我看看你死前到底在怕谁。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "colin_warr",
+      "speaker_name": "科林·瓦尔",
+      "portrait_variant": "memory_fragment",
+      "stage_cue": "记忆碎片浮现：十二块白瓷砖墙面，三寸纯银笼门锁着同营十二军团失控骑士。",
+      "text": "白瓷砖……没药与白乳香……十二军团的弟兄全被关在银笼里……"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "colin_warr",
+      "speaker_name": "科林·瓦尔",
+      "portrait_variant": "memory_fragment",
+      "stage_cue": "第二段记忆：打补丁的灰麻袍枯手握一尺中空纯银长针，冷冷刺入第三胸椎。",
+      "sfx": "needle_pierce",
+      "text": "每周抽两管脊髓……十月十三暴雨震裂地下蒸汽阀，我咬断老马修喉管才爬出来……"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "shock_suppressed",
+      "stage_cue": "猛然抽手吐出一口带血酸水，借烛光数清第三胸椎与颈椎上的中空针孔。",
+      "text": "七个针孔，前六个已经结痂，第七个未满十五天，他临死前还在被抽血。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "借弩箭贯穿胸腔的口子探入食道钳，从胃袋夹出半粒裹着腐肉的金黄色麦饼丸。",
+      "sfx": "forceps_clink",
+      "text": "枢机院三号炼金室特供，金麦催银药饵——连活体实验的饲料都省到了骨头里。"
+    },
+    {
+      "line_no": 41,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "食道钳顺颈铁项圈断齿再夹，拖出一枚浸血却字迹未糊的防水鲸皮货签。",
+      "ui_event": "show_card:EV-V1-13",
+      "text": "黑帆自由港，美第奇银团第三远洋仓，深海灰琥珀肆号催化原液，索伦内字四号亲收。"
+    },
+    {
+      "line_no": 42,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "用尸蜡严丝合缝封死隐鳞切，擦净柳叶刀与排水锁孔，未留下任何脚印。",
+      "text": "难怪四千两百九十二银马克只是零头，深海灰琥珀肆号才是真正吞银子的黑洞。"
+    },
+    {
+      "line_no": 43,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "凌晨两点四十五分走出停尸棚，没有察觉几滴微弱反银髓液混入了科林渗出的尸液中。",
+      "text": "公账由他们去填，这笔私账——等天亮就从书脊里慢慢开始算。"
+    }
+  ]
+}

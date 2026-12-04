@@ -1,0 +1,322 @@
+schema_version: fenyin-srpg-v1.0
+node_id: S2-07
+node_type: story_node
+title: 薇薇安的船票与分路
+source_chapters:
+  - 69
+  - 70
+  - 71
+timeline: 圣历794年10月16日破晓 — 10月24日清晨
+location: 黑帆港·翡翠拱廊三号密室 / 旧盐滩三号码头与断石桥
+est_play_minutes: 4.9
+next_node_id: W2-03
+stage_assets:
+  backgrounds:
+    - bg_emerald_arcade_lead_alcove
+    - bg_vivian_mahogany_counting_room
+    - bg_old_salt_pier_dawn_fog
+  bgm_cue: bgm_brandy_sutures_and_dawn_harbor
+  lighting_palette: candlelit_crimson_then_cold_fog_blue
+veo_slots:
+  - slot_id: VEO-S2-07-01
+    trigger_at_line: 12
+    duration_sec: 12
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Double-lead hidden stone alcove behind mahogany wardrobe illuminated by low kerosene lamp, woman in white silk slip pouring steaming seventy-proof brandy from crystal bottle directly onto freshly stitched catgut sutures across scarred pale ribs of wounded youth biting iron cane ferrule wrapped in linen, misty dark oil painting realism, 24fps, zero dialogue
+    sfx_notes: 柳叶刮骨刀剥离碎银的微响，白兰地冲刷生肉的滋滋气泡声，羊肠线拉紧十一针
+  - slot_id: VEO-S2-07-02
+    trigger_at_line: 42
+    duration_sec: 13
+    format: 1080p24_av1_opaque_no_dialogue
+    visual_prompt_en: Cold October dawn sea fog enveloping ruined salt-marsh stone bridge, bandaged young noble officer hugging two small black ebony ash urns shaking hands firmly with scarred accountant disguised as stooped salt porter beside creaking wheelbarrow, moored grey brig ship silhouetted in mist offshore, 24fps melancholic realism, zero dialogue
+    sfx_notes: 破旧独轮车轴吱呀响，碎骨海峡清晨潮水拍打断石桥柱，灰鸥号远处轻拉帆索
+ledger_card_refs:
+  - EV-V2-14
+state_mutations:
+  flags_set:
+    - inquisition_martyrdom_faked
+    - roland_alias_bardell_adopted
+    - vivian_acquired_80pct_borgia_docks
+    - emiel_and_henrik_ashes_to_capital
+  inventory_add:
+    - bearer_gold_draft_500_silver_marks_x6
+    - grey_gull_steward_pass_bardell
+    - forged_mining_smith_pass_x2
+  inventory_consume:
+    - broken_seventh_rank_seal_corner
+    - cut_twin_lion_chain_two_cun
+  notes: 总流动资产：六张五百银马克不记名金票（3,000）+备箱两金十四银（54）= 3,054 银马克；亚瑟归北境
+dialogue_lines:
+  - line_no: 1
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 十月十六日破晓，三艘审判庭蒸汽巡洋舰与八艘快船封死三座岛礁与六道吊桥
+    sfx: ironclad_anchor_drop
+    text: 博尔吉亚拽着洛伦佐坠海，瓦莱里乌斯喉中银弩亡；清晨黑帆港被铁甲战舰彻底锁死。
+  - line_no: 2
+    speaker_id: inquisitor_bernardo
+    speaker_name: 贝尔纳多·德·托尔克马达
+    portrait_variant: iron_inquisitor
+    stage_cue: 第四审判庭大法官单手捏起灰鼠科尔献上的半角残破黄铜印，单镜片寒光闪烁
+    text: 从七品勘校印残角……两千银马克悬赏罗兰·维恩首级，掘地三尺搜遍全港医馆。
+  - line_no: 3
+    speaker_id: inquisitor_bernardo
+    speaker_name: 贝尔纳多·德·托尔克马达
+    portrait_variant: cold_threat
+    stage_cue: 铁靴碾过焦黑石渣，指明搜查重心压向美第奇家翡翠拱廊三号
+    text: 这人用三尺刺与双管猎枪，连同六月红礁伏击案并案追缉。十月底前我要看见活口或尸体。
+  - line_no: 4
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 镜头切入翡翠拱廊三号三楼核桃木衣柜后的双层夹铅暗室，一丈二尺见方阴冷潮湿
+    sfx: fever_shallow_breath
+    text: 与此同时，翡翠拱廊三号夹铅暗室里，右肋中刺失血的罗兰高烧过了四十度。
+  - line_no: 5
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: silk_surgical
+    stage_cue: 二十六岁女掌柜素白衬裙卷起衣袖，捏起炭火烤红的银质柳叶刮骨刀
+    text: 伊芙琳那支三阶缚银短刺在你第七与第八肋骨间留了倒钩。再拖三时辰便透入肺叶。
+  - line_no: 6
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: blood_soaked_wound
+    stage_cue: 将裹布的巴尔德铁拐头塞进牙关咬死，右瞳金环勉强聚焦肋骨深处半毫米银刺
+    text: 第七肋骨下缘偏内半分……动手吧。你按我说的角度下刀，别抖。
+  - line_no: 7
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: focused_blade
+    stage_cue: 刮骨刀精准扣响肋骨夹缝，扯出沾血丝的倒钩碎银，随即倾倒半瓶七十度白兰地
+    sfx: brandy_sizzle_groan
+    text: 好一块算盘成精的硬骨头。忍住了，羊肠线缝满十一针我可不补第二针。
+  - line_no: 8
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: watchful_exhausted
+    stage_cue: 少年隔半步守在衣柜暗门边，怀里横着上好纸壳红漆霰弹的丧钟
+    text: 薇薇安小姐，只要外头靴子踏上三楼，我就用红漆霰弹先轰穿衣柜板。
+  - line_no: 9
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 十月二十日贝尔纳多率铁甲兵闯楼搜检，被薇薇安一句诽谤索赔与千马克赌约逼退楼梯口
+    text: 十月二十日审讯官带队逼上门来，薇薇安靠千马克赌注与地毯赔偿把铁靴死死钉在楼梯下。
+  - line_no: 10
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 七日高烧间无垢逆银骨髓自行清毒，罗兰怀中紧攥丧钟、双铜铭牌与半卷暗河图
+    sfx: scissors_snip_thread
+    text: 十月二十三日子夜，十一根线头拆净，右肋只剩两寸半弯月粉疤；薇薇安捧算盘进室。
+  - line_no: 11
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: velvet_triumph
+    stage_cue: 黑天鹅绒长裙微曳，推开账簿汇报吞并黑帆港八成码头的战果
+    text: 借莱昂军需担保，我压低于市价三成的白菜价，吞了博尔吉亚八成深水坞与十四支船队。
+  - line_no: 12
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: smirk_scheming
+    stage_cue: 拔动算珠，另报上一笔一万银马克的官场消灾开销
+    text: 顺手给贝尔纳多捐了一万银马克剿匪军费，外加塞进废墟一具年龄相仿的焦黑海盗尸。
+  - line_no: 13
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 挑眉盯向桌上那截少掉两寸、刻着字母 A.L. 的怀表金链断尾与半枚铜扣
+    text: 你剪了我两寸怀表链子塞在焦尸手里？倒是挺省事的因公殉职结案。
+  - line_no: 14
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: ledger_business
+    stage_cue: 逐项报清两百斤精银底数与红利分成，乌木算珠拨得脆响
+    ui_event: "show_card:EV-V2-14"
+    text: 五千本银加一千红利共六千；扣千八百冲账与托比一千二百耗材，净余整三千银马克。
+  - line_no: 15
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: ledger_business
+    stage_cue: 推过六张水纹防伪纸币，叠在黑天鹅绒桌布正中
+    text: 六张五百面额跨海不记名金票，全帝国美第奇柜台见票兑银。你先点一遍水纹。
+  - line_no: 16
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: evaluating
+    stage_cue: 对着灯火核验六张金票水印与压纹，抬头盯向女掌柜那双算尽毫厘的眸子
+    text: 七天躲藏、伤药和通融关口的抽成呢？美第奇商行向来不吃亏。
+  - line_no: 17
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: cold_elegance
+    stage_cue: 合上算盘收进大氅袖笼，留下一纸无标灰帆快船“灰鸥号”空白船票
+    text: 那三百银马克就算诊金免了，感谢罗兰阁下替我切掉老鲨鱼那颗碍事的毒瘤。
+  - line_no: 18
+    speaker_id: vivian_medici
+    speaker_name: 薇薇安·美第奇
+    portrait_variant: ledger_business
+    stage_cue: 指向空白“随行司账”一栏，提醒他贝尔纳多下月还可能回头翻旧案
+    text: 四成码头暗股我给你挂着账。写个干净新名登灰鸥号，罗兰·维恩昨晚已经烧成灰了。
+  - line_no: 19
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: grim_resolved
+    stage_cue: 右手指节摸了摸贴身巴尔德铁拐包头，沾墨落笔干脆利落
+    text: 罗兰·巴德尔。去白鸥港或者北边哪儿都好，活着的只有巴德尔。
+  - line_no: 20
+    speaker_id: toby_watt
+    speaker_name: 托比·瓦特
+    portrait_variant: practical_pack
+    stage_cue: 少年把剩余二十二发纸壳弹、笔记和两枚金王冠十四枚银马克缝进皮箱夹层
+    text: 丧钟、剩的二十二发纸壳弹还有备箱两金十四银，我都拿油布裹严实了。
+  - line_no: 21
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 二十四日清晨四点半，旧盐滩三号码头海雾浓重，驼背盐工推着烂独轮车踩过港税卡
+    sfx: wheelbarrow_rattle_fog
+    text: 凌晨四点半，两枚铜子打发走困倦港卒，驼背盐工连人带枪匣推到了旧盐滩断石桥头。
+  - line_no: 22
+    speaker_id: old_gregg
+    speaker_name: 老格雷格
+    portrait_variant: veteran_scarred
+    stage_cue: 独臂老铁匠和哑巴老佩德罗停好快舢板，递上两张北四邦矿务局随行铁匠假文书
+    text: 焦尸和真印全烧进海神账里了，小子。托比和皮箱已先送进灰鸥号底舱，绝不会露风。
+  - line_no: 23
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_farewell
+    stage_cue: 摸出两张一百银马克商行备用券硬塞进格雷格与佩德罗掌心
+    text: 做完黑帆港这票别留着惹眼，拿着去白鸥港避几个月风头，旧账以后慢慢结。
+  - line_no: 24
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 雾中停着一辆无徽记黑马车，绑着白绷带的亚瑟左臂怀里紧紧抱着两只乌木骨灰盒
+    sfx: carriage_horse_snort
+    text: 断桥雾气深处走出一道笔挺身影。亚瑟·莱昂哈特胸前，紧抱着两只不到八寸的黑木方盒。
+  - line_no: 25
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: mourning_stern
+    stage_cue: 目光穿透盐工脸上的锅底灰，定格在罗兰右手食指磨出的薄账房茧上
+    text: 焦尸右手食指干净得没半点笔茧与算盘茧。我就猜你会推着独轮车从这儿过。
+  - line_no: 26
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: grave_respect
+    stage_cue: 在泥地上站直腰杆，面向两只八寸乌木方盒郑重弯下三十度标准学院抚胸礼
+    text: 怎么会……他们不是一直坐在最靠近东门退路的三排吗？
+  - line_no: 27
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: grief_controlled
+    stage_cue: 亚瑟右掌稳稳托着骨灰盒底，嗓音压出铁石相磨般的沙哑
+    text: 撤退时楼梯口有个跌倒的小女仆。那两个书呆子返身去扶，当场被黑袍淬银重弩穿了喉。
+  - line_no: 28
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: mourning_stern
+    stage_cue: 低头望向盒子角露出的细碎雪松木屑，里头压着两件烧黑的旧物
+    text: 灰烬里只有缺两颗珠的黄铜小算盘，和刻着亨利克母姓的折刃书刀。我全带回北境葬。
+  - line_no: 29
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: silent_anger
+    stage_cue: 右手隔着灰布死死攥住那包还没拆封的锡纸姜糖，咽下一口冷海雾
+    text: 真是一群不懂避险的蠢货。波尔多新酒的账，改日再算清楚。
+  - line_no: 30
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: solemn_report
+    stage_cue: 压低声音交代另一路的去向，眼底透出几分难言的沉重
+    text: 加尔文十月十九号已乘圣殿骑士团快船独自北返索伦，带走了你抄给他的附卷七和铭牌拓印。
+  - line_no: 31
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 神色微动，立即猜到那柄失控巨剑带走陈年军饷档案的后果
+    text: 那家伙上船时脸上是什么表情？
+  - line_no: 32
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: grim_report
+    stage_cue: 亚瑟望着雾海尽头摇了摇头，手指收紧马缰绳
+    text: 像把随时要劈死某位大人物的冷剑。他什么都没说，只让我别跟进索伦的浑水。
+  - line_no: 33
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 解下油纸包好的三号炼银房三成纯度账与暗河草图，同时掏出断链双狮金怀表递过去
+    text: 原件和原始铭牌在我贴身，抄件给你当暗手底牌。这块断了两寸链子的怀表，物归原主。
+  - line_no: 34
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: firm_refusal
+    stage_cue: 亚瑟双手将金怀表用力推回罗兰掌心并死死合拢
+    text: 莱昂哈特从不收回赠物。原主罗兰·维恩昨晚葬在礼堂了，现在它是赠予巴德尔先生的新礼。
+  - line_no: 35
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: cold_analytical
+    stage_cue: 盯着昔日最讲帝国律法的同窗肩头血绷带，语调平直如核对陈账
+    text: 要把西南三成九七废渣真账直接甩去帝国元老院公审？我劝你多留几条后路。
+  - line_no: 36
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: iron_resolve
+    stage_cue: 年轻骑士嘴唇抿出一道冷硬铁线，那点天真学究气在礼拜堂烟火里已烧干殆尽
+    text: 九大选侯全坐在同一张分赃桌前，靠几张废纸掀不翻这张桌子。我要拿真军权。
+  - line_no: 37
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: oath_cold
+    stage_cue: 右掌按紧两只骨灰盒，声音在海风里压得又稳又沉
+    text: 我回北境接管莱昂第一近卫重骑团。等我坐上公爵与帝国大元帅之位，带着十万重骑来掀桌。
+  - line_no: 38
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: half_smile_dark
+    stage_cue: 合上怀表揣回贴身肋侧，指节磕在独轮车内隐藏的枪匣边沿
+    text: 万一哪天坐高了你也跟着签那份人命分红契约，我一定拎着算盘和丧钟从桌子底下爬出来。
+  - line_no: 39
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: steadfast_honor
+    stage_cue: 两只带着薄茧与盐霜的手在海雾断石桥头重重一握
+    sfx: gauntlet_handshake
+    text: 如果真有那一天，巴德尔先生，第一枪尽管朝我胸口打。保重，老友。
+  - line_no: 40
+    speaker_id: roland_wynne
+    speaker_name: 罗兰·维恩
+    portrait_variant: calm_farewell
+    stage_cue: 松开手，从破棉袄领口掏出一枚旧三银便士留在断桥石栏上算作墓花
+    text: 回帝国陵园立碑的时候，替我把这枚零钱压在埃米尔和亨利克的石碑底下。
+  - line_no: 41
+    speaker_id: arthur_leonhardt
+    speaker_name: 亚瑟·莱昂哈特
+    portrait_variant: mourning_stern
+    stage_cue: 亚瑟摘下银便士收入内襟，向断桥下小舢板上的驼背盐工致最后一个军礼
+    text: 好。下一次见面，要么在元老院废墟前，要么在风雪更深的地方。
+  - line_no: 42
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 黑色马车辗过晨露北去帝国中枢，罗兰独步走下石阶跃上佩德罗的小舢板
+    sfx: oar_dip_sea_fog
+    text: 亚瑟的马车辗过湿冷盐滩向北；灰鸥号静默升起主帆，载着罗兰·巴德尔驶向白鸥港。
+  - line_no: 43
+    speaker_id: old_gregg
+    speaker_name: 老格雷格
+    portrait_variant: veteran_scarred
+    stage_cue: 断臂老铁匠站在礁岩边缘，朝着海雾散开的方向慢吞吞点亮一管烟丝
+    text: 活下去吧，小账房。别真死在那些老家伙的红漆账本里。
+  - line_no: 44
+    speaker_id: narrator
+    speaker_name: 旁白
+    portrait_variant: chronicle_ink
+    stage_cue: 白鸥号船尾剪开墨蓝色外海波涛，向着初冬近在咫尺的北方陆岸破浪而去
+    text: 海雾在灰鸥号身后合拢。黑帆港的火与灰终于落定，而索伦的钟声已经快响到头了。

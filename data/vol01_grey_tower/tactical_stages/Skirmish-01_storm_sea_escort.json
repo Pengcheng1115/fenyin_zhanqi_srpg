@@ -1,0 +1,639 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "stage_id": "Skirmish-01",
+  "alias_id": "vol02_prelude_skirmish",
+  "node_type": "optional_skirmish",
+  "optional": true,
+  "title": "风暴外海：海燕号栈桥护箱遭遇战",
+  "source_chapters": [],
+  "timeline": "圣历793年5月29日深夜暴雨，索伦南下途中外海中转栈桥与‘海燕号’甲板（第1卷赴第2卷可选遭遇战）",
+  "location": "风暴湾外海潮湿木栈桥与蒸汽明轮夹板船“海燕号”前甲板",
+  "est_play_minutes": 15,
+  "next_node_id": "S2-01",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_SKIRMISH01_STORM_PIER_DECK_NIGHT"
+    ],
+    "bgm_id": "BGM_SKIRMISH_STORM_SURF",
+    "ambient_sfx": [
+      "thunder_squall_wind",
+      "wooden_gangplank_creak",
+      "waves_slamming_hull"
+    ]
+  },
+  "map_spec": {
+    "width": 14,
+    "height": 10,
+    "biome": "rain_lashed_pier_and_ship_deck",
+    "ascii_rows": [
+      "#####~~~######",
+      "...P.~~~B...G#",
+      ".G..WWWW.P...#",
+      "....WWWW....E#",
+      ".B...~~~G...E#",
+      "..G..~~~..P..#",
+      "....WWWW.B...#",
+      ".P..WWWW....G#",
+      "...B.~~~..G..#",
+      "#####~~~######"
+    ],
+    "legend": {
+      ".": {
+        "name": "浸雨防滑木板",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false
+      },
+      "#": {
+        "name": "加固船舷舱壁与防波堤石墩",
+        "passable": false,
+        "cover_def": 0,
+        "destructible": false
+      },
+      "~": {
+        "name": "风暴湾黑浪深水沟",
+        "passable": false,
+        "cover_def": 0,
+        "destructible": false
+      },
+      "W": {
+        "name": "湿滑铁箍悬空登船跳板",
+        "passable": true,
+        "cover_def": 10,
+        "move_cost": 1,
+        "destructible": false
+      },
+      "G": {
+        "name": "防浪油布沙袋与缆绳堆",
+        "passable": true,
+        "cover_def": 25,
+        "move_cost": 2,
+        "destructible": false
+      },
+      "B": {
+        "name": "捆扎船货与备件铁箱",
+        "passable": false,
+        "cover_def": 35,
+        "destructible": true,
+        "hp": 40
+      },
+      "P": {
+        "name": "防水桐油松脂燃桶（可引爆）",
+        "passable": false,
+        "cover_def": 15,
+        "destructible": true,
+        "hp": 15,
+        "explosion_radius": 1,
+        "explosion_damage": 35
+      },
+      "E": {
+        "name": "海燕号前舱生铅保险舱口（撤离点）",
+        "passable": true,
+        "cover_def": 15,
+        "destructible": false,
+        "special_zone": "extraction_zone"
+      }
+    },
+    "special_zones": {
+      "cargo_hatch_extraction": [
+        [12, 3],
+        [12, 4]
+      ],
+      "north_gangplank": [
+        [4, 2],
+        [5, 2],
+        [6, 2],
+        [7, 2],
+        [4, 3],
+        [5, 3],
+        [6, 3],
+        [7, 3]
+      ],
+      "south_gangplank": [
+        [4, 6],
+        [5, 6],
+        [6, 6],
+        [7, 6],
+        [4, 7],
+        [5, 7],
+        [6, 7],
+        [7, 7]
+      ],
+      "powder_barrels": [
+        [3, 1],
+        [9, 2],
+        [10, 5],
+        [1, 7]
+      ]
+    }
+  },
+  "units_player": [
+    {
+      "id": "roland_wynne",
+      "name": "罗兰·维恩",
+      "role": "重枪护箱指挥",
+      "spawn": [2, 4],
+      "stats": {
+        "hp": 120,
+        "mp": 35,
+        "mov": 4,
+        "atk": 32,
+        "def": 12,
+        "silver_erosion": 12
+      },
+      "skills": [
+        {
+          "id": "death_bell_buckshot",
+          "name": "丧钟短管轰击",
+          "range": 2,
+          "damage": 40,
+          "ammo_cost": 1,
+          "desc": "近距霰弹重击，可一次引爆前方桐油燃桶"
+        },
+        {
+          "id": "rapier_riposte",
+          "name": "三尺刺剑截击",
+          "range": 1,
+          "damage": 28,
+          "ammo_cost": 0,
+          "desc": "贴身刺击企图夺箱的登船海盗"
+        }
+      ]
+    },
+    {
+      "id": "toby_watt",
+      "name": "托比·瓦特",
+      "role": "底火试射工匠",
+      "spawn": [1, 5],
+      "stats": {
+        "hp": 90,
+        "mp": 30,
+        "mov": 4,
+        "atk": 26,
+        "def": 8,
+        "silver_erosion": 0
+      },
+      "skills": [
+        {
+          "id": "experimental_copper_primer",
+          "name": "手工铜帽底火试射",
+          "range": 4,
+          "damage": 34,
+          "ammo_cost": 1,
+          "desc": "试验早期定装防潮底火（为后续黑帆港研发收集公差样本），高概率点燃燃桶"
+        },
+        {
+          "id": "waterproof_tar_flash",
+          "name": "松脂闪光引信",
+          "range": 3,
+          "damage": 12,
+          "ammo_cost": 0,
+          "desc": "削弱目标1回合闪避并驱散海雾视线遮蔽"
+        }
+      ]
+    },
+    {
+      "id": "petrel_bosun_guard",
+      "name": "水手长赫尔",
+      "role": "受雇船员前卫",
+      "spawn": [3, 3],
+      "stats": {
+        "hp": 110,
+        "mp": 15,
+        "mov": 4,
+        "atk": 24,
+        "def": 14,
+        "silver_erosion": 0
+      },
+      "skills": [
+        {
+          "id": "boarding_pike_brace",
+          "name": "长矛架桥卡位",
+          "range": 1,
+          "damage": 24,
+          "ammo_cost": 0,
+          "desc": "在跳板口抵御登船匪徒冲撞"
+        }
+      ]
+    }
+  ],
+  "units_npc": [
+    {
+      "id": "lead_camphor_chest",
+      "name": "生铅暗格樟木箱车",
+      "role": "核心护送物资（内藏184银马克现款与账册）",
+      "spawn": [0, 4],
+      "stats": {
+        "hp": 100,
+        "mp": 0,
+        "mov": 3,
+        "atk": 0,
+        "def": 16,
+        "silver_erosion": 0
+      },
+      "skills": []
+    }
+  ],
+  "units_enemy": [
+    {
+      "id": "pirate_vanguard_north",
+      "name": "黑水帮登船斧手",
+      "role": "北跳板堵截手",
+      "spawn": [8, 2],
+      "ai_profile": "hold_north_plank_aggro",
+      "stats": {
+        "hp": 75,
+        "mp": 0,
+        "mov": 4,
+        "atk": 22,
+        "def": 8,
+        "silver_erosion": 0
+      },
+      "skills": [
+        {
+          "id": "axe_chop",
+          "name": "铁斧劈砍",
+          "range": 1,
+          "damage": 22
+        }
+      ]
+    },
+    {
+      "id": "pirate_shield_south",
+      "name": "锈盾截货匪徒",
+      "role": "南跳板肉盾",
+      "spawn": [8, 6],
+      "ai_profile": "guard_south_plank",
+      "stats": {
+        "hp": 90,
+        "mp": 0,
+        "mov": 3,
+        "atk": 18,
+        "def": 14,
+        "silver_erosion": 0
+      },
+      "skills": [
+        {
+          "id": "shield_shove",
+          "name": "沉盾撞击",
+          "range": 1,
+          "damage": 18
+        }
+      ]
+    },
+    {
+      "id": "pirate_crossbow_deck",
+      "name": "桅杆硬弩手",
+      "role": "甲板压制远程",
+      "spawn": [10, 1],
+      "ai_profile": "ranged_snipe_chest",
+      "stats": {
+        "hp": 60,
+        "mp": 0,
+        "mov": 3,
+        "atk": 24,
+        "def": 5,
+        "silver_erosion": 0
+      },
+      "skills": [
+        {
+          "id": "heavy_crossbow",
+          "name": "浸油硬弩箭",
+          "range": 4,
+          "damage": 24
+        }
+      ]
+    },
+    {
+      "id": "pirate_harpoon_stern",
+      "name": "钩镰拖曳匪",
+      "role": "侧面拉扯手",
+      "spawn": [11, 7],
+      "ai_profile": "flank_player",
+      "stats": {
+        "hp": 70,
+        "mp": 0,
+        "mov": 4,
+        "atk": 20,
+        "def": 7,
+        "silver_erosion": 0
+      },
+      "skills": [
+        {
+          "id": "iron_gaff",
+          "name": "长柄钩镰",
+          "range": 2,
+          "damage": 20
+        }
+      ]
+    },
+    {
+      "id": "pirate_bosun_boss",
+      "name": "独臂截货艇长卡索",
+      "role": "海盗伏击首领",
+      "spawn": [11, 4],
+      "ai_profile": "guard_extraction_hatch",
+      "stats": {
+        "hp": 115,
+        "mp": 10,
+        "mov": 4,
+        "atk": 28,
+        "def": 12,
+        "silver_erosion": 5
+      },
+      "skills": [
+        {
+          "id": "boarding_saber_cleave",
+          "name": "弯刀破风斩",
+          "range": 1,
+          "damage": 28
+        },
+        {
+          "id": "flare_whistle",
+          "name": "哨响合围",
+          "range": 4,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "id": "pirate_pier_flanker",
+      "name": "栈桥摸黑匪",
+      "role": "码头后翼偷袭者",
+      "spawn": [2, 8],
+      "ai_profile": "rush_camphor_chest",
+      "stats": {
+        "hp": 65,
+        "mp": 0,
+        "mov": 4,
+        "atk": 20,
+        "def": 6,
+        "silver_erosion": 0
+      },
+      "skills": [
+        {
+          "id": "rusty_dirk",
+          "name": "鱼腹短刀",
+          "range": 1,
+          "damage": 20
+        }
+      ]
+    }
+  ],
+  "battle_rules": {
+    "phases": [
+      "PLAYER_PHASE",
+      "NPC_ESCORT_PHASE",
+      "ENEMY_PHASE",
+      "STORM_SURGE_EVENT"
+    ],
+    "turn_limit": 8,
+    "victory_conditions": [
+      "护送“生铅暗格樟木箱车”踏上[12,3]或[12,4]前舱保险舱口，或全歼甲板及栈桥海盗伏兵"
+    ],
+    "defeat_conditions": [
+      "生铅暗格樟木箱车耐久归零（现银与账册沉入深海）",
+      "罗兰·维恩或托比·瓦特任意一人重伤倒地",
+      "超出8回合风暴合围，明轮船被迫断缆离港"
+    ],
+    "silver_ammo_economy": {
+      "initial_rounds": 4,
+      "toby_experimental_primers": 3,
+      "barrel_chain_rule": "射击任意桐油松脂燃桶P可在半径1格制造35点爆燃伤害并点燃甲板障碍"
+    }
+  },
+  "map_gimmicks": [
+    {
+      "id": "slick_rain_gangplanks",
+      "name": "暴雨晃动登船跳板",
+      "tiles": [
+        [4, 2],
+        [5, 2],
+        [6, 2],
+        [7, 2],
+        [4, 3],
+        [5, 3],
+        [6, 3],
+        [7, 3],
+        [4, 6],
+        [5, 6],
+        [6, 6],
+        [7, 6],
+        [4, 7],
+        [5, 7],
+        [6, 7],
+        [7, 7]
+      ],
+      "effect": "处于狭窄跳板W上的单位闪避率下降10%，且相邻两侧为深海障壁"
+    },
+    {
+      "id": "explosive_pine_tar_barrels",
+      "name": "甲板桐油松脂燃桶",
+      "tiles": [
+        [3, 1],
+        [9, 2],
+        [10, 5],
+        [1, 7]
+      ],
+      "effect": "受托比手工铜帽底火或罗兰霰弹击中立即爆燃，破除跳板口敌军掩体阵型"
+    }
+  ],
+  "mid_battle_dialogue": [
+    {
+      "trigger_id": "turn_1_rain_ambush",
+      "condition": "第1回合开始时自动触发",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "雨声太大，跳板对面有火折子反光，全都伏低护住樟木箱！"
+        },
+        {
+          "speaker_id": "pirate_bosun_boss",
+          "speaker_name": "卡索",
+          "text": "那口包铅的重箱子值八枚金王冠，砍断缆绳别让他们上海燕号！"
+        },
+        {
+          "speaker_id": "petrel_bosun_guard",
+          "speaker_name": "水手长赫尔",
+          "text": "审计官老爷，海盗抢占了北跳板，我拿长矛替你们顶住缺口！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比·瓦特",
+          "text": "别慌！我昨晚用铜壳焊的防潮底火还没装包，正好拿他们试第一枪。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "托比盯紧栈桥后面的摸黑匪，绝不能让这口箱子掉进黑水里。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "toby_copper_primer_test",
+      "condition": "托比首次攻击或第2回合触发",
+      "lines": [
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比·瓦特",
+          "text": "火绳枪遇雨必哑火，看我这套双层蜡封铜帽底火在暴雨里照响不误！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比·瓦特",
+          "text": "击发了！不过装药公差大了一分，退壳稍微有点卡死。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "暴雨中能打响就够救命了，等抵了黑帆港拿沉船铜壳好好改。"
+        },
+        {
+          "speaker_id": "pirate_crossbow_deck",
+          "speaker_name": "桅杆硬弩手",
+          "text": "见鬼，那小工匠怎么在大雨里还打得出脆响火枪！"
+        },
+        {
+          "speaker_id": "petrel_bosun_guard",
+          "speaker_name": "水手长赫尔",
+          "text": "趁他们发愣，快推樟木箱压上北侧跳板！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比·瓦特",
+          "text": "记住这回卡壳教训，下次我得把外壳改成防水涂蜡纸筒！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "gangplank_oil_barrel_chain",
+      "condition": "任意单位踏上跳板W或引爆松脂桶P时触发",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "船舷北口堆着桐油松脂桶，用一发铅丸就能替咱们清出甲板。"
+        },
+        {
+          "speaker_id": "pirate_vanguard_north",
+          "speaker_name": "黑水帮斧手",
+          "text": "谁敢炸船板？火势烧起来整条货轮都得一起沉！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "这么大暴雨浇不灭桐油，但绝对烧不穿实心铁黎木甲板，开火！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比·瓦特",
+          "text": "爆炸把甲板匪徒掀翻了！赫尔大叔，护住樟木箱冲进内舱口！"
+        },
+        {
+          "speaker_id": "pirate_shield_south",
+          "speaker_name": "锈盾匪徒",
+          "text": "南边还守着铁盾，别让他们借着火光摸过来！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "chest_under_threat_warning",
+      "condition": "敌军接近生铅樟木箱车或第4回合触发",
+      "lines": [
+        {
+          "speaker_id": "pirate_pier_flanker",
+          "speaker_name": "栈桥摸黑匪",
+          "text": "后面的铁箱车没人护着，先把锁撬了把金王冠抓进怀里！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "那箱子里装的不是金子，是足够在索伦判你们死刑的旧纸片！"
+        },
+        {
+          "speaker_id": "petrel_bosun_guard",
+          "speaker_name": "水手长赫尔",
+          "text": "蒸汽锅炉已经升压，明轮随时能切缆离岸，抓紧最后几步！"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比·瓦特",
+          "text": "罗兰，一百八十四银马克全锁在双层生铅暗底里，少一枚咱们都得喝风。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "所以一个海盗也别放进栈桥三格之内，刺剑交给我挡住！"
+        },
+        {
+          "speaker_id": "pirate_harpoon_stern",
+          "speaker_name": "钩镰拖曳匪",
+          "text": "我的钩镰抓不住涂了鲸油的厚樟木箱角，真是邪门！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "pirate_bosun_last_stand",
+      "condition": "卡索交战或樟木箱接近撤离舱口时触发",
+      "lines": [
+        {
+          "speaker_id": "pirate_bosun_boss",
+          "speaker_name": "卡索",
+          "text": "从索伦逃出来的肥羊敢往黑帆港闯，老鲨鱼的港口可不收穷鬼！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "黑帆港认不认穷鬼我不知道，但审计专员从来先看账再收尸。"
+        },
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比·瓦特",
+          "text": "生铅暗底稳稳卡进前舱铁槽了，账册和莫里斯小铁盒完好无损！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "剁断跳板缆绳！海燕号全速起锚，目标西南外海三岛铁索城！"
+        },
+        {
+          "speaker_id": "petrel_bosun_guard",
+          "speaker_name": "水手长赫尔",
+          "text": "四天四夜暖流顺风，熬过今夜前头就是黑帆港六根大铁链了！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰·维恩",
+          "text": "托比，把那颗失灵铜壳收进工具盒，上岸后拿十银马克彻底改好它。"
+        }
+      ]
+    }
+  ],
+  "veo_cutin_slots": [
+    {
+      "slot_id": "veo_skirmish01_gangplank_ignition",
+      "trigger_ref": "gangplank_oil_barrel_chain",
+      "duration_sec": 10,
+      "format": "cinematic_16_9_overlay",
+      "visual_prompt_en": "Torrential midnight rain over a swaying timber gangplank connecting a stone dock to a steam paddle cargo brig, young engineer Toby firing a brass-primer smoothbore musket despite pouring rain, muzzle spark igniting a pine-tar barrel in warm amber and crimson firelight against cold grey storm surf, wooden crates splintering, dark maritime grimdark oil painting motion",
+      "sfx_notes": "闷雷滚过海面、铜帽底火清脆击发声、桐油燃桶轰然爆裂与木屑飞溅声"
+    },
+    {
+      "slot_id": "veo_skirmish01_camphor_chest_embark",
+      "trigger_ref": "pirate_bosun_last_stand",
+      "duration_sec": 9,
+      "format": "cinematic_16_9_overlay",
+      "visual_prompt_en": "19-year-old Roland Wynne bracing a heavy iron-bound camphor chest with a sawed-off shotgun slung across his shoulder while dragging it across a slick rocking ship plank into the glowing brass-hinged hatch of cargo vessel Petrel, storm waves slamming the hull, axes cutting mooring lines behind them, Rembrandt chiaroscuro oil painting animation",
+      "sfx_notes": "沉重铅衬樟木箱磕碰铁门框的闷响、斧刃砍断湿麻缆绳崩裂声与汽笛长鸣"
+    }
+  ],
+  "rewards_and_mutations": {
+    "silver_marks_loot": 6,
+    "item_drops": [
+      "生铅暗格樟木箱完好保护（保底184银马克全额抵达黑帆港）",
+      "托比沉船铜壳初试记录（为S2-02节省公差调试回合）"
+    ],
+    "next_node_preview": "海燕号驶入黑帆水道，圣历793年6月3日辰时抵达铁锚岛咸鱼骨客栈，开启第二卷《黑帆新娘》。"
+  }
+}

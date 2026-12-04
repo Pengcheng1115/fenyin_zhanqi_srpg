@@ -1,0 +1,367 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S1-02",
+  "node_type": "story_node",
+  "title": "钟楼赌盘与两便士代书摊",
+  "source_chapters": [2, 3, 4, 5],
+  "timeline": "圣历792年10月17日 06:00 - 10月19日 14:30",
+  "location": "西侧旧钟楼六层阁楼 / 铁砧桥早市",
+  "est_play_minutes": 4.5,
+  "next_node_id": "B1-01",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_OLD_BELL_TOWER_ATTIC",
+      "BG_IRON_ANVIL_BRIDGE_MARKET"
+    ],
+    "bgm_id": "BGM_COPPER_AND_GAMBIT",
+    "ambient_sfx": [
+      "SFX_BELL_TOWER_WIND",
+      "SFX_SOUP_CAULDRON_BOIL",
+      "SFX_MORNING_MARKET_MURMUR"
+    ]
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S1-02-A",
+      "trigger_at_line": 0,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Dim candlelit octagonal stone attic at top of gothic bell tower; bubbling cauldron of mutton offal soup beside hand-chalked betting slate and stacks of printed penny books; a massive 270-pound scarred repeater reaches down into a worn military camphor chest under the bed, his worn wool shirt lifting to reveal three tarnished binding-silver steel bone screws jutting cleanly along his lumbar spine.",
+      "sfx_notes": "Steaming broth simmer, iron clockwork tick in tower shaft, creak of heavy camphor chest lid."
+    },
+    {
+      "slot_id": "VEO-S1-02-B",
+      "trigger_at_line": 24,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Frost-misted dawn market under arched stone Iron Anvil Bridge; steam rises from an iron soup kettle tended by a blind milky-eyed elderly artillery veteran beside a narrow pine scribe table with ink bottle, brass stamp and thin grey-coated student; a northern widow with indigo-dyed fingers hands across a crumpled wax-sealed pension notice.",
+      "sfx_notes": "Crisp winter market chatter, copper coins clinking on slate, wooden ladle scraping iron kettle."
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V1-03",
+    "EV-V1-04"
+  ],
+  "state_mutations": {
+    "purse_note": "代书摊净赚 18 文扣汤钱 2 文剩 16 文 + 收打手 2 文 - 买煤泥 11 文 + 托比跑腿费 2 文（押注周六斗技另有赢面）",
+    "flags_planted": [
+      "flag_donald_7th_legion_screws",
+      "flag_matthew_black_sail_ticket",
+      "flag_martha_96_cut_to_8_forged",
+      "flag_lucas_stole_west3_47_id"
+    ],
+    "flags_resolved": []
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "panicked_soot",
+      "stage_cue": "周五放学前，托比捧着断成两截的游标卡尺",
+      "text": "完蛋了罗兰，我把工坊三号车床那把利昂游标卡尺拧断了，标着工-IV-09，赔一把要三银马克！"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "推开旧钟楼顶层两长两短的暗门",
+      "text": "三银马克合三十六铜便士。跟我上六层钟楼，别碰门口那锅羊杂萝卜汤。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "drunken_grin",
+      "stage_cue": "两百七十磅壮汉拿大铁勺搅着滚汤",
+      "text": "滚！《备考真题汇编》六文，《多情修女克拉拉在忏悔室的七个夜晚》十八文，不还价。"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "flat_glasses",
+      "text": "我们找一把带断齿的利昂旧卡尺。要全钢旧货，别拿铁片糊弄我。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "greedy_squint",
+      "text": "我有，八成新，作价两银马克。买不起就去啃你的冷麦糊，少在阁楼占地方。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "stage_cue": "视线定格在墙上粉笔涂写的地下赌盘",
+      "text": "唐纳德学长，你黑板上的赔率写错了。主盘朱利安加二名跟班一赔一点六，加尔文独胜一赔二点四。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "annoyed_glare",
+      "text": "留级八年的老庄家还能被你挑刺？那条只是让步赌注，下面还挂着附加盘！"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "text": "附加盘写着‘加尔文劈碎两面以上木盾一赔三点二’。他提五尺重剑打三面轻盾，不先劈盾怎么赢？"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "text": "若照这赔率，十文押朱利安赢、六文押加尔文破盾，无论谁倒，庄家明早必倒贴。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "flustered_sweat",
+      "stage_cue": "唐纳德抓抹布擦掉一点七倍以上赔率",
+      "text": "闭嘴！破盾盘改回一赔一点七！卡尺算十四个铜便士，拿了赶紧滚蛋！"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "observing_still",
+      "stage_cue": "唐纳德弯腰开床底樟木旧箱，毛衣上滑",
+      "text": "……你后腰脊椎节上嵌着三颗发黑的缚银钢钉。箱盖凿掉的军徽，末尾还留着半个VII。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "grim_pain",
+      "stage_cue": "猛地合上樟木箱盖，右手按住腰眼",
+      "text": "管好你的眼睛！七八四年北征第七军团死绝了，老子不过是个在圣城蹭饭的留级废物。"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "nervous_whisper",
+      "text": "七八四年逃将克劳狄乌斯……就是那个明天上场打朱利安的加尔文的父亲？"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "bitter_scoff",
+      "text": "哼，那逃兵跑得比兔子还快！拿走卡尺，别指望我再给你收一斤三号库废纸。"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "text": "三号库的废纸为什么停了？"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "low_suspicious",
+      "text": "十三号晚上，老马修拎着黑羊酒上来买十银马克的黑帆自由港偷渡船票。喝多后说胡话呢。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "text": "他说了什么胡话？"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德",
+      "portrait_variant": "mocking_fear",
+      "text": "他拍桌子骂鬼：两年前死在冰河上的人，每个月还在下城区吃白面喝酒！说完第二晚就失踪了。"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "winters_clerk",
+      "speaker_name": "温特斯主事",
+      "portrait_variant": "cold_bureau",
+      "stage_cue": "周五早，格林核销卡尺后温特斯宣布抽签",
+      "text": "卡尺编号重刻合格。亚瑟借你的北四邦军粮旧例还夹着一枚干秋桂花书签，周一抽签前切勿遗失。",
+      "ui_event": "show_card:EV-V1-03"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "old_jack",
+      "speaker_name": "老杰克",
+      "portrait_variant": "weary_blind",
+      "stage_cue": "周六清晨铁砧桥早市，黑铁锅翻滚羊杂",
+      "text": "罗兰书吏来得早。先端碗两铜便士的胡椒羊杂大麦汤暖胃，今天又是一堆找你写信的苦人。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "flat_glasses",
+      "stage_cue": "接过铁碗，指尖掂了掂摊角铜钱",
+      "text": "老杰克，昨天给你的铜币里有枚灌铅假钱。下回接钱用门牙咬一道印子再收。"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "old_jack",
+      "speaker_name": "老杰克",
+      "portrait_variant": "bitter_smile",
+      "text": "炮手炸瞎两只眼，全靠耳朵听银子响，还是栽了。帮我给寒鸦关的萨姆写封家书吧。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "writing_calm",
+      "text": "第十二军团第三后勤营。写他爹没沾圣银蚀，身板硬朗，盼他开春休假捎十银马克回家？"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "old_jack",
+      "speaker_name": "老杰克",
+      "portrait_variant": "hopeful_blind",
+      "text": "对，就按这几句写。我多给你盛一勺羊肺，算抵那两文代书钱。"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "anxious_widow",
+      "stage_cue": "一名染着靛青织布渍的北境寡妇挤近书摊",
+      "text": "请问是西翼审计学院的罗兰小先生吗？我从北境奥斯特马克铁林镇来的，请您核对一张驳回单。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "examining_clue",
+      "stage_cue": "接过揉皱公文，指腹刮下边缘灰蜡末",
+      "text": "第十二军团阵亡骑士劳伦斯·韦伯，编号零二三。二十四个月乘四银马克，总计应领九十六银马克。"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "grieving_plea",
+      "text": "整整四个金币零十六银马克，是我当家的拿命换的！灰鹫军属信局只肯给八银马克，还说已经结清！"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "捏碎羊油掺砖粉的脆蜡印，冷盯右下角编号",
+      "text": "石膏倒模翻出来的假公章。更有趣的是底下的经手书吏签押……‘西翼叁-四十七’。那正是我的学号。",
+      "ui_event": "show_card:EV-V1-04"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "trembling_shock",
+      "text": "怎么会是您的学号？那姓卢卡斯的外柜书办明明说，是审计司外柜大人亲自批削的！"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "alert_sideways",
+      "stage_cue": "余光瞥见腌鱼桶旁两名灰鹫打手正往这边走",
+      "text": "别再哭闹！外柜公文有章有印，我一介学徒查不了私账。两文代书费免了，快收拾东西回码头！"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "widow_martha",
+      "speaker_name": "玛尔塔",
+      "portrait_variant": "confused_hurt",
+      "text": "小先生，您刚刚不是说这章是石膏倒模……"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "whisper_urgent",
+      "stage_cue": "低头蘸墨写信遮口，压成细线贴近她耳侧",
+      "text": "跟紧前面盐税兵去慈幼女修会住下，一文一晚。周一正午西门老榆树茶棚等我，莫回头看腌鱼桶！"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "scarface_thug",
+      "speaker_name": "刀疤打手",
+      "portrait_variant": "hostile_sneer",
+      "stage_cue": "玛尔塔刚挤进盐税兵队列，打手扔来两枚剪边钱",
+      "text": "小子眼神挺尖啊？刚走那个北境娘们，给你递了什么暗字条？巴克老大让我问个明白。"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "坦然把两枚剪边铜板扫进木盒",
+      "text": "代书摊问话先收两文。她问怎么写信给卢卡斯赔罪。你回去问问三街霍尔队长，他认不认得慈悲堂老巴德尔？"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "scarface_thug",
+      "speaker_name": "刀疤打手",
+      "portrait_variant": "wary_backing",
+      "text": "……巴德尔？哼，审计学院的书呆子算什么东西。歪鼻巴克记住你这张眼镜脸了，咱们走着瞧。"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "old_jack",
+      "speaker_name": "老杰克",
+      "portrait_variant": "worried_blind",
+      "stage_cue": "打手走远后，老杰克敲了敲铁锅沿",
+      "text": "孩子别逞强，灰鹫的歪鼻巴克专替上城区和教廷办脏事，手上早不知压了几条冤魂。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "calculating",
+      "text": "九十六银马克的阵亡抚恤只剩八块。卢卡斯敢借我的学号盖假章，总得留出活口接赃银。"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "rushing_gear",
+      "stage_cue": "正午学院门口，托比递来修好的精钢笼手护手",
+      "text": "罗兰！买完十一文煤泥还剩钱吧？加尔文的精钢笼手护手修好了，给两文帮我送去东翼三号木棚！"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "cold_glasses",
+      "stage_cue": "接过精钢笼手护手，掂出袖里的一银马克",
+      "text": "两文不够，再抵掉墙上一晚灯油账。唐纳德锁死破盾盘后，独胜盘倒算出一道缝。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "curious_squint",
+      "text": "一赔二点四？你真打算把刚攒够的一银马克全押在加尔文独赢上？"
+    },
+    {
+      "line_no": 41,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰",
+      "portrait_variant": "deadpan_cold",
+      "stage_cue": "提步迈向东翼三号木棚，冷指捏紧银币",
+      "text": "先去东翼三号木棚交护手，看清加尔文重剑配重，再决定压不压这十二铜便士。"
+    }
+  ]
+}

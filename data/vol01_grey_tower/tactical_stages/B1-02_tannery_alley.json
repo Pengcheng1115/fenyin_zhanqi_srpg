@@ -1,0 +1,619 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "stage_id": "B1-02",
+  "node_type": "tactical_stage",
+  "title": "硝皮窄巷：十息截杀灰鹫局",
+  "source_chapters": [
+    16
+  ],
+  "timeline": "圣历792年11月1日（周五）20:30 - 21:00",
+  "location": "下城区第三街区·硝皮窄巷（灰鹫军属信局后院外）",
+  "est_play_minutes": 28,
+  "next_node_id": "S1-05",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "bg_tannery_alley_night_rain_4k",
+      "bg_grey_vulture_backdoor_lantern_4k"
+    ],
+    "bgm_id": "bgm_fog_alley_execution",
+    "ambient_sfx": [
+      "freezing_rain_on_cobblestone",
+      "iron_gate_lock_click",
+      "flintlock_thunder_crack",
+      "acid_lime_splash"
+    ]
+  },
+  "map_spec": {
+    "width": 28,
+    "height": 18,
+    "biome": "narrow_foggy_tannery_alley",
+    "ascii_rows": [
+      "############################",
+      "#SS#..^^^^^^##..^^^^^^..#LL#",
+      "#SS.=^^^^^^=.S.=^^^^^^=.SLL#",
+      "#S....S..O..S....S..O..S...#",
+      "#L##.##LLL##..##LLL##.##.###",
+      "#...=~~~~..=..=..~~~~=..=CC#",
+      "#...,...O.......O.......C..#",
+      "G......,....O............=.D",
+      "G.........,.......O......=.D",
+      "G....,........O..........=.D",
+      "G........O.........,.....=.D",
+      "#...,.......O...........C..#",
+      "#...=~~~~..=..=..~~~~=..=CC#",
+      "#L##.##LLL##..##LLL##.##.###",
+      "#S....S..O..S....S..O..S...#",
+      "#SS.=^^^^^^=.S.=^^^^^^=.SLL#",
+      "#SS#..^^^^^^##..^^^^^^..#LL#",
+      "############################"
+    ],
+    "legend": {
+      "#": {
+        "name": "灰水渠防洪高墙与死巷砖壁",
+        "passable": false,
+        "cover_def": 5,
+        "destructible": false
+      },
+      "G": {
+        "name": "巷口反锁防盗铁栅门",
+        "passable": false,
+        "cover_def": 4,
+        "destructible": true,
+        "hp": 60
+      },
+      "D": {
+        "name": "灰鹫信局黑漆后门（挂红灯笼）",
+        "passable": false,
+        "cover_def": 4,
+        "destructible": false
+      },
+      "C": {
+        "name": "东端灰鹫马车截杀口木车厢",
+        "passable": false,
+        "cover_def": 4,
+        "destructible": false
+      },
+      "L": {
+        "name": "熟石灰酸水硝皮池",
+        "passable": false,
+        "cover_def": 1,
+        "destructible": false
+      },
+      "O": {
+        "name": "废弃橡木硝皮桶（可劈碎掩体）",
+        "passable": false,
+        "cover_def": 3,
+        "destructible": true,
+        "hp": 25
+      },
+      "S": {
+        "name": "坍塌旧盐棚与暗巷阴影遮蔽区",
+        "passable": true,
+        "cover_def": 2,
+        "destructible": false,
+        "move_cost": 1
+      },
+      "^": {
+        "name": "南北二层斜顶瓦房高台（海拔+2）",
+        "passable": true,
+        "cover_def": 2,
+        "elevation": 2,
+        "destructible": false,
+        "move_cost": 1
+      },
+      "=": {
+        "name": "屋檐木梯与沟渠过桥石阶",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      },
+      ".": {
+        "name": "下城湿滑青苔主石板街",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      },
+      "~": {
+        "name": "染皮污水减速沟",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 2
+      },
+      ",": {
+        "name": "积水石灰泥洼",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      }
+    },
+    "special_zones": [
+      {
+        "zone_id": "crossbow_perch",
+        "name": "南北二层斜顶瓦房高台架枪位",
+        "coords": [
+          [16, 1],
+          [17, 1],
+          [18, 1],
+          [17, 2],
+          [18, 2],
+          [19, 2]
+        ],
+        "effect": "持弩瘦猴初始二层瓦房高地狙击点，远程视野覆盖下城主石板街"
+      },
+      {
+        "zone_id": "smoke_screen_corridor",
+        "name": "袖铳火药浓烟阻断区",
+        "coords": [
+          [7, 8],
+          [8, 8],
+          [9, 8],
+          [10, 8],
+          [11, 8]
+        ],
+        "effect": "五寸袖铳开火后生成 2 格半径蓝白硫磺浓烟，彻底阻断敌方远程视线并掩护贴地滑步"
+      },
+      {
+        "zone_id": "flanking_dark_alleys",
+        "name": "南北双侧包抄暗巷",
+        "coords": [
+          [4, 3],
+          [12, 3],
+          [13, 3],
+          [4, 14],
+          [12, 14],
+          [13, 14]
+        ],
+        "effect": "绕开主街污水减速沟与前排长钩镰，沿硝皮池背侧暗巷穿插包抄敌阵侧翼"
+      },
+      {
+        "zone_id": "east_carriage_ambush",
+        "name": "东端灰鹫马车截杀口",
+        "coords": [
+          [24, 7],
+          [24, 8],
+          [24, 9],
+          [24, 10]
+        ],
+        "effect": "歪鼻巴克退守的黑漆马车窄道截杀口，可借砖墙卡刀死角反钉敌首"
+      }
+    ]
+  },
+  "units_player": [
+    {
+      "id": "roland_wynne",
+      "name": "罗兰·维恩",
+      "role": "一阶顶峰无垢武者 · 潜行反杀手",
+      "spawn": [
+        7,
+        8
+      ],
+      "stats": {
+        "hp": 92,
+        "atk": 26,
+        "def": 12,
+        "mov": 5,
+        "rng": 1,
+        "silver_seal_tier": 1,
+        "initial_silver_erosion": 0,
+        "weapon": "五寸单发大口径燧发袖铳 + 五寸窄脊解骨刀 + 七寸三棱放血刺"
+      },
+      "skills": [
+        {
+          "skill_id": "sleeve_flintlock_shot",
+          "name": "五寸袖铳十步先手",
+          "type": "active",
+          "ammo": 1,
+          "range": 8,
+          "effect": "填装两钱三筛黑火药与双颗十字软铅弹，十步内必杀远程轻甲目标并在周边形成 2 格火药浓烟格阻断视线"
+        },
+        {
+          "skill_id": "anatomical_dissection_strike",
+          "name": "贴地滑步·解剖弱点",
+          "type": "active",
+          "range": 1,
+          "effect": "利用浓烟滑步贴入长兵器内圈死角，从侧背攻击时暴击率 100%，精准切断腕筋、颈总动脉、腋下臂丛或腘绳肌腱"
+        },
+        {
+          "skill_id": "hook_sickle_deflection",
+          "name": "挑镰卡刀·砖墙钉杀",
+          "type": "active",
+          "range": 1,
+          "cooldown_turns": 2,
+          "effect": "挑起三尺铁钩镰卡住八斤重刀刀根死角带偏入墙，顶碎右膝并以三棱放血刺钉穿肩胛锁死敌手"
+        }
+      ]
+    }
+  ],
+  "units_enemy": [
+    {
+      "id": "crossbow_monkey",
+      "name": "石台持弩瘦猴",
+      "role": "高台远程狙击手",
+      "spawn": [
+        18,
+        2
+      ],
+      "stats": {
+        "hp": 36,
+        "atk": 22,
+        "def": 6,
+        "mov": 4,
+        "rng": 7,
+        "weapon": "上弦精钢手弩（三棱破甲铁矢）"
+      },
+      "skills": [
+        {
+          "skill_id": "high_ground_bolt",
+          "name": "高台冷箭瞄准",
+          "type": "active",
+          "range": 7,
+          "effect": "无浓烟遮挡时可射击 7 格外暴露目标，受火药浓烟或高盖遮挡时无法锁定"
+        }
+      ]
+    },
+    {
+      "id": "scarface_hook",
+      "name": "刀疤脸打手",
+      "role": "灰鹫前排打手（铁砧桥旧怨）",
+      "spawn": [
+        14,
+        8
+      ],
+      "stats": {
+        "hp": 52,
+        "atk": 16,
+        "def": 9,
+        "mov": 4,
+        "rng": 2,
+        "weapon": "三尺长铁钩镰"
+      },
+      "skills": [
+        {
+          "skill_id": "ground_hook_sweep",
+          "name": "长钩镰封地面",
+          "type": "active",
+          "range": 2,
+          "effect": "在 2 格距离绊摔敌方；被贴身突入 1 格内圈后长兵器失效，受击额外承伤 50%"
+        }
+      ]
+    },
+    {
+      "id": "butcher_cleaver",
+      "name": "络腮胡屠宰打手",
+      "role": "西巷口封门堵截打手",
+      "spawn": [
+        2,
+        7
+      ],
+      "stats": {
+        "hp": 56,
+        "atk": 18,
+        "def": 10,
+        "mov": 4,
+        "rng": 1,
+        "weapon": "四斤剔骨宽刃肉斧"
+      },
+      "skills": [
+        {
+          "skill_id": "overhead_cleaver_chop",
+          "name": "高举重斧劈脑",
+          "type": "active",
+          "range": 1,
+          "effect": "双手高举劈砍时露出的左腋窝空门易被三棱刺穿肺反杀"
+        }
+      ]
+    },
+    {
+      "id": "fat_iron_ruler",
+      "name": "矮胖熟铁尺打手",
+      "role": "西巷口封门打手",
+      "spawn": [
+        2,
+        10
+      ],
+      "stats": {
+        "hp": 48,
+        "atk": 14,
+        "def": 9,
+        "mov": 4,
+        "rng": 1,
+        "weapon": "三尺熟铁尺"
+      },
+      "skills": [
+        {
+          "skill_id": "knee_sweep_ruler",
+          "name": "横扫双膝逼退",
+          "type": "active",
+          "range": 1,
+          "effect": "企图将罗兰逼回巴克刀下；同伙阵亡达 3 人时陷入溃逃状态"
+        }
+      ]
+    },
+    {
+      "id": "crooked_nose_buck",
+      "name": "歪鼻巴克",
+      "role": "灰鹫信局大掌柜 · 一阶燃血徒",
+      "spawn": [
+        22,
+        8
+      ],
+      "stats": {
+        "hp": 96,
+        "atk": 25,
+        "def": 14,
+        "mov": 4,
+        "rng": 1,
+        "silver_seal_tier": 1,
+        "weapon": "八斤北境制式狼牙锯背重砍刀"
+      },
+      "skills": [
+        {
+          "skill_id": "diluted_blood_surge",
+          "name": "劣质圣血燃血狂气",
+          "type": "passive",
+          "effect": "近战蛮力极高但脚步虚浮，横扫重刀落空或遭遇铁钩镰卡刀根时露出死穴"
+        },
+        {
+          "skill_id": "eight_pound_cleaver_arc",
+          "name": "八斤锯背重刀横斩",
+          "type": "active",
+          "range": 1,
+          "effect": "窄巷横扫造成高额钝斩伤害；若被罗兰【挑镰卡刀】格挡则刀锋嵌入砖墙 1 回合"
+        }
+      ]
+    }
+  ],
+  "units_npc": [],
+  "battle_rules": {
+    "phases": 1,
+    "turn_limit": 8,
+    "victory_conditions": [
+      "在 8 回合内击溃全部 5 名埋伏匪徒并生擒审讯歪鼻巴克"
+    ],
+    "defeat_conditions": [
+      "罗兰生命归零",
+      "超过 8 回合未能清场导致灰鹫信局外援赶到"
+    ],
+    "silver_ammo_economy": {
+      "sleeve_pistol_ammo": 1,
+      "blackpowder_dose_qian": 2,
+      "lead_buckshot_count": 2,
+      "loot_barker_pocket_silver": 4,
+      "loot_barker_pocket_copper": 8,
+      "seized_promissory_notes_silver": 128,
+      "roland_silver_erosion_pct": 0
+    }
+  },
+  "map_gimmicks": [
+    {
+      "gimmick_id": "gunpowder_smoke_los_block",
+      "name": "袖铳火药浓烟遮蔽视线",
+      "trigger": "on_skill('sleeve_flintlock_shot')",
+      "rule": "五寸袖铳开火后在目标连线周边产生持续 2 回合的 2 格火药浓烟格，彻底阻断持弩手或敌军远程视线"
+    },
+    {
+      "gimmick_id": "inner_circle_dissection",
+      "name": "窄巷内圈解剖弱点机制",
+      "trigger": "on_flank_or_melee_inside_reach",
+      "rule": "罗兰突入敌方长兵器 1 格内圈或侧背攻击时，长武器攻击修正失效且触发解剖级致命暴击"
+    },
+    {
+      "gimmick_id": "hook_sickle_wall_pin",
+      "name": "借铁钩镰反制八斤重刀",
+      "trigger": "on_scarface_defeated",
+      "rule": "刀疤脸倒地后地面遗落三尺铁钩镰，罗兰可借钩头卡住巴克八斤重刀刀根带偏入砖墙并触发钉肩审讯"
+    }
+  ],
+  "mid_battle_dialogue": [
+    {
+      "trigger_id": "trig_b1_02_turn1_ambush",
+      "condition": "turn == 1",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "四道压低的呼吸，外加盐棚门洞里烧铁锅似的燃血燥气。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "铁栅门落锁了……卢卡斯果然先找灰鹫信局来灭口。"
+        },
+        {
+          "speaker_id": "scarface_hook",
+          "speaker_name": "刀疤脸",
+          "text": "铁砧桥摆摊的穷酸相公，今天自己把脑袋往硝皮池子里送！"
+        },
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "上弦弩瞄死中间，两把铁尺堵死退路——先断他双腿！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "窄巷搏命，先杀远程。右腕折三十度，袖铳滑掌。"
+        },
+        {
+          "speaker_id": "crossbow_monkey",
+          "speaker_name": "持弩瘦猴",
+          "text": "这穷学徒袖子里藏了什么——"
+        },
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "小心火器！他有大口径短铳——！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_02_smoke_and_inner_guard",
+      "condition": "on_skill('sleeve_flintlock_shot')",
+      "lines": [
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "两钱三筛黑火药配双颗十字软铅，十步内连面门带锁骨掀翻。"
+        },
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "咳！蓝白硫磺浓烟糊住眼睛了！听声辨位劈死他！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "浓烟挡住视线，贴石灰水地滑步进他怀里。"
+        },
+        {
+          "speaker_id": "scarface_hook",
+          "speaker_name": "刀疤脸",
+          "text": "人呢？！浓烟底下空的——唔，左肋怎么贴了冰！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "三尺钩镰两尺内就是烧火棍。挑腕筋，再切颈总动脉。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_02_slaughterhouse_flank",
+      "condition": "on_enemy_remaining <= 3",
+      "lines": [
+        {
+          "speaker_id": "butcher_cleaver",
+          "speaker_name": "络腮胡打手",
+          "text": "背后堵死他！四斤剔骨肉斧劈碎这小子的后脑勺！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "贴斧锋侧旋错身——双臂高举，左腋窝空门全开。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "七寸三棱刺顺第一肋贯入臂丛神经与锁骨下动脉，穿肺。"
+        },
+        {
+          "speaker_id": "fat_iron_ruler",
+          "speaker_name": "矮胖打手",
+          "text": "六个呼吸三死一伤……鬼啊！快开西头铁栅门！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "掠过膝弯后侧——腘绳肌腱齐根切断，省得追着跑。"
+        },
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "石盲穷书生……你他妈也是喝圣血的持印者？！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "靠劣质圣血催发的一阶燃血，脚步虚浮，全身都是死穴。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_02_hook_parry_duel",
+      "condition": "on_barker_hp_below_50",
+      "lines": [
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "拼了！八斤狼牙锯背重砍刀拦腰斩断你——！！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "脚尖挑起铁钩镰——不硬接刀锋，借钩头卡住刀根死角。"
+        },
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "什么？！重刀被带偏砍死在青砖缝里拔不出来了！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "顶碎右膝，三棱刺钉穿肩胛锁进砖墙。现在谈账。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "八百八十八张领条上重复的那六枚拇指印，人在哪儿？"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_02_post_battle_interrogation",
+      "condition": "on_victory",
+      "lines": [
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "全剁自三街冻死乞丐！六截断指全泡在地窖药酒罐里按印泥！"
+        },
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "一百四十八马克里卢卡斯拿八，我拿十二，一百二十八马克进西后枯井！"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "羊皮暗账还写着近三月代购流民活口三名送入井底……好。"
+        },
+        {
+          "speaker_id": "crooked_nose_buck",
+          "speaker_name": "歪鼻巴克",
+          "text": "小老爷我知道的全倒干净了，放我坐船滚出圣城……"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "text": "我相信你。解骨刀自上颚贯入延髓——只有死人的嘴最牢靠。"
+        }
+      ]
+    }
+  ],
+  "veo_cutin_slots": [
+    {
+      "slot_id": "veo_cutin_B1_02_alley_execution",
+      "trigger_ref": "trig_b1_02_hook_parry_duel",
+      "duration_sec": 10,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Anime-realistic dark noir Victorian cobblestone back-alley under freezing night rain and glowing red paper lantern haze, a lean nineteen-year-old young man in black oilskin sailor jacket and low felt hat slides beneath blue-white gunpowder smoke, hooks a massive saw-backed cleaver into wet brick mortar using an iron sickle, then drives a seven-inch matte black triangular bloodletting stiletto through a burly scarred thug's shoulder pinning him to the wall, cold clinical precision, splashing limewater, 24fps film grain",
+      "sfx_notes": "flintlock_echo_steel_hook_clang_and_brick_pin_thud"
+    }
+  ],
+  "rewards_and_mutations": {
+    "ledger_cards_unlocked": [
+      "EV-V1-10"
+    ],
+    "ledger_card_refs": [
+      "EV-V1-10"
+    ],
+    "cash_delta_silver": 4,
+    "cash_delta_copper": 8,
+    "seized_dirty_notes_silver": 128,
+    "state_mutations": {
+      "roland_purse_silver": 5,
+      "roland_purse_copper": 10,
+      "roland_silver_erosion_pct": 0,
+      "flags_planted": [
+        "flag_barker_eliminated_and_vats_burned",
+        "flag_dry_well_drop_location_known",
+        "flag_live_vagrant_abduction_discovered"
+      ]
+    }
+  }
+}

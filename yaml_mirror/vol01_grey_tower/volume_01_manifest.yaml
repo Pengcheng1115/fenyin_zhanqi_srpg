@@ -1,0 +1,361 @@
+schema_version: fenyin-srpg-v1.0
+volume_id: vol01_grey_tower
+volume_no: 1
+title: 第一卷：灰塔与腐骨
+timeline: 圣历 792 年 10 月 16 日 — 圣历 793 年 5 月 15 日
+chapters_covered:
+  - 1
+  - 36
+playable_slice_only: true
+playable_slice_nodes:
+  - S1-01
+  - B1-01
+  - W1-01
+pacing_rules:
+  max_consecutive_story_nodes: 3
+  max_consecutive_story_minutes: 15
+  actual_max_consecutive_story_nodes_in_vol01: 2
+  actual_max_consecutive_story_minutes_in_vol01: 10.0
+  notes: B1-04 后为 S1-08 -> W1-03(幕间工坊) -> S1-09 -> S1-10 -> Skirmish-01(可选风暴海护航缓冲战)，不仅连续纯剧情节 <= 2 节（即便跳过工坊仍 <= 3 节 / <= 15 分钟），且彻底杜绝跨卷衔接超时。
+overwatch_districts:
+  - id: d1_monastery
+    name: 圣三一修道院与演武场
+    subtitle: 东翼圣殿骑士院 · 三号修械木棚与八角黄沙擂台
+    pos_norm:
+      - 0.78
+      - 0.28
+    node_ids:
+      - S1-01
+      - B1-01
+      - W1-01
+  - id: d2_bell_square
+    name: 钟楼广场代书摊
+    subtitle: 西侧旧钟楼六层阁楼 · 铁砧桥两便士代书摊
+    pos_norm:
+      - 0.54
+      - 0.62
+    node_ids:
+      - S1-02
+      - S1-08
+      - W1-03
+  - id: d3_audit_hall
+    name: 圣座审计院与银像
+    subtitle: 大圣堂三百尺纯银圣像 · 审计司四楼与白石议事厅
+    pos_norm:
+      - 0.48
+      - 0.42
+    node_ids:
+      - S1-03
+      - S1-06
+      - S1-09
+  - id: d4_tannery_alley
+    name: 下城硝皮窄巷
+    subtitle: 第三街区熟石灰池 · 灰鹫军属信局暗巷截杀
+    pos_norm:
+      - 0.74
+      - 0.72
+    node_ids:
+      - S1-04
+      - B1-02
+  - id: d5_ancient_aqueduct
+    name: 地下三层古暗渠
+    subtitle: 修道院地底百二十尺 · 帝国排水迷宫与三号蓄水池
+    pos_norm:
+      - 0.24
+      - 0.68
+    node_ids:
+      - S1-05
+      - B1-03
+      - W1-02
+  - id: d6_mercy_northgate
+    name: 慈悲堂与北门车站
+    subtitle: 瓦砾巷停尸解剖室 · 蒸汽车站三号站台与南下航线
+    pos_norm:
+      - 0.22
+      - 0.28
+    node_ids:
+      - S1-07
+      - B1-04
+      - S1-10
+      - Skirmish-01
+file_mapping:
+  S1-01: story_nodes/S1-01_october_coal.json
+  S1-02: story_nodes/S1-02_bell_tower_scribe.json
+  S1-03: story_nodes/S1-03_silver_statue_888.json
+  S1-04: story_nodes/S1-04_leaden_coffins.json
+  S1-05: story_nodes/S1-05_ginger_tea_aqueduct.json
+  S1-06: story_nodes/S1-06_golden_wheat_cake.json
+  S1-07: story_nodes/S1-07_pork_bean_soup.json
+  S1-08: story_nodes/S1-08_glorious_ashes.json
+  S1-09: story_nodes/S1-09_left_hand_dungeon.json
+  S1-10: story_nodes/S1-10_departure_soren.json
+  B1-01: tactical_stages/B1-01_training_ground.json
+  B1-02: tactical_stages/B1-02_tannery_alley.json
+  B1-03: tactical_stages/B1-03_ancient_cistern.json
+  B1-04: tactical_stages/B1-04_mercy_hall_blaze.json
+path_sequence:
+  - S1-01
+  - S1-02
+  - B1-01
+  - W1-01
+  - S1-03
+  - S1-04
+  - B1-02
+  - S1-05
+  - B1-03
+  - W1-02
+  - S1-06
+  - S1-07
+  - B1-04
+  - S1-08
+  - W1-03
+  - S1-09
+  - S1-10
+  - Skirmish-01
+nodes:
+  - node_id: S1-01
+    node_type: story_node
+    title: 十月煤价与老马修的火漆
+    source_chapters:
+      - 1
+    file_path: story_nodes/S1-01_october_coal.json
+    est_play_minutes: 3.5
+    ledger_card_refs:
+      - EV-V1-01
+      - EV-V1-02
+    next_node_id: S1-02
+    slice_next_node_id: B1-01
+  - node_id: S1-02
+    node_type: story_node
+    title: 钟楼赌盘与两便士代书摊
+    source_chapters:
+      - 2
+      - 3
+      - 4
+      - 5
+    file_path: story_nodes/S1-02_bell_tower_scribe.json
+    est_play_minutes: 4.5
+    ledger_card_refs:
+      - EV-V1-03
+      - EV-V1-04
+    next_node_id: B1-01
+  - node_id: B1-01
+    node_type: tactical_stage
+    title: 演武场跨院联合演习：甲组 vs 乙组（8v8）
+    source_chapters:
+      - 6
+    file_path: tactical_stages/B1-01_training_ground.json
+    map_size:
+      - 16
+      - 12
+    est_play_minutes: 18.0
+    next_node_id: W1-01
+  - node_id: W1-01
+    node_type: workshop_intermission
+    title: 东翼修械驻地整备：赌金复盘与初阶改造
+    source_chapters: []
+    est_play_minutes: 3.0
+    purse_copper: 38
+    silver_quota_grant: 2
+    ledger_summary:
+      - 个人账本余额：38 铜便士（第 6 章赌金 12 押注赢 28 净赚 16 文后锁定结余）
+      - 跨院演习耗材：木弹与绷带由两院公账核销，个人铜钱零损耗
+      - 驻地奖励：新增 2 点军费配额（silver_quota），供工坊初阶改械二选一或双项解锁
+    workshop_upgrades:
+      - upgrade_id: smoothbore_polishing
+        name: 滑膛重管内壁抛光
+        cost_quota: 1
+        target: 托比手铳 / 诺亚步铳
+        effect: 消除木弹擦膛卡涩，演习后实弹命中 +8%
+      - upgrade_id: magnesium_flash_proto
+        name: 八角镁粉强光弹雏形
+        cost_quota: 1
+        target: 托比便携强光匣
+        effect: 解锁夜间暗室强光致盲筹备，后续关卡生效
+    workshop_actions:
+      - 复盘随身 38 铜便士现钱明细与演习零私费公账核销表
+      - 消耗 2 点军费配额解锁滑膛抛光与八角镁粉弹雏形
+      - 阅读甲组同窗 6 段驻地休整短对话与检视 EV-V1-01/02
+    camp_dialogues:
+      - speaker: 托比·瓦特
+        text: 这把八角强光灯芯刚涂好石蜡防潮，下回进地底黑道绝不会再哑火。
+      - speaker: 加尔文·克劳狄乌斯
+        text: 阔剑尾锥半盎司黑铅已旋光，你算过十步内劈开铁包盾所需的发力弧。
+      - speaker: 亚瑟·莱昂哈特
+        text: 今天乙组三盾阵换我也吃不消。下周一抽签核账若遇掣肘，随时报我名字。
+      - speaker: 马蒂亚斯·福格特
+        text: 演习津贴记清两笔，我寄回北境老家的那两银马克汇票没漏半文。
+      - speaker: 诺亚·费舍尔
+        text: 石板道上测距木尺偏了半分，修完弩弦准星还能再紧三厘。
+      - speaker: 汉娜与艾格妮丝
+        text: 绷带余量还有十一卷，下回出外勤先挑干净草纸给伤兵垫上。
+    next_node_id: S1-03
+  - node_id: S1-03
+    node_type: story_node
+    title: 三百尺银像与 888 张假领条
+    source_chapters:
+      - 7
+      - 8
+      - 9
+    file_path: story_nodes/S1-03_silver_statue_888.json
+    est_play_minutes: 4.5
+    ledger_card_refs:
+      - EV-V1-05
+      - EV-V1-06
+    next_node_id: S1-04
+  - node_id: S1-04
+    node_type: story_node
+    title: 灰骸初现与活埋铅棺
+    source_chapters:
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+    file_path: story_nodes/S1-04_leaden_coffins.json
+    est_play_minutes: 5.0
+    ledger_card_refs:
+      - EV-V1-07
+      - EV-V1-08
+      - EV-V1-09
+    next_node_id: B1-02
+  - node_id: B1-02
+    node_type: tactical_stage
+    title: 硝皮窄巷：十息截杀灰鹫局
+    source_chapters:
+      - 16
+    file_path: tactical_stages/B1-02_tannery_alley.json
+    map_size:
+      - 28
+      - 18
+    est_play_minutes: 28.0
+    unlocks_ledger_cards:
+      - EV-V1-10
+    next_node_id: S1-05
+  - node_id: S1-05
+    node_type: story_node
+    title: 司长室姜茶与地下暗渠
+    source_chapters:
+      - 17
+      - 18
+      - 19
+    file_path: story_nodes/S1-05_ginger_tea_aqueduct.json
+    est_play_minutes: 4.5
+    ledger_card_refs:
+      - EV-V1-11
+    next_node_id: B1-03
+  - node_id: B1-03
+    node_type: tactical_stage
+    title: 古排水蓄水池：破境解构之瞳
+    source_chapters:
+      - 20
+      - 21
+    file_path: tactical_stages/B1-03_ancient_cistern.json
+    map_size:
+      - 30
+      - 20
+    est_play_minutes: 35.0
+    next_node_id: W1-02
+  - node_id: W1-02
+    node_type: workshop_intermission
+    title: 幕间工坊与账房：暗渠战后整备与毒血档案核对
+    source_chapters: []
+    est_play_minutes: 3.0
+    workshop_actions:
+      - 登记罗兰二阶【解构之瞳】解锁状态与亚瑟第 4–6 肋骨骨裂减益
+      - 封存小伊恩 146 铜便士与灰鹫 128 银马克暗票证据
+      - 维护火铳防潮装药并查看 EV-V1-10 至 EV-V1-11
+    next_node_id: S1-06
+  - node_id: S1-06
+    node_type: story_node
+    title: 善后笔录与胃袋里的金麦饼
+    source_chapters:
+      - 21
+      - 22
+      - 23
+      - 24
+    file_path: story_nodes/S1-06_golden_wheat_cake.json
+    est_play_minutes: 4.5
+    ledger_card_refs:
+      - EV-V1-12
+      - EV-V1-13
+    next_node_id: S1-07
+  - node_id: S1-07
+    node_type: story_node
+    title: 调档令与父子的咸肉豆汤
+    source_chapters:
+      - 25
+      - 26
+    file_path: story_nodes/S1-07_pork_bean_soup.json
+    est_play_minutes: 4.5
+    ledger_card_refs:
+      - EV-V1-14
+    next_node_id: B1-04
+  - node_id: B1-04
+    node_type: tactical_stage
+    title: 慈悲堂火海：最后的八十二刻度
+    source_chapters:
+      - 27
+    file_path: tactical_stages/B1-04_mercy_hall_blaze.json
+    map_size:
+      - 30
+      - 22
+    est_play_minutes: 35.0
+    next_node_id: S1-08
+  - node_id: S1-08
+    node_type: story_node
+    title: 滴水不漏的哀荣与阁楼买路
+    source_chapters:
+      - 28
+      - 29
+    file_path: story_nodes/S1-08_glorious_ashes.json
+    est_play_minutes: 4.5
+    ledger_card_refs:
+      - EV-V1-15
+    next_node_id: W1-03
+  - node_id: W1-03
+    node_type: workshop_intermission
+    title: 幕间工坊与账房：十枚金王冠分拨与双刀卷宗复核
+    source_chapters: []
+    est_play_minutes: 3.0
+    workshop_actions:
+      - 盘存 10 金王冠扣 1 退 9 与 10 银马克丧葬银流水
+      - 整理美第奇 7 张汇票 114,000 银马克与北邦协济 48,200 银马克总清单
+      - 检修“丧钟”双管闭锁机簧并校验 24 发十字刻痕缚银独头弹
+    next_node_id: S1-09
+  - node_id: S1-09
+    node_type: story_node
+    title: 左手反书递刀与黑牢点题
+    source_chapters:
+      - 30
+      - 31
+      - 32
+    file_path: story_nodes/S1-09_left_hand_dungeon.json
+    est_play_minutes: 5.0
+    ledger_card_refs:
+      - EV-V1-16
+    next_node_id: S1-10
+  - node_id: S1-10
+    node_type: story_node
+    title: 春雪分道与出圣城记
+    source_chapters:
+      - 33
+      - 34
+      - 35
+      - 36
+    file_path: story_nodes/S1-10_departure_soren.json
+    est_play_minutes: 4.5
+    ledger_card_refs:
+      - EV-V1-17
+      - EV-V1-18
+    next_node_id: vol02_prelude_skirmish
+  - node_id: Skirmish-01
+    alias_id: vol02_prelude_skirmish
+    node_type: optional_skirmish
+    optional: true
+    title: 风暴海护航缓冲战：铁轨劫匪与海港水鬼演习
+    source_chapters: []
+    est_play_minutes: 20.0
+    purpose: 卷末玩法缓冲阀，在进入第二卷 S2-01 / S2-02 前提供可选战棋实操并预热生铅樟木箱与定装弹试验
+    next_node_id: S2-01

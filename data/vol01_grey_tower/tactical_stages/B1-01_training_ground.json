@@ -1,0 +1,801 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "stage_id": "B1-01",
+  "node_type": "tactical_stage",
+  "title": "演武场跨院联合演习：甲组 vs 乙组（8v8）",
+  "source_chapters": [
+    6
+  ],
+  "timeline": "圣历792年10月20日（周日）09:00 - 09:45",
+  "location": "圣三一修道院东翼演武场（西侧邻三号修械木棚）",
+  "est_play_minutes": 18,
+  "next_node_id": "W1-01",
+  "stage_assets": {
+    "bg_4k_ids": [
+      "BG_EAST_WING_SHED3",
+      "b1_01_arena_22x16"
+    ],
+    "tileset_id": "tactical_gothic_96",
+    "bgm_id": "BGM_STEEL_AND_WHETSTONE",
+    "ambient_sfx": [
+      "SFX_WIND_ACROSS_SAND_ARENA",
+      "SFX_WOOD_SWORD_CLASH",
+      "SFX_BOOT_CRUNCH_GRAVEL"
+    ]
+  },
+  "map_spec": {
+    "width": 16,
+    "height": 12,
+    "tile_size": 96,
+    "tileset_id": "tactical_gothic_96",
+    "biome": "soren_academy_joint_drill_yard",
+    "ascii_rows": [
+      "################",
+      "#WW==^^^^^^^^=##",
+      "#W===.P..P.==~##",
+      "#W==..~..~....=#",
+      "#====.P..P.====#",
+      "#E=~........~==#",
+      "#E=~........~==#",
+      "#====.P..P.====#",
+      "#W==..~..~....=#",
+      "#W===.P..P.==~##",
+      "#WW==^^^^^^^^=##",
+      "################"
+    ],
+    "legend": {
+      "#": {
+        "name": "石砌围墙与看台底座",
+        "passable": false,
+        "cover_def": 4,
+        "destructible": false,
+        "move_cost": 99
+      },
+      "W": {
+        "name": "三号修械木棚侧壁",
+        "passable": false,
+        "cover_def": 4,
+        "destructible": false,
+        "move_cost": 99
+      },
+      "=": {
+        "name": "演武场青灰石板通路",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      },
+      ".": {
+        "name": "中央黄沙演武擂台",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      },
+      "^": {
+        "name": "南北看台高地石阶",
+        "passable": true,
+        "cover_def": 0,
+        "elevation": 1,
+        "destructible": false,
+        "move_cost": 1
+      },
+      "~": {
+        "name": "深沙陷脚区（移动消耗 2）",
+        "passable": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 2
+      },
+      "P": {
+        "name": "木桩拒马（本关仅作阻挡）",
+        "passable": false,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 99
+      },
+      "E": {
+        "name": "西侧演武拱门撤离点",
+        "passable": true,
+        "is_exit": true,
+        "cover_def": 0,
+        "destructible": false,
+        "move_cost": 1
+      }
+    },
+    "special_zones": [
+      {
+        "zone_id": "west_retreat_arch",
+        "name": "演武场西侧拱门退场口",
+        "coords": [
+          [1, 5],
+          [1, 6]
+        ],
+        "effect": "医务担架通道与规范撤离锚点"
+      },
+      {
+        "zone_id": "north_bleacher_perch",
+        "name": "北看台高地石阶",
+        "coords": [
+          [10, 1],
+          [11, 1],
+          [12, 1]
+        ],
+        "effect": "乙组弩手初始阵地（本关未解锁高低差修正）"
+      }
+    ]
+  },
+  "units_player": [
+    {
+      "id": "calvin_claudius",
+      "name": "加尔文",
+      "short_label": "加尔",
+      "role": "重剑破盾 · 甲组前锋",
+      "spawn": [3, 5],
+      "facing": "E",
+      "stats": {
+        "hp": 120,
+        "atk": 29,
+        "def": 16,
+        "mov": 5,
+        "rng": 1,
+        "silver_seal_tier": 2,
+        "initial_silver_erosion": 18,
+        "weapon": "十一磅五尺演习无锋乌钢阔剑"
+      },
+      "skills": [
+        {
+          "skill_id": "heavy_cleave",
+          "name": "沉肩劈盾",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.25,
+          "breaks_shield": true,
+          "cost_erosion": 0,
+          "effect": "125% 伤害；命中正面盾牌时直接震碎圆盾，侧背攻击触发 180 度暴击"
+        }
+      ]
+    },
+    {
+      "id": "arthur_leonhardt",
+      "name": "亚瑟",
+      "short_label": "亚瑟",
+      "role": "圣殿鸢盾 · 甲组主将",
+      "is_commander": true,
+      "spawn": [3, 6],
+      "facing": "E",
+      "stats": {
+        "hp": 115,
+        "atk": 22,
+        "def": 18,
+        "mov": 5,
+        "rng": 1,
+        "shield_type": "圣殿鸢盾",
+        "shield_hp": 70,
+        "shield_front_dr": 0.45,
+        "weapon": "演习礼制长剑 + 圣殿鸢盾"
+      },
+      "skills": [
+        {
+          "skill_id": "shield_bash_strike",
+          "name": "鸢盾突刺",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.15,
+          "breaks_shield": false,
+          "cost_erosion": 0,
+          "effect": "正面持有 45% 盾牌减伤，稳定推进 115% 伤害并巩固前排朝向"
+        }
+      ]
+    },
+    {
+      "id": "roland_wynne",
+      "name": "罗兰",
+      "short_label": "罗兰",
+      "role": "刺剑游击 · 核饷助教",
+      "is_commander": true,
+      "spawn": [2, 5],
+      "facing": "E",
+      "stats": {
+        "hp": 84,
+        "atk": 20,
+        "def": 11,
+        "mov": 5,
+        "rng": 1,
+        "initial_silver_erosion": 0,
+        "weapon": "平头演习细刺剑"
+      },
+      "skills": [
+        {
+          "skill_id": "flank_estoc",
+          "name": "挑腕刺角",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.20,
+          "breaks_shield": false,
+          "cost_erosion": 0,
+          "effect": "专攻侧翼与背后死角，触发朝向侧背额外暴击率并撕开盾防"
+        }
+      ]
+    },
+    {
+      "id": "matthias_vogt",
+      "name": "马蒂亚斯",
+      "short_label": "马蒂",
+      "role": "拒马方盾 · 盾枪兵",
+      "spawn": [4, 4],
+      "facing": "E",
+      "stats": {
+        "hp": 105,
+        "atk": 20,
+        "def": 16,
+        "mov": 4,
+        "rng": 2,
+        "shield_type": "工兵方盾",
+        "shield_hp": 60,
+        "shield_front_dr": 0.45,
+        "weapon": "七尺包头演习短矛 + 工兵方盾"
+      },
+      "skills": [
+        {
+          "skill_id": "pike_thrust_over_shield",
+          "name": "隔盾刺击",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 2,
+          "power_mult": 1.10,
+          "breaks_shield": false,
+          "cost_erosion": 0,
+          "effect": "可自方盾后突刺 1-2 格内敌军，正面自带 45% 持盾减伤"
+        }
+      ]
+    },
+    {
+      "id": "toby_watt",
+      "name": "托比",
+      "short_label": "托比",
+      "role": "木弹散铳 · 近战火力",
+      "spawn": [2, 7],
+      "facing": "E",
+      "stats": {
+        "hp": 72,
+        "atk": 23,
+        "def": 9,
+        "mov": 4,
+        "rng": 2,
+        "weapon": "演习木屑散弹手铳"
+      },
+      "skills": [
+        {
+          "skill_id": "timber_buckshot",
+          "name": "近距霰击",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 2,
+          "power_mult": 1.25,
+          "breaks_shield": true,
+          "cost_erosion": 0,
+          "effect": "1-2 格近距离高冲击木屑霰弹，大概率崩裂包铁圆盾"
+        }
+      ]
+    },
+    {
+      "id": "noah_fischer",
+      "name": "诺亚",
+      "short_label": "诺亚",
+      "role": "钢丝轻弩 · 远程点射",
+      "spawn": [3, 9],
+      "facing": "E",
+      "stats": {
+        "hp": 70,
+        "atk": 21,
+        "def": 9,
+        "mov": 4,
+        "rng": 4,
+        "weapon": "演习钢丝轻弩"
+      },
+      "skills": [
+        {
+          "skill_id": "precision_bolt",
+          "name": "精密点射",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 2,
+          "range_max": 4,
+          "power_mult": 1.15,
+          "breaks_shield": false,
+          "cost_erosion": 0,
+          "effect": "2-4 格远距精准点射，绕打侧翼暴露单位与北台弩手"
+        }
+      ]
+    },
+    {
+      "id": "hannah_weiss",
+      "name": "汉娜",
+      "short_label": "汉娜",
+      "role": "野战药包 · 中距医护",
+      "spawn": [2, 4],
+      "facing": "E",
+      "stats": {
+        "hp": 74,
+        "atk": 12,
+        "def": 10,
+        "mov": 5,
+        "rng": 2,
+        "weapon": "石炭酸抛掷急救包"
+      },
+      "skills": [
+        {
+          "skill_id": "field_medkit_toss",
+          "name": "抛掷急救包",
+          "type": "active",
+          "target_type": "ally",
+          "range_min": 0,
+          "range_max": 2,
+          "heal_amount": 32,
+          "cost_erosion": 0,
+          "effect": "向 2 格内友军投掷石炭酸急救包，立即恢复 32 点生命"
+        }
+      ]
+    },
+    {
+      "id": "agnes_reuter",
+      "name": "艾格妮丝",
+      "short_label": "艾格",
+      "role": "外科修女 · 贴身大疗",
+      "spawn": [2, 6],
+      "facing": "E",
+      "stats": {
+        "hp": 72,
+        "atk": 10,
+        "def": 11,
+        "mov": 4,
+        "rng": 1,
+        "weapon": "急救绷带与苦艾洗液"
+      },
+      "skills": [
+        {
+          "skill_id": "surgical_stitch",
+          "name": "野战清创术",
+          "type": "active",
+          "target_type": "ally",
+          "range_min": 0,
+          "range_max": 1,
+          "heal_amount": 44,
+          "cost_erosion": 0,
+          "effect": "贴身 1 格对受伤队友进行清创包扎，稳定恢复 44 点生命"
+        }
+      ]
+    }
+  ],
+  "units_enemy": [
+    {
+      "id": "julian_mohr",
+      "name": "朱利安·莫尔",
+      "short_label": "朱利",
+      "role": "乙组主将 · 决斗轻圆盾",
+      "is_boss": true,
+      "spawn": [12, 5],
+      "facing": "W",
+      "stats": {
+        "hp": 110,
+        "atk": 23,
+        "def": 15,
+        "mov": 5,
+        "rng": 1,
+        "shield_type": "包铁决斗轻圆盾",
+        "shield_hp": 55,
+        "shield_front_dr": 0.45,
+        "weapon": "钝锋长刺剑 + 轻圆盾"
+      },
+      "skills": [
+        {
+          "skill_id": "duelist_lunge",
+          "name": "爵位突刺",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.15,
+          "cost_erosion": 0,
+          "effect": "正面盾护 45%，贴身快剑压制甲组前锋"
+        }
+      ]
+    },
+    {
+      "id": "cole",
+      "name": "科尔",
+      "short_label": "科尔",
+      "role": "乙组重盾 · 攻城重圆盾",
+      "spawn": [10, 4],
+      "facing": "W",
+      "stats": {
+        "hp": 102,
+        "atk": 18,
+        "def": 16,
+        "mov": 4,
+        "rng": 1,
+        "shield_type": "攻城双层重圆盾",
+        "shield_hp": 75,
+        "shield_front_dr": 0.55,
+        "weapon": "重铁尺 + 双层重圆盾"
+      },
+      "skills": [
+        {
+          "skill_id": "heavy_shield_crush",
+          "name": "重盾撞击",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.05,
+          "cost_erosion": 0,
+          "effect": "正面持有 55% 厚盾减伤，需靠破盾技或绕侧背瓦解"
+        }
+      ]
+    },
+    {
+      "id": "vincent",
+      "name": "文森特",
+      "short_label": "文森",
+      "role": "乙组轻骑 · 高速切后排",
+      "spawn": [10, 7],
+      "facing": "W",
+      "stats": {
+        "hp": 78,
+        "atk": 21,
+        "def": 11,
+        "mov": 6,
+        "rng": 1,
+        "weapon": "钝锋轻骑军刀"
+      },
+      "skills": [
+        {
+          "skill_id": "cavalry_flank_cut",
+          "name": "斜翼奔袭",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.20,
+          "cost_erosion": 0,
+          "effect": "六格高机动沿深沙区切入侧翼，威胁后排医护与射手"
+        }
+      ]
+    },
+    {
+      "id": "east_shield_a",
+      "name": "乙组盾卫甲",
+      "short_label": "盾甲",
+      "role": "乙组标准剑盾骑士生",
+      "spawn": [9, 5],
+      "facing": "W",
+      "stats": {
+        "hp": 86,
+        "atk": 17,
+        "def": 14,
+        "mov": 4,
+        "rng": 1,
+        "shield_type": "学院制式圆盾",
+        "shield_hp": 45,
+        "shield_front_dr": 0.45,
+        "weapon": "木制练习剑 + 学院圆盾"
+      },
+      "skills": [
+        {
+          "skill_id": "standard_slash_a",
+          "name": "横盾劈砍",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.0,
+          "cost_erosion": 0,
+          "effect": "架盾稳守中路通道"
+        }
+      ]
+    },
+    {
+      "id": "east_shield_b",
+      "name": "乙组盾卫乙",
+      "short_label": "盾乙",
+      "role": "乙组标准剑盾骑士生",
+      "spawn": [9, 6],
+      "facing": "W",
+      "stats": {
+        "hp": 86,
+        "atk": 17,
+        "def": 14,
+        "mov": 4,
+        "rng": 1,
+        "shield_type": "学院制式圆盾",
+        "shield_hp": 45,
+        "shield_front_dr": 0.45,
+        "weapon": "木制练习剑 + 学院圆盾"
+      },
+      "skills": [
+        {
+          "skill_id": "standard_slash_b",
+          "name": "横盾劈砍",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 1,
+          "power_mult": 1.0,
+          "cost_erosion": 0,
+          "effect": "协同科尔保护乙组正面防线"
+        }
+      ]
+    },
+    {
+      "id": "east_lancer_a",
+      "name": "乙组枪骑生",
+      "short_label": "枪骑",
+      "role": "乙组突击长枪生",
+      "spawn": [11, 6],
+      "facing": "W",
+      "stats": {
+        "hp": 76,
+        "atk": 20,
+        "def": 11,
+        "mov": 5,
+        "rng": 2,
+        "weapon": "钝头七尺木骑枪"
+      },
+      "skills": [
+        {
+          "skill_id": "lancer_thrust",
+          "name": "二格长刺",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 1,
+          "range_max": 2,
+          "power_mult": 1.10,
+          "cost_erosion": 0,
+          "effect": "隔前排盾兵补刺一至二格内甲组单位"
+        }
+      ]
+    },
+    {
+      "id": "east_crossbow_a",
+      "name": "北台弩手甲",
+      "short_label": "弩甲",
+      "role": "乙组北看台轻弩手",
+      "spawn": [10, 1],
+      "facing": "W",
+      "stats": {
+        "hp": 64,
+        "atk": 17,
+        "def": 8,
+        "mov": 4,
+        "rng": 3,
+        "weapon": "木矢轻弩"
+      },
+      "skills": [
+        {
+          "skill_id": "crossbow_shot_a",
+          "name": "北台平射",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 2,
+          "range_max": 3,
+          "power_mult": 1.0,
+          "cost_erosion": 0,
+          "effect": "二至三格木矢射击，优先狙击无盾脆皮目标"
+        }
+      ]
+    },
+    {
+      "id": "east_crossbow_b",
+      "name": "北台弩手乙",
+      "short_label": "弩乙",
+      "role": "乙组北看台轻弩手",
+      "spawn": [12, 1],
+      "facing": "W",
+      "stats": {
+        "hp": 64,
+        "atk": 17,
+        "def": 8,
+        "mov": 4,
+        "rng": 3,
+        "weapon": "木矢轻弩"
+      },
+      "skills": [
+        {
+          "skill_id": "crossbow_shot_b",
+          "name": "北台平射",
+          "type": "active",
+          "target_type": "enemy",
+          "range_min": 2,
+          "range_max": 3,
+          "power_mult": 1.0,
+          "cost_erosion": 0,
+          "effect": "压制北侧通道接敌单位"
+        }
+      ]
+    }
+  ],
+  "units_npc": [],
+  "battle_rules": {
+    "phases": 1,
+    "turn_limit": 15,
+    "casualty_mode": "drill_retreat",
+    "enabled_systems": [
+      "move_attack",
+      "facing",
+      "shield"
+    ],
+    "locked_systems": [
+      "elevation",
+      "cover",
+      "silver_erosion",
+      "ammo_reload",
+      "misfire"
+    ],
+    "victory_conditions": [
+      "击倒乙组全员 8 人，或击倒乙组主将朱利安·莫尔且剩余敌方少于 3 人"
+    ],
+    "defeat_conditions": [
+      "我方主将亚瑟或罗兰体力归零演习退场",
+      "超过 15 回合未决出胜负"
+    ],
+    "silver_ammo_economy": {
+      "pre_battle_service_fee_copper": 0,
+      "roland_wager_stake_copper": 0,
+      "total_cash_after_stage_copper": 38,
+      "silver_quota_reward": 2,
+      "drill_note": "全部木弹与绷带按学院公账核销，随身保持 38 铜便士不变，胜出获配额 +2"
+    }
+  },
+  "map_gimmicks": [
+    {
+      "gimmick_id": "move_attack_and_heal_basics",
+      "name": "规则一：移动、攻击与友军治疗",
+      "trigger": "always",
+      "rule": "全员每回合移动后可执行 1 次主动攻击或医护包扎；第 1 至 2 回合即爆发接敌"
+    },
+    {
+      "gimmick_id": "directional_facing_multiplier",
+      "name": "规则二：四向朝向侧背加成",
+      "trigger": "always",
+      "rule": "待机前可微调朝向；从目标侧翼攻击伤害 +15%，从背后 180 度袭击伤害 +30% 必暴且直接无视正面盾牌"
+    },
+    {
+      "gimmick_id": "physical_shield_break",
+      "name": "规则三：实体盾牌正面减伤与破盾",
+      "trigger": "always",
+      "rule": "持盾单位正面格挡 45% 至 55% 伤害；利用绕侧背攻击，或以加尔文/托比带破盾标签之战技击碎圆盾"
+    }
+  ],
+  "mid_battle_dialogue": [
+    {
+      "trigger_id": "trig_b1_01_drill_intro",
+      "condition": "turn == 1",
+      "lines": [
+        {
+          "speaker_id": "arthur_leonhardt",
+          "speaker_name": "亚瑟",
+          "speaker_subtitle": "亚瑟·莱昂哈特 · 甲组实训统帅",
+          "text": "甲组全员注意，乙组列了三面重盾带两名看台弩手，勿硬顶正面木盾。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "speaker_subtitle": "罗兰·维恩 · 甲组随队助教",
+          "text": "公发木盾正面减伤极厚，侧翼和背后才是空档。全员稳住阵型绕翼推进。"
+        },
+        {
+          "speaker_id": "calvin_claudius",
+          "speaker_name": "加尔文",
+          "speaker_subtitle": "加尔文 · 甲组重剑前锋",
+          "text": "科尔那面双层包铁重盾交给我正面劈开，其他人盯紧文森特的轻骑包抄。"
+        },
+        {
+          "speaker_id": "julian_mohr",
+          "speaker_name": "朱利安",
+          "speaker_subtitle": "朱利安·莫尔 · 乙组男爵统领",
+          "text": "乙组各就各位，铁盾卡死中路，放文森特沿边沙线去抓对面的医生！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_01_flank_support",
+      "condition": "turn == 2",
+      "lines": [
+        {
+          "speaker_id": "matthias_vogt",
+          "speaker_name": "马蒂亚斯",
+          "speaker_subtitle": "马蒂亚斯 · 甲组盾枪兵",
+          "text": "我的短矛能隔盾戳出两格，谁敢往前凑就先尝一矛。"
+        },
+        {
+          "speaker_id": "noah_fischer",
+          "speaker_name": "诺亚",
+          "speaker_subtitle": "诺亚 · 西翼长弩手",
+          "text": "风偏算好了，北台那两个弩手一旦探头露腰，我就点名废掉他的射界。"
+        },
+        {
+          "speaker_id": "hannah_weiss",
+          "speaker_name": "汉娜",
+          "speaker_subtitle": "汉娜 · 防疫科配药生",
+          "text": "前排伤了就喊，两格以内石炭酸急救包我能直接抛过去。"
+        },
+        {
+          "speaker_id": "agnes_reuter",
+          "speaker_name": "艾格妮丝",
+          "speaker_subtitle": "艾格妮丝 · 医寮见习修女",
+          "text": "重伤员退半步靠近我，一格贴身清创包扎最快把人拉回来。"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_01_shield_break",
+      "condition": "first_shield_broken",
+      "lines": [
+        {
+          "speaker_id": "toby_watt",
+          "speaker_name": "托比",
+          "speaker_subtitle": "托比 · 军械木弹手",
+          "text": "打碎了！正面破盾或者绕侧背一刺，那面铁包木盾就形同虚设！"
+        },
+        {
+          "speaker_id": "cole",
+          "speaker_name": "科尔",
+          "speaker_subtitle": "科尔 · 乙组重盾兵",
+          "text": "好沉的劈力……这一剑从受力错位劈进来，整臂麻得抬不起盾牌！"
+        }
+      ]
+    },
+    {
+      "trigger_id": "trig_b1_01_victory",
+      "condition": "victory",
+      "lines": [
+        {
+          "speaker_id": "arthur_leonhardt",
+          "speaker_name": "亚瑟",
+          "speaker_subtitle": "亚瑟·莱昂哈特 · 甲组实训统帅",
+          "text": "演习鸣金！两队收械整队，伤员由医务官登记退场。"
+        },
+        {
+          "speaker_id": "roland_wynne",
+          "speaker_name": "罗兰",
+          "speaker_subtitle": "罗兰·维恩 · 甲组随队助教",
+          "text": "耗材公账全额核销，随身仍是三十八铜便士。获批二点军费配额，回棚整备。"
+        }
+      ]
+    }
+  ],
+  "veo_cutin_slots": [
+    {
+      "slot_id": "veo_cutin_B1_01_shatter_three_shields",
+      "trigger_ref": "trig_b1_01_shield_break",
+      "duration_sec": 8,
+      "format": "1080p24_av1_fullscreen",
+      "visual_prompt_en": "Anime-realistic dark gothic academy drill yard duel on square stone and ochre sand floor, a gaunt black-haired young knight swings a heavy dull steel broadsword to crack an iron-bound oak round shield into flying splinters in dramatic slow motion, muted slate and ochre palette, 24fps film grain.",
+      "sfx_notes": "Heavy oak shield crack, ring of dull steel on iron rim, gravel footwork crunch."
+    }
+  ],
+  "rewards_and_mutations": {
+    "ledger_cards_unlocked": [],
+    "ledger_card_refs": [],
+    "cash_delta_copper": 0,
+    "silver_quota_reward": 2,
+    "state_mutations": {
+      "calvin_chief_title_retained": true,
+      "roland_purse_copper": 38,
+      "silver_quota_delta": 2,
+      "flags_planted": [
+        "flag_joint_drill_b1_01_cleared",
+        "flag_earned_silver_quota_2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,507 @@
+schema_version: fenyin-srpg-v1.0
+stage_id: B1-04
+node_type: tactical_stage
+title: 慈悲堂火海：最后的八十二刻度
+source_chapters:
+  - 27
+timeline: "圣历792年11月7日（周四）21:10 - 22:15"
+location: 圣三一修道院北后墙外·瓦砾巷深处慈悲堂与地下室三尺窄门
+est_play_minutes: 35
+next_node_id: S1-08
+stage_assets:
+  bg_4k_ids:
+    - bg_mercy_hall_whale_oil_corridor_4k
+    - bg_mercy_hall_blazing_snow_ruins_4k
+  bgm_id: bgm_eighty_two_percent_funeral_pyre
+  ambient_sfx:
+    - blizzard_howl_alley
+    - oak_bar_hammer_shatter
+    - double_thunderbuss_roar
+    - whale_oil_hellfire_collapse
+map_spec:
+  width: 30
+  height: 22
+  biome: burning_morgue_hall_and_narrow_basement_door
+  ascii_rows:
+    - "##############################"
+    - "#***======#..SS..SS..#..FFFF.#"
+    - "#**^^^^^==D...........FF#FF.##"
+    - "#**^^^^^==D..........JFFFF.F.#"
+    - "#**^^^^^==#..........#JFF#FF.#"
+    - "#***======#..SS..SS..#..JJFF.#"
+    - "#**=======#............FF#F.##"
+    - "#**==P==P=#.O..O......JFFFF..#"
+    - "#**=======#.......O..#.FF#FF.#"
+    - G**=======D..TTTT..###JFFFFF.#
+    - G**==P====DJJJJJJJJNN...JJFF.#
+    - G**=======DJJJJJJJJNN...FFJJ.#
+    - G**=======D..TTTT..###JFFFFF.#
+    - "#**==P====#.......O..#.FF#FF.#"
+    - "#**=======#.O..O......JFFFF..#"
+    - "#**=======#............FF#F.##"
+    - "#**==P==P=#..SS..SS..#..JJFF.#"
+    - "#**=======#..........#JFF#FF.#"
+    - "#***======D...........JFFFF.F#"
+    - "#***======D..SS..SS....FF#FF.#"
+    - "#***======#..........#..FFFF.#"
+    - "##############################"
+  legend:
+    "#":
+      name: 慈悲堂厚青石外墙与药库隔墙
+      passable: false
+      cover_def: 5
+      destructible: false
+    G:
+      name: 北门突围重铁门
+      passable: false
+      cover_def: 4
+      destructible: true
+      hp: 60
+    "*":
+      name: 瓦砾巷门外风雪石板路
+      passable: true
+      cover_def: 0
+      destructible: false
+      move_cost: 1
+    =:
+      name: 前院石柱回廊石板与钟楼石阶
+      passable: true
+      cover_def: 0
+      destructible: false
+      move_cost: 1
+    P:
+      name: 前院回廊承重石柱
+      passable: false
+      cover_def: 4
+      destructible: false
+    ^:
+      name: 钟楼高点瞭望台（海拔+2）
+      passable: true
+      cover_def: 2
+      elevation: 2
+      destructible: false
+      move_cost: 1
+    D:
+      name: 被碎骨战锤砸开的包铁橡木大门
+      passable: true
+      cover_def: 1
+      destructible: false
+      move_cost: 1
+    T:
+      name: 黑石解剖台（夹出三尺窄道）
+      passable: false
+      cover_def: 4
+      destructible: false
+    O:
+      name: 五十斤精炼鲸油桶（共6桶·可爆燃）
+      passable: false
+      cover_def: 2
+      destructible: true
+      hp: 10
+      explosion_radius: 2
+      explosion_damage: 35
+    J:
+      name: 浸透十六坛防腐火酒与刨花地面
+      passable: true
+      cover_def: 0
+      destructible: false
+      move_cost: 1
+    F:
+      name: 起火药库火海蔓延带
+      passable: true
+      cover_def: 0
+      destructible: false
+      move_cost: 2
+    ".":
+      name: 慈悲堂青石地板
+      passable: true
+      cover_def: 0
+      destructible: false
+      move_cost: 1
+    "N":
+      name: 地下室三尺窄门与铁板活门
+      passable: true
+      cover_def: 2
+      destructible: false
+      move_cost: 1
+    S:
+      name: 存放774与695旧档木架（可焚毁）
+      passable: false
+      cover_def: 3
+      destructible: true
+      hp: 20
+  special_zones:
+    - zone_id: three_foot_table_corridor
+      name: 黑石解剖台三尺窄道
+      coords:
+        -
+          - 13
+          - 10
+        -
+          - 14
+          - 10
+        -
+          - 15
+          - 10
+        -
+          - 16
+          - 10
+        -
+          - 13
+          - 11
+        -
+          - 14
+          - 11
+        -
+          - 15
+          - 11
+        -
+          - 16
+          - 11
+      effect: 两侧黑石解剖台夹成的三尺窄廊，极适合散弹雷铳贴脸喷射并瞬间引燃火酒蒸汽
+    - zone_id: basement_narrow_doorway
+      name: 地下室三尺窄门锁喉决死区
+      coords:
+        -
+          - 19
+          - 10
+        -
+          - 20
+          - 10
+        -
+          - 19
+          - 11
+        -
+          - 20
+          - 11
+      effect: 当老巴德尔银蚀推至 100% 临界态且立足此区时，可反锁三尺窄门拖曳敌首同坠火海、彻底销毁维恩旧档
+    - zone_id: powder_magazine_blaze
+      name: 起火药库火海蔓延带
+      coords:
+        -
+          - 23
+          - 8
+        -
+          - 24
+          - 8
+        -
+          - 26
+          - 8
+        -
+          - 27
+          - 8
+        -
+          - 23
+          - 13
+        -
+          - 24
+          - 13
+        -
+          - 26
+          - 13
+        -
+          - 27
+          - 13
+      effect: 东侧药库火酒与鲸油漫溢燃起两千度烈焰火海，彻底断绝敌军东侧绕行退路
+    - zone_id: bell_tower_lookout
+      name: 前院钟楼高点与石柱回廊
+      coords:
+        -
+          - 3
+          - 2
+        -
+          - 4
+          - 2
+        -
+          - 5
+          - 2
+        -
+          - 3
+          - 3
+        -
+          - 4
+          - 3
+        -
+          - 5
+          - 3
+      effect: 西北侧钟楼高台俯瞰瓦砾巷北门铁门与石柱回廊
+units_player:
+  - id: old_balder
+    name: 老巴德尔
+    role: 58岁独腿老兵 · 暮年二阶临渊者（全卷唯一单控）
+    spawn:
+      - 18
+      - 10
+    stats:
+      hp: 115
+      atk: 30
+      def: 16
+      mov: 4
+      rng: 2
+      silver_seal_tier: 2
+      initial_silver_erosion: 82
+      weapon: 锯短一尺二寸双管大口径散弹雷铳（四盎司碎银片与棺材钉）+ 两斤半宽背砍骨厚刀
+    skills:
+      - skill_id: overclock_erosion_90_96
+        name: 震碎枷锁·银蚀开炉
+        type: active
+        cost_erosion: 8
+        effect: 主动将银蚀度自 82% 推升至 90%（骨刺破体、无视痛觉与控制）乃至 96%（左眼化液态白银、回光踏入准三阶门槛）
+      - skill_id: double_thunderbuss_whale_oil
+        name: 双管雷铳贴脸齐轰
+        type: active
+        ammo: 1
+        range: 3
+        effect: 双扳机齐扣喷出五尺白炽火球与四盎司碎银铁砂，击穿窄道前排重甲并引爆沿途鲸油桶与火酒形成阻隔火海
+      - skill_id: narrow_door_100pct_martyrdom
+        name: 百刻银化·锁喉坠渊
+        type: finisher
+        trigger_erosion_pct: 100
+        range: 1
+        effect: 银蚀飙满 100% 半身化作白银结晶魔神，无视双剑贯胸反手死箍克劳斯等残敌咽喉，拖入三尺窄门地下室两千度火海同归于尽
+units_enemy:
+  - id: executioner_hammer
+    name: 碎骨锤处刑执事
+    role: 前排破门先锋 · 二阶巅峰执事
+    spawn:
+      - 12
+      - 10
+    stats:
+      hp: 72
+      atk: 22
+      def: 16
+      mov: 4
+      rng: 1
+      silver_seal_tier: 2
+      weapon: 二十斤缚银碎骨战锤 + 包铁圆盾
+    skills:
+      - skill_id: door_shatter_slam
+        name: 重锤破栓突击
+        type: active
+        range: 1
+        effect: 开场砸断包铁橡木门栓闯入前厅，高护甲但受窄道双管雷铳碎银贴脸轰击脆弱
+  - id: executioner_shield_1
+    name: 前排重盾处刑执事
+    role: 前排突击执事 · 二阶巅峰
+    spawn:
+      - 12
+      - 11
+    stats:
+      hp: 70
+      atk: 20
+      def: 17
+      mov: 4
+      rng: 1
+      silver_seal_tier: 2
+      weapon: 缚银破甲长剑 + 包铁圆盾
+    skills:
+      - skill_id: phalanx_shield_advance
+        name: 窄道交叉封盾
+        type: active
+        range: 1
+        effect: 在三尺窄道内企图逼停老巴德尔；被 90%+ 银蚀雷铳轰击时盾甲俱碎
+  - id: klaus
+    name: 黑衣处刑队长·克劳斯
+    role: 宗教裁判所处刑队长 · 二阶巅峰
+    spawn:
+      - 10
+      - 10
+    stats:
+      hp: 110
+      atk: 28
+      def: 18
+      mov: 5
+      rng: 1
+      silver_seal_tier: 2
+      weapon: 缚银破甲刺剑 + 炼金磷粉感应符
+    skills:
+      - skill_id: non_lethal_knee_cripple
+        name: 断腿留口命令
+        type: active
+        range: 1
+        effect: 奉马丁内斯严令企图敲碎巴德尔右腿带回枯井审讯；大厅起火后企图撤往门外雪地
+      - skill_id: twin_silver_pierce
+        name: 绝境透胸刺剑
+        type: active
+        range: 1
+        effect: 被拖向地下室时双剑贯胸反刺，但无法阻止 100% 银化锁喉同归于尽
+  - id: executioner_shield_2
+    name: 后排处刑执事
+    role: 后排收容护卫 · 二阶巅峰
+    spawn:
+      - 10
+      - 11
+    stats:
+      hp: 74
+      atk: 22
+      def: 15
+      mov: 4
+      rng: 1
+      silver_seal_tier: 2
+      weapon: 缚银破甲长剑
+    skills:
+      - skill_id: flank_seal_capture
+        name: 侧翼合围收押
+        type: active
+        range: 1
+        effect: 火起后随克劳斯撤退，若未及逃脱将被老巴德尔右爪锁喉拖入火海
+units_npc: []
+battle_rules:
+  phases: 1
+  turn_limit: 5
+  victory_conditions:
+    - 利用 6 桶鲸油与火酒封锁侧翼通道，逐回合推升银蚀至 90%-96%-100% 临界态，歼灭前排二人并在三尺窄门拖曳克劳斯等残敌坠入火海烧毁全部旧档
+  defeat_conditions:
+    - 老巴德尔在银蚀达到 100% 并引爆地下室前被击倒生擒（导致罗兰身世底档泄露）
+    - 克劳斯成功逃回瓦砾巷雪地或第 5 回合结束未能销毁地下室旧档
+  silver_ammo_economy:
+    balder_initial_silver_erosion_pct: 82
+    erosion_progression_schedule:
+      - 82
+      - 90
+      - 96
+      - 100
+    whale_oil_barrels_total: 6
+    whale_oil_barrel_weight_jin: 50
+    fire_alcohol_jars_total: 16
+    thunderbuss_silver_shrapnel_oz: 4
+    roland_hidden_gold_crowns: 5
+map_gimmicks:
+  - gimmick_id: six_whale_oil_barrels_ignition
+    name: 六桶鲸油与十六坛火酒连锁爆燃
+    trigger: on_fire_or_thunderbuss
+    rule: 场上 6 桶精炼鲸油桶被击破或被雷铳膛口焰引燃后产生 2 格不可逾越的炼狱烈焰封锁侧翼，同时点燃地板火酒蒸汽造成持续灼烧
+  - gimmick_id: erosion_82_to_100_overdrive
+    name: 82% 到 100% 主动燃血透支阶梯
+    trigger: per_turn_player_choice
+    rule: 玩家每回合主动点击【银蚀开炉】将刻度由 82% 推至 90%（免疫控制与硬直、碎银暴击+40%）、96%（暂破三阶壁垒秒杀前排）、100%（彻底银化触发地下室三尺窄门同归于尽结局）
+  - gimmick_id: three_foot_narrow_door_lockdown
+    name: 地下室三尺窄门反锁爆燃
+    trigger: on_balder_erosion == 100
+    rule: 老巴德尔在三尺窄门处拖曳克劳斯与残余执事仰坠地下室深坑，石砌屋顶坍塌成两千度炼狱熔炉，将 774/695 维恩收养底档彻彻底底烧成焦灰
+mid_battle_dialogue:
+  - trigger_id: trig_b1_04_turn1_door_breach
+    condition: turn == 1
+    lines:
+      - speaker_id: klaus
+        speaker_name: 克劳斯
+        text: 马丁内斯司长严令：敲碎独腿老头好腿与满嘴牙，搬空地下室旧档！
+      - speaker_id: executioner_hammer
+        speaker_name: 碎骨锤执事
+        text: 二十斤缚银战锤砸断橡木门栓！前二后二突击阵型冲进夹道！
+      - speaker_id: executioner_shield_1
+        speaker_name: 前排重盾执事
+        text: 脚下什么黏腻东西？……是精炼鲸油跟防腐火酒蒸汽！快退——
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 找我家小子的账本？都在底下呢，老子亲自掌灯带你们下去看！
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 八十二刻度银蚀压了二十年……今夜连核桃木假腿一并烧个痛快！
+      - speaker_id: klaus
+        speaker_name: 克劳斯
+        text: 拦住他！别让他扣动那杆锯短的双管大口径散弹雷铳！
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 黑石解剖台夹出的三尺窄道，正好拿六桶鲸油当你们的送葬礼！
+  - trigger_id: trig_b1_04_erosion_90_96
+    condition: on_balder_erosion >= 90
+    lines:
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 左腿断口刺出白银结晶……九十刻度，疼了二十年的骨头不疼了。
+      - speaker_id: executioner_shield_2
+        speaker_name: 后排处刑执事
+        text: 他核桃木假肢炸碎了！半边身子长出银晶长矛，快举圆盾封死！
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 一尺二寸短枪管，四盎司碎银片配棺材钉——贴脸吃老子双连轰！
+      - speaker_id: executioner_hammer
+        speaker_name: 碎骨锤执事
+        text: 精钢内甲像纸糊的一样碎了……呃啊！！
+      - speaker_id: klaus
+        speaker_name: 克劳斯
+        text: 十六坛火酒和六桶鲸油全被引燃了！老疯子要把整座房子炸上天！
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 九十六刻度，左眼化作液态白银。谁也别想从这道门跨出去半步！
+  - trigger_id: trig_b1_04_erosion_100_martyrdom
+    condition: on_balder_erosion >= 100 OR on_victory
+    lines:
+      - speaker_id: klaus
+        speaker_name: 克劳斯
+        text: 黑袍全着火了！退回瓦砾巷雪地——别让他逼近三尺窄门！
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 百分之百彻底银化，左右结晶大手如生铁火钳——想跑？晚了！
+      - speaker_id: executioner_shield_2
+        speaker_name: 后排处刑执事
+        text: 咽喉跟锁骨被他死死箍住了！队长，拔剑捅穿他前胸！
+      - speaker_id: klaus
+        speaker_name: 克劳斯
+        text: 两柄缚银长剑透背穿出……怎么连眉头都不皱一下？！
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 两条黑狗，老子拖你们一块儿进地狱查维恩旧档！
+      - speaker_id: old_balder
+        speaker_name: 老巴德尔
+        text: 独腿后蹬，拖着你们仰面坠进两千度火坑……走好，小子。
+      - speaker_id: executioner_scout
+        speaker_name: 外围暗哨
+        text: 克劳斯队长和三名执事全折在火海里……七七四年旧档全成灰了！
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 金麦穗的十年陈黑麦酒三年前就绝了种……老头子，撑住！
+  - trigger_id: trig_b1_04_post_battle_cold_goose
+    condition: post_battle_cutscene
+    lines:
+      - speaker_id: monk_guard
+        speaker_name: 护院卫兵
+        text: 房梁全塌死了，里头火酒炸成红琉璃，巴德尔老头还在里头没出来！
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 火场三十步外雪泥里，怀里那包荷叶烧鹅已经彻底冷透了。
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 解构之瞳穿透白炽火心——半截银白结晶残躯脊背笔直，死堵门框。
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 左胸内袋五枚金王冠冷硬如铁……死无对证，最后一页死账平了。
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 五指指甲刺破三层油纸与冷鹅皮，狠狠掐进自己掌心血肉。
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 温热鲜血混着凝固白鹅油滴进黑雪泥里，脸上没有一滴泪。
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 城外枯橡树洞里的丧钟和三尺刺剑……老头，你留的路我记下了。
+      - speaker_id: roland_wynne
+        speaker_name: 罗兰
+        text: 马丁内斯。这笔连老账带新命的火账，明早先从十枚抚恤银算起。
+veo_cutin_slots:
+  - slot_id: veo_cutin_B1_04_balder_martyrdom_hellfire
+    trigger_ref: trig_b1_04_erosion_100_martyrdom
+    duration_sec: 12
+    format: 1080p24_av1_fullscreen
+    visual_prompt_en: "Anime-realistic tragic dark gothic inferno inside a narrow stone morgue corridor lined with black dissection slabs: a fifty-eight-year-old one-legged veteran in an old grey legion officer coat shatters his walnut prosthetic leg as blinding pale silver crystal spikes erupt through his thigh, ribs and left eye; firing a sawed-off double-barreled thunderbuss point-blank ignites six barrels of whale oil and sixteen alcohol jars into a blinding 2000-degree furnace; pierced through the chest by two silver swords, he clamps his crystallized hands around two black-armored inquisitors' throats and throws himself backward into the collapsing basement fire pit, dramatic chiaroscuro embers, 24fps"
+    sfx_notes: silver_bone_crystallize_thunderbuss_explosion_and_roof_collapse
+  - slot_id: veo_cutin_B1_04_roland_cold_goose_blood
+    trigger_ref: trig_b1_04_post_battle_cold_goose
+    duration_sec: 10
+    format: 1080p24_av1_fullscreen
+    visual_prompt_en: "Snowy midnight cobblestone alley outside the blazing ruins of Mercy Hall, thirty paces from a ten-story pillar of black-red flame turning lead clouds crimson: nineteen-year-old Roland stands motionless behind ringing guards clutching an oiled-paper parcel of cold roast goose against his chest; faint silver geometric clockwork rings glow in his dry tearless eyes reflecting the white-hot silver skeleton statue guarding the collapsed basement frame; close-up on his fingers piercing through oiled paper and cold goose skin into his own palms, dark warm blood dripping onto black snow-mud mixed with white grease, silent tragic cinematography, 24fps"
+    sfx_notes: roaring_distant_fire_winter_wind_and_silent_blood_drops_on_snow
+rewards_and_mutations:
+  ledger_cards_unlocked: []
+  ledger_card_refs: []
+  state_mutations:
+    balder_status: martyred_100pct_silver_erosion_archives_burned
+    klaus_and_executioners_status: annihilated_in_mercy_hall_fire
+    roland_gold_crowns_inherited: 5
+    roland_hidden_weapons_cached:
+      - bell_tower_shotgun_sung_bell
+      - three_foot_bleeding_rapier
+    flags_planted:
+      - flag_mercy_hall_archives_destroyed
+      - flag_balder_martyrdom_completed

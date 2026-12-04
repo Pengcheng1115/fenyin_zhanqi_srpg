@@ -1,0 +1,414 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S1-10",
+  "node_type": "story_node",
+  "title": "春雪分道与出圣城记",
+  "source_chapters": [33, 34, 35, 36],
+  "timeline": "圣历793年3月6日至5月15日清晨6时08分",
+  "location": "西门校场与石桥 -> 四楼政务厅 -> 乱葬岗与铁砧桥 -> 中央蒸汽车站三号站台",
+  "est_play_minutes": 4.8,
+  "next_node_id": "vol02_prelude_skirmish",
+  "stage_assets": {
+    "backgrounds": [
+      "bg_west_gate_spring_thaw",
+      "bg_central_stone_bridge_day",
+      "bg_audit_4f_luxury_office",
+      "bg_anvil_bridge_rain_dusk",
+      "bg_central_steam_station_platform3"
+    ],
+    "bgm_cue": "bgm_iron_whistle_southbound",
+    "lighting_palette": "thaw_silver_and_steam_brass"
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S1-10-01",
+      "trigger_at_line": 9,
+      "duration_sec": 10,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Melting March snow along a stone bridge in Saint City. Spring wind lifts the deep-blue velvet curtain of an armored aristocratic carriage five steps away. A sixteen-year-old silver-haired noble girl gently holds a plain white Hangzhou silk bookmark pressed with dried golden autumn osmanthus, trading a silent composed glance and bow with a young clerk holding a freshly mended leather military ledger. Crisp daylight realism, no dialogue.",
+      "sfx_notes": "spring breeze, leather ledger strap, soft carriage hoofbeats"
+    },
+    {
+      "slot_id": "VEO-S1-10-02",
+      "trigger_at_line": 39,
+      "duration_sec": 14,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Dawn mist and roaring coal steam on Central Steam Station Platform Three. The sixty-five-ton twin-boiler black iron locomotive Saint pulls armored Carriage Eleven onto a hundred-chi stone canal arch bridge where underground drain water splits toward frozen northern mountains and the open Storm Sea. Inside, a composed twenty-year-old clerk unwraps hot mutton pies beside coiled nautical charts and wipes a silver twin-lion pocket watch before snapping it shut. Moody industrial realism, no dialogue.",
+      "sfx_notes": "deep locomotive steam whistle, rhythmic iron rail clatter, pocket watch snap"
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V1-17",
+    "EV-V1-18"
+  ],
+  "state_mutations": {
+    "flags_set": [
+      "martinez_died_feb27_spring_chill",
+      "calvin_transferred_to_cold_crow_pass",
+      "helena_osmanthus_silent_recognition",
+      "exiled_to_black_sail_port_6mo_ultimatum",
+      "toby_enlisted_as_chief_armorer",
+      "sangzhong_and_stiletto_sealed_in_lead_chest",
+      "departed_soren_on_locomotive_saint"
+    ],
+    "inventory_add": [
+      "little_ian_clean_brass_whistle",
+      "lead_lined_camphor_chest_35lb",
+      "shotgun_sangzhong_24_slugs_reclaimed",
+      "three_chi_stiletto_reclaimed",
+      "balder_iron_crutch_ferrule_kept",
+      "arthur_twin_lion_pocket_watch",
+      "hot_mutton_onion_pies_12",
+      "black_sail_reef_nautical_chart",
+      "nun_clara_sequel_cipher_book",
+      "six_shot_ratchet_primer_blueprints"
+    ],
+    "inventory_consume": [
+      "gold_crown_1_left_at_12th_step_for_donald",
+      "rye_wine_2_marks_poured_at_stake",
+      "four_coppers_left_for_old_jack"
+    ],
+    "currency_end_gold_crowns": 8,
+    "currency_end_silver_marks": 32,
+    "party_roster_departing": [
+      "roland_wynne",
+      "toby_watt"
+    ]
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "圣历七九三年三月春雪消融。通告写马丁内斯于二月廿七亥时病故，罗兰夜练灰瞳已达半刻钟。",
+      "text": "苦杏仁水配麻绳，榜文照样写风寒肺疾。整整一百二十夜，眼瞳终于能稳撑半刻钟。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "stoic_shadow",
+      "stage_cue": "三月六日凌晨五点半西门校场，加尔文因铅棺损毁被革去首席，单骑先赴寒鸦关斥候队。",
+      "text": "唐纳德昨晚往我马槽扔了《寒鸦关外黑冰大裂谷西侧冰桥详图》，边骂边按着后腰。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "grave_respect",
+      "stage_cue": "从颈间解下洗得发亮的三股筋绳黄铜旧哨，郑重放到罗兰掌心。",
+      "sfx": "brass_whistle_handover",
+      "text": "替那个吹哨子的小鬼收着。寒鸦关九死一生，他这笔账还没算完。"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_analytical",
+      "stage_cue": "把旧铜哨、熟铁圆箍和双狮怀表并排贴身揣好，报出两条算出来的人命关。",
+      "ui_event": "show_card:EV-V1-17",
+      "text": "四月上旬雪融暗河水量暴涨四倍，莫下西侧崖底巡哨，三阶以上灰壳尸全顺水往那儿冲。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "贴近马镫压低声线，补出从炼金旧账里拆出的毒汤配方。",
+      "text": "军中牧师熬的金麦补气红汤绝不能喝。里头掺了千分之三北地苦酸草，止痛却加倍催银蚀。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文",
+      "portrait_variant": "stoic_shadow",
+      "stage_cue": "黑斗篷裹紧长弓，拨转马头踏进西门黎明融雪里。",
+      "text": "保重，罗兰·维恩。明年若是活着换防，带壶热酒上寒鸦关。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "commander_bearing",
+      "stage_cue": "三月十八日下午两点半中央石桥，受任白石城近卫副统领的亚瑟护送妹妹北返。",
+      "text": "罗兰，借你的《北四邦军粮漕运旧例》用完便还给舍妹吧，车队就在前头五步外。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "composed_courtesy",
+      "stage_cue": "春风吹开第二辆马车深蓝天鹅绒帘，罗兰双手递还鱼鳔胶修补平整的牛皮旧籍。",
+      "text": "书脊重新胶齐了，批注页一页未少。顺带替我谢过小姐冬夜赠的雪貂皮背心。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "helena_leonhardt",
+      "speaker_name": "海伦娜",
+      "portrait_variant": "silent_poise",
+      "stage_cue": "十六岁少女指尖轻捏素白杭绸干桂花书签，隔帘静默对视三秒，随后清冷颔首还礼。",
+      "sfx": "carriage_curtain_drop",
+      "text": "莫泽尔河的风雪太烈，愿这枚干桂花能替先生压住半卷书墨。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "arthur_leonhardt",
+      "speaker_name": "亚瑟",
+      "portrait_variant": "stern_loyal",
+      "stage_cue": "亚瑟收住战马退至桥心，伸手重重拍了拍少年单薄的肩头。",
+      "text": "我在白石城替你永远留着一张算盘桌。圣城水太深，撑不住便往北来找我。"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_analytical",
+      "stage_cue": "伸指替亚瑟按正了颈侧有些松脱的银狮披风扣。",
+      "text": "北境苦寒，你的左肋去年才接好骨头，夜巡避开风口，少饮冰水。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "npc_winters",
+      "speaker_name": "温特斯",
+      "portrait_variant": "nervous_clerk",
+      "stage_cue": "五月八日圣城大礼堂六丈红墙下，八十六名毕业生齐聚放榜，原定分署已被朱砂叉掉。",
+      "sfx": "cinnabar_brush_strike",
+      "text": "巴顿·金掏三千银马克把莫泽尔河谷正八品肥缺买走了！快看榜末最右边那行小字！"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "罗兰静静看清两道朱砂叉与外放签条：从七品见习司务，驻黑帆自由港特别核查专员。",
+      "text": "五月十五卯时启程，限期追缴两千斤积欠军用缚银与十一万四千美第奇赃银。"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "npc_winters",
+      "speaker_name": "温特斯",
+      "portrait_variant": "hushed_warning",
+      "stage_cue": "四楼铺满波斯地毯的新装修政务厅内，温特斯偷瞥里间大门后隐约举杯的影子。",
+      "text": "前两任特派员林克与莫里森进港几天便横死码头……到了那边先学会装哑巴保命。"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "npc_gresham",
+      "speaker_name": "格雷沙姆",
+      "portrait_variant": "silken_viper",
+      "stage_cue": "代理主事格雷沙姆立在门框内，摇着勃艮第红酒朝少年远远点头举杯。",
+      "text": "黑帆港潮气重，罗兰司务算盘最精，圣庭这笔百年死账就指望你带人一笔笔抠清了。"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "meek_mask",
+      "stage_cue": "接过从四十枚对半砍成二十枚的差旅银马克（合自身旧存共三十二枚），低眉行礼。",
+      "text": "多谢主事栽培。廿枚差旅银马克已点清入账，卑职定不负所托。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "stubborn_loyal",
+      "stage_cue": "回到四号石屋，托比亮出早上八点一刻已盖满红泥的《随营赴任具结书》，推回桌上的三枚金王冠。",
+      "sfx": "gold_coins_push",
+      "text": "他们塞银子叫我退去铁匠铺！八点一刻我早按了手印卖身跟着少爷，这六十银马克我不要。"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "grave_stern",
+      "stage_cue": "收回桌上那九枚完整金王冠，罗兰铺开一张画满焊线与弹簧尺寸的三尺半樟木箱图纸。",
+      "text": "既按下指印就不算伙计了。封你随营总军械师。去买二十斤靶铅焊进这口樟木箱底。"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "focused_craftsman",
+      "stage_cue": "铁匠少年眼底立刻泛起光亮，捏起标尺量出四寸深夹层。",
+      "text": "三毫米纯铅夹层套上八组怀表游丝暗锁！码头上感银罗盘贴着木板扫也别想响。"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "五月十四日下午三点半，三十五磅重的铅衬樟木秘箱严丝合缝合锁。",
+      "text": "箱子妥了。我去城南买坛两斤装十年陈黑麦烧酒，临走给老头子把最后的账结平。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "grave_stern",
+      "stage_cue": "四点一刻花两银马克拎酒登上无名乱葬岗，灰瞳确认四周零盯梢，把熟铁圆箍摆上橡木桩顶。",
+      "sfx": "wine_pour_earth",
+      "text": "克劳斯四个焦了，巴克埋了，马丁内斯也于正月初三死在黑牢。这半坛十年烧酒敬你。"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "仰脖吞下一大口辛辣黑麦烈酒，摘回熟铁圆箍，弯腰从雷劈死橡树洞起出尘封半年的油布箱。",
+      "text": "六九五的丧钟、廿四发十字重弹、焦边手札加三尺刺剑……休眠半年，一起南下。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "old_jack",
+      "speaker_name": "瞎眼老杰克",
+      "portrait_variant": "warm_blind",
+      "stage_cue": "傍晚六点十分细雨铁砧桥，瞎眼老杰克听出旧步声，特意往粗陶碗底加了半勺碎肉与白胡椒。",
+      "sfx": "soup_ladle_steam",
+      "text": "天凉别赶夜路，多喝碗热羊杂！我家萨姆在北境第十二军团第三辎重营当差快两年了。"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "old_jack",
+      "speaker_name": "瞎眼老杰克",
+      "portrait_variant": "hopeful_aged",
+      "stage_cue": "盲眼老人抹着围裙笑着拍响推车底下的陶坛，声音透着干瘪的欢喜。",
+      "text": "咸菜坛攒够九银马克四十铜便士啦！开春雪融，萨姆捎回来的家书该进城了吧？"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "soft_restrained",
+      "stage_cue": "想起档册里三辎重营全员暴雪失踪停发冬饷的批注，罗兰咽下热汤，悄悄往木板压四枚足重铜便士。",
+      "sfx": "coppers_set_quiet",
+      "text": "快了，杰克大叔。开春雪化了，路就好走了。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "夜八点半回到四号石屋，将丧钟、刺剑与八金王冠、三十二银马克悉数压入四寸铅层秘箱。",
+      "sfx": "chest_lock_eight_springs",
+      "text": "八枚金王冠加三十二银马克封箱。另抽一枚金王冠，赶宵禁前塞去西钟楼十二级砖缝。"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "npc_winters",
+      "speaker_name": "温特斯",
+      "portrait_variant": "bureaucratic_cold",
+      "stage_cue": "五月十五日凌晨五点四十中央蒸汽车站三号站台，六十五吨双锅炉装甲列车圣徒号吐着黑烟。",
+      "sfx": "train_steam_release",
+      "text": "红漆铁皮密令筒交割给你了。六个月为限，若收不回那十一万四千旧银，按抗命斩立决！"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "提筒踏上十一号三等装甲铁皮车厢阶梯，回首盯着瑟缩在晨雾里的温特斯。",
+      "text": "帮我带话给格雷沙姆：半年后我交账回来时，记得在四楼木地板下多撒生石灰防潮。"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "limping_gruff",
+      "stage_cue": "五点五十五分白汽如墙炸开，唐纳德捂着三枚作痛脊骨铆钉一瘸一拐蹿上站台塞进一只藤篮。",
+      "ui_event": "show_card:EV-V1-18",
+      "text": "十二个热羊肉大葱饼！底下的《黑帆自由港航道暗礁图》标了三个死港暗滩和守钟人铺子。"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "veteran_plotter",
+      "stage_cue": "粗糙拇指点了点压在馅饼下面一本印刷低俗的小说封面，压低吼声。",
+      "text": "钟表街西第三家找守钟人！这本《多情修女克拉拉·续集》书脊藏着旧军团老兵暗语！"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "dangerous_still",
+      "stage_cue": "汽笛长鸣撕裂薄雾，独眼老兵扒住车厢铁框最后挤出一句哑警告。",
+      "text": "黑帆港的水比圣城阴沟还咸还腥——小心海里吃人的母鲨鱼！"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_analytical",
+      "stage_cue": "抱稳温热的柳条篮与暗礁卷轴，望了一眼远处薄雾中的西钟楼尖顶。",
+      "text": "谢了，霍克先生。你那匹瞎马的草料钱，昨夜已压回第十二级空心砖里。"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "eager_craftsman",
+      "stage_cue": "六点整圣徒号车轮咬合铁轨缓缓启动。托比死死抱紧沉重的樟木铅箱坐在门侧木凳上。",
+      "sfx": "locomotive_whistle_blast",
+      "text": "少爷，只要黑帆港借得到铁匠车床，六发棘轮转轮和黄铜底火弹壳我准保敲出来！"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "摊开藤篮里的《黑帆自由港航道暗礁图》，指尖顺着三道朱红走私港湾标记停在钟表街西段。",
+      "text": "两千斤军用缚银加上十一万四千美第奇死账……先把这三道暗礁和守钟人的门面记死在心里。"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比",
+      "portrait_variant": "determined_quiet",
+      "stage_cue": "咬下一口滚烫羊肉大葱饼，掏出小锉刀仔细打磨箱底暗格最后一道铜扣毛刺。",
+      "text": "少爷放心，这箱子封着丧钟和八枚金王冠，只要我人在，圣城探子一根针也别想扎透！"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_glint",
+      "stage_cue": "手指按上硬挺的《多情修女克拉拉·续集》书脊暗胶，感受里层隐藏的厚实油纸密符。",
+      "text": "前两任特派员带着封条去讨债所以丢了命。咱们带丧钟、转轮图纸和旧军团暗语下海。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "闭上眼皮，脑中如翻算盘珠般最后一次复核随身携带的全部筹码与旧账清单。",
+      "text": "八金王冠、三十二银马克、一枚熟铁箍和一枚黄铜哨——这便是从灰塔带走的全部本金。"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "六点零八分列车驶过百尺大运河石拱桥，地下暗河水系在此分流：一路向北入冰雪、一路向南入大海。",
+      "sfx": "rail_clatter_accel",
+      "text": "暗河往北流回叹息壁垒，铁轨往南切入风暴海。先趁热吃饼，到黑帆港再开第一笔新账。"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_resolve",
+      "stage_cue": "初夏曦光穿透铁皮车窗落满膝头。罗兰拿粗呢袖口细细擦净那枚双狮银怀表，咔哒扣上盖面。",
+      "sfx": "pocket_watch_snap",
+      "text": "愿白昼常伴吾友。灰塔账清了——下一程，去黑帆自由港讨债。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_resolve",
+      "stage_cue": "圣徒号汽笛声逐渐消散在南方铁轨尽头，圣城灰石尖塔彻底退成天际线外的一道黑影。",
+      "text": "美第奇第三远洋仓，很快就能见分晓了。"
+    }
+  ]
+}

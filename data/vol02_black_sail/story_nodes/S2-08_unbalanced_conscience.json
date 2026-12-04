@@ -1,0 +1,390 @@
+{
+  "schema_version": "fenyin-srpg-v1.0",
+  "node_id": "S2-08",
+  "node_type": "story_node",
+  "title": "算不平的良心账",
+  "source_chapters": [72, 73],
+  "timeline": "圣历794年11月2日黄昏 — 11月3日上午",
+  "location": "白鸥港外·灰石滩老锚爪小酒馆 / 白鸥崖采石场地下火药窖",
+  "est_play_minutes": 4.9,
+  "next_node_id": "S2-09",
+  "stage_assets": {
+    "backgrounds": [
+      "bg_grey_stone_tavern_hearth",
+      "bg_dark_abacus_night_vigil",
+      "bg_white_gull_quarry_armory"
+    ],
+    "bgm_cue": "bgm_abacus_clicks_over_charcoal",
+    "lighting_palette": "dying_ember_orange_and_lead_grey"
+  },
+  "veo_slots": [
+    {
+      "slot_id": "VEO-S2-08-01",
+      "trigger_at_line": 9,
+      "duration_sec": 12,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Dead second-tier iron-beak courier raven with frozen wingtips slumped across wooden tavern counter beside torn smut-novel pamphlet held over glowing red charcoal brazier, alum invisible ink emerging into jagged crimson block code under hooded lantern light, dark wintry oil painting realism, 24fps, zero dialogue",
+      "sfx_notes": "窗外骤起初冬狂风拍打百叶窗，信鸦铜管滚落桌板，炭盆烘烤纸页发出脆响"
+    },
+    {
+      "slot_id": "VEO-S2-08-02",
+      "trigger_at_line": 32,
+      "duration_sec": 14,
+      "format": "1080p24_av1_opaque_no_dialogue",
+      "visual_prompt_en": "Pre-dawn stone room lit only by dying stove glow, scarred young accountant resting motionless before a thirteen-bar ebony brass abacus beside five keepsakes—five-hundred-mark gold drafts, iron cane ferrule, brass whistle, twin copper dogtags, and pocket watch—before his right hand sharply snaps the abacus frame shut and draws five bearer drafts from leather box, 24fps somber realism, zero dialogue",
+      "sfx_notes": "十三档乌木算盘清零的密集拨珠声，随后猛地合拢拍响木桌，抽出五张金票沙沙作响"
+    }
+  ],
+  "ledger_card_refs": [
+    "EV-V2-15"
+  ],
+  "state_mutations": {
+    "flags_set": [
+      "waldemar_white_river_poison_exposed",
+      "calvin_boarded_armored_prison_train",
+      "mining_bureau_grade6_cover_bought"
+    ],
+    "inventory_add": [
+      "nitroglycerin_gel_canisters_120jin",
+      "double_base_powder_and_200_ap_slugs",
+      "mining_escort_uniform_and_waybill_car03"
+    ],
+    "inventory_consume": [
+      "bearer_gold_draft_500_silver_marks_x5"
+    ],
+    "notes": "支出 2,500 银马克（炸药 1,200 + 破甲重弹 800 + 矿务局六品假文书车票 500），现金余额 500 银马克金票 + 2 金王冠 14 银马克 = 554 银马克"
+  },
+  "dialogue_lines": [
+    {
+      "line_no": 1,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "十一月二日黄昏，白鸥港东四十里灰石滩，第七军团独腿老兵老巴顿守着老锚爪小酒馆",
+      "sfx": "hearth_fire_crackle",
+      "text": "十一月二日傍晚，灰石滩炭火暖烘。托比在油灯下拨开六张金票与备箱银钱，共三千零五十四银马克。"
+    },
+    {
+      "line_no": 2,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "hopeful_tired",
+      "stage_cue": "十九岁少年手指算着莫泽尔河谷金穗镇的地产账，黑眼圈里头一回泛出暖光",
+      "text": "罗兰哥，八百五十马克就能买百八十亩向阳葡萄园，再花五百搭座水车铁匠铺养肺病。"
+    },
+    {
+      "line_no": 3,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "warm_restrained",
+      "stage_cue": "摩挲茶碗裂纹，低头算了算余下的一千七百马克足够两人下半辈子安稳过冬",
+      "text": "算盘拨得通。明早吃过烤鳕鱼，我们就动身南下看庄园地契。"
+    },
+    {
+      "line_no": 4,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "北境寒潮突然压境，一只二阶铁喙信鸦胸毛冻成冰坨撞破窗棂砸在榆木桌上",
+      "sfx": "window_smash_raven_thud",
+      "text": "话音未落，一道三道朱砂红漆铜管随冰僵的铁喙信鸦砸穿窗格——那是三十六时辰灭门急令。"
+    },
+    {
+      "line_no": 5,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "拧开红漆铜管抽出那页荤俗《多情修女克拉拉·续集》，压低眉峰凑近通红炭盆",
+      "text": "沿途两只接力信鸦全被鹰哨扑杀了。明矾苦杏仁隐墨，拿炭火烤到焦边就能现字。"
+    },
+    {
+      "line_no": 6,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "九宫格密押字符在炭火烘烤下逐行浮现出唐纳德仓促发抖的字迹",
+      "text": "罗兰按续集第十二页九宫密押拆完密文，桌面上再没半点南下葡萄园的暖意。"
+    },
+    {
+      "line_no": 7,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "letter_voiceover",
+      "stage_cue": "信笺字迹在火光里透出索伦城三天前渗血的夜风",
+      "text": "维恩老弟：十月廿八夜加尔文挟持盲眼老摩西，逼问出七八四年白河谷血案全貌。"
+    },
+    {
+      "line_no": 8,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "letter_voiceover",
+      "stage_cue": "字迹用力划透纸背，墨痕挤作一团黑痂",
+      "text": "当年老伯爵与我父亲查破圣血实为尸髓毒浆，竟遭军务主教瓦尔德马活活断粮七日。"
+    },
+    {
+      "line_no": 9,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "letter_voiceover",
+      "stage_cue": "点出当年军粮水井惨案与副使莫尔顿名字",
+      "text": "莫尔顿往营井里下了三十斤红麦催银散，埋葬三千精锐与我三百多前锋兄弟。"
+    },
+    {
+      "line_no": 10,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "grim_resolved",
+      "stage_cue": "指节猛地顿在纸面第二段日期上：十月三十日正午，索伦圣殿校场",
+      "text": "那个二十四成侵蚀的笨蛋……大白天就敢提剑闯八百圣殿骑士镇守的校场？"
+    },
+    {
+      "line_no": 11,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "letter_voiceover",
+      "stage_cue": "密文写尽索伦校场那场不计生死的狂斩",
+      "text": "加尔文硬催银化过三十八成，连劈七面塔盾，当众把二阶巅峰的莫尔顿副主教自顶劈作两半。"
+    },
+    {
+      "line_no": 12,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "letter_voiceover",
+      "stage_cue": "纸页末尾字迹愈发仓惶，透着绝望力劝",
+      "text": "临渊境四阶瓦尔德马亲自出手碎他胸肋肩胛，钉三根锁髓钢钉十二条锁骨铁链押上死囚专列。"
+    },
+    {
+      "line_no": 13,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "letter_voiceover",
+      "stage_cue": "写明“铁犀牛级”列车编组与十一月九日叹息壁垒剥皮剖髓刑期",
+      "text": "十一月五日卯时发车去叹息壁垒！配两名三阶大审讯官、廿四黑甲、五十重弩、四挺蒸汽连弩。"
+    },
+    {
+      "line_no": 14,
+      "speaker_id": "donald_hawke",
+      "speaker_name": "唐纳德·霍克",
+      "portrait_variant": "letter_voiceover",
+      "stage_cue": "最后一句墨点透纸背：赶紧携款往南逃，替哥几个活下去",
+      "text": "六节四百二十吨纯铁犀牛甲壳列车无懈可击。带上钱往莫泽尔河谷跑，千万别回头！"
+    },
+    {
+      "line_no": 15,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "terrified_plea",
+      "stage_cue": "少年脸色瞬间惨白，一把按住罗兰欲取炭笔的手腕",
+      "text": "四百二十吨装甲列车加七十多名精锐！咱们就两个人两支枪，去了不是去救人，是送死！"
+    },
+    {
+      "line_no": 16,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "把密信折进炭火烧成黑灰，顺手将十三档乌木铜梁算盘清零置中",
+      "sfx": "abacus_clear_sweep",
+      "text": "我知道。等我把账算平。你先上楼睡觉。"
+    },
+    {
+      "line_no": 17,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "anxious_stubborn",
+      "stage_cue": "少年立在楼梯木阶上咬紧下唇，终究不敢强行拂逆罗兰的眼神",
+      "text": "罗兰哥，那……那是算不平的死账。我在二楼留着灯等你。"
+    },
+    {
+      "line_no": 18,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "子夜寒风刮过石滩，罗兰独自面对那把乌木算盘坐到炉火熄灭",
+      "sfx": "abacus_beads_midnight",
+      "text": "半宿过去，罗兰一遍遍核对着敌我筹码：重伤前税官加肺蚀学徒，胜率不足两成，净利为零铜。"
+    },
+    {
+      "line_no": 19,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "whisper_hollow",
+      "stage_cue": "指节逐一拂过桌上并排摊开的旧物：五百面额金票、半卷暗河图、铁拐头、铜哨与双铜铭牌",
+      "text": "死亡概率九成八，资产清零风险全满，回报为零。世上没有比这更愚蠢的亏本买卖。"
+    },
+    {
+      "line_no": 20,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "炭灰彻底冷透时，罗兰闭眼想起第一卷灰塔地下古蓄水池腥臭泥水里的火光",
+      "sfx": "flashback_water_echo",
+      "text": "闭上眼，却总看见索伦古蓄水池底，那个傲慢骑士单膝跪进臭泥替他垫脚踏，甩来半壶瘪朗姆酒。"
+    },
+    {
+      "line_no": 21,
+      "speaker_id": "calvin_claudius",
+      "speaker_name": "加尔文·克劳狄乌斯",
+      "portrait_variant": "memory_echo",
+      "stage_cue": "幻听般在冬夜里浮现的冷硬声线，带着一丝毫不讲理的倔强",
+      "text": "「踩我肩膀上去，账房。这半壶酒先垫着，以后算你欠我的。」"
+    },
+    {
+      "line_no": 22,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "十一月三日天蒙蒙亮，海风冻成青铁色；罗兰睁眼反手合死算盘，从皮盒一气抽出五张五百银马克金票",
+      "sfx": "abacus_slam_shut",
+      "text": "天亮时分，清灰满桌的算盘啪地合死。五张五百马克金票摔在木台，手里只留五百五十四马克。"
+    },
+    {
+      "line_no": 23,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "bitter_laugh_cold",
+      "stage_cue": "自嘲般轻扯右颊，把算盘塞进帆布背包最底层，推门撞开清晨北风",
+      "ui_event": "show_card:EV-V2-15",
+      "text": "妈的……怎么算都是亏本。可加尔文那个蠢货，还欠我半壶酒没还清呢。"
+    },
+    {
+      "line_no": 24,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "steady_resolved",
+      "stage_cue": "早已穿好加厚油布工装背起红漆弹箱蹲在门槛石上的十九岁少年起身拎锤",
+      "text": "我就知道这账算不平。丧钟和剩的廿二发弹全擦净了，咱们现在去哪买炸药？"
+    },
+    {
+      "line_no": 25,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_resolved",
+      "stage_cue": "抬脚踢开老锚爪后门冰霜，指向白鸥崖外黑黢黢的废弃石矿井口",
+      "text": "白鸥崖采石场。找“独耳”莫顿，把能掀翻四百二十吨铁皮匣子的家伙一口气扫光。"
+    },
+    {
+      "line_no": 26,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "清晨八点半，白鸥崖地下三十尺采石场暗窖内散着刺鼻苦杏仁味与硅藻土腥气",
+      "sfx": "crate_crowbar_creak",
+      "text": "半个时辰后，硝烟刺鼻的地下暗窖里，独耳军火商盯着桌前五张金票，缺耳的颊肉猛抽了一下。"
+    },
+    {
+      "line_no": 27,
+      "speaker_id": "one_ear_morton",
+      "speaker_name": "独耳莫顿",
+      "portrait_variant": "greedy_shocked",
+      "stage_cue": "缺失左耳的独眼老枭翻开铅衬木盖，里头码着十二只生铁罐渗出的淡黄硝化油膜",
+      "text": "两千五百银马克全款现货？小哥，北边打起来也没见过你这么把命往火药罐上压的狠货！"
+    },
+    {
+      "line_no": 28,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "指节叩击生铁罐壁，右手凭解构之瞳逐一确认硝酸甘油比例、雷汞纯度与双基发射药批号",
+      "text": "十二罐一百二十斤硅藻土硝化火油胶，一千二百马克。受潮了半钱，你一颗子儿也拿不到。"
+    },
+    {
+      "line_no": 29,
+      "speaker_id": "one_ear_morton",
+      "speaker_name": "独耳莫顿",
+      "portrait_variant": "cautious_vendor",
+      "stage_cue": "独耳商贩赔笑抹汗，另外拖出三箱黄铜模具、二十磅雷汞和沉甸甸的合金弹芯木盒",
+      "text": "全是真货！这八百马克算双基无烟发射药、一寸铜壳冲模和两百颗重型缚银钢芯破甲弹头。"
+    },
+    {
+      "line_no": 30,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "soot_focused",
+      "stage_cue": "托比捏起一颗一寸长重型钢芯弹头掂重，眼里瞬间算出火药装填当量",
+      "text": "哥，全铜加厚弹底配高能双基药，百步之内绝对能扯穿四阶以下重装步兵胸甲。"
+    },
+    {
+      "line_no": 31,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "按住最后那张五百银马克不记名金票不放，目光锁定莫顿腰后锁着公文钢印的小铁盒",
+      "text": "最后五百马克，买你手里今天下午三点半零九号运煤货车的北四邦矿务局六品押运文书。"
+    },
+    {
+      "line_no": 32,
+      "speaker_id": "one_ear_morton",
+      "speaker_name": "独耳莫顿",
+      "portrait_variant": "greedy_shocked",
+      "stage_cue": "肉疼地从铁匣抽出两套深灰毛呢押运制服、真品铜印与三号闷罐全套路条",
+      "text": "算你小子狠！灰岩编组站三号闷罐全是我的打点暗线，车上查得再严也不敢随便开火药箱！"
+    },
+    {
+      "line_no": 33,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "上午十点前整车军火封进渗油木箱，老锚爪酒馆留给托比的仅剩五百五十四银马克余款",
+      "sfx": "iron_hoop_crates_sealed",
+      "text": "两千五百银马克彻底清空，余下的五百五十四马克全塞进内袋。留给莫泽尔庄园的钱，烧得只剩零头。"
+    },
+    {
+      "line_no": 34,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "calm_farewell",
+      "stage_cue": "罗兰穿上北四邦矿务局六品深灰毛呢制服，抬手整平领口铜扣上的虚假名字",
+      "text": "现在起没有罗兰·维恩，也没有莫泽尔葡萄园。我是矿务局六品押爆员罗兰·巴德尔。"
+    },
+    {
+      "line_no": 35,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "determined_apprentice",
+      "stage_cue": "少年往帆布袋背上全套冲模与双基火药桶，跟着换上灰呢工装",
+      "text": "那座水车铁匠铺等救出加尔文爵爷再开也不迟。走吧，巴德尔押爆官，别误了下午火车。"
+    },
+    {
+      "line_no": 36,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "马车车轮轧碎结冰的盐碱路面，缓缓朝灰岩矿区编组站黑烟滚滚的方向北行",
+      "sfx": "frost_road_wagon_north",
+      "text": "马车碾碎霜路北上。前方是一百二十斤硝化炸药、三百里北境雪道，与一笔死活算不平的良心账。"
+    },
+    {
+      "line_no": 37,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "cold_analytical",
+      "stage_cue": "掀开车帘最后望一眼南方未及停船的白鸥港灯塔，随即干脆放下厚帆布帘",
+      "text": "十二罐炸药分拆三点布雷，足够把整座铁桥和前半截装甲车厢同时炸进峡谷。"
+    },
+    {
+      "line_no": 38,
+      "speaker_id": "toby_watt",
+      "speaker_name": "托比·瓦特",
+      "portrait_variant": "alert_tense",
+      "stage_cue": "学徒怀抱冷铁模具盘膝稳住车厢里的硝酸甘油防震垫，不敢喘大气",
+      "text": "哥，这一路颠簸可别太狠，莫顿说这黄胶零度上下结晶最容易走火。"
+    },
+    {
+      "line_no": 39,
+      "speaker_id": "roland_wynne",
+      "speaker_name": "罗兰·维恩",
+      "portrait_variant": "grim_resolved",
+      "stage_cue": "脱下羊皮内衬塞紧硝化油桶木缝，眼神如一把重新磨开的算盘冰尺",
+      "text": "路上不会炸。真要炸，也得等铁犀牛专列自己把轮子压上寒鸦峡那座单轨桥再响。"
+    },
+    {
+      "line_no": 40,
+      "speaker_id": "narrator",
+      "speaker_name": "旁白",
+      "portrait_variant": "chronicle_ink",
+      "stage_cue": "灰岩编组站的蒸汽汽笛刺破冬雾，黑煤车厢的阴影已近在眼前",
+      "sfx": "distant_train_horn_cold",
+      "text": "灰岩矿区蒸汽笛声已在寒风尽头拉响。通往帝国北境绞刑场的单行线，准时落闸。"
+    }
+  ]
+}
